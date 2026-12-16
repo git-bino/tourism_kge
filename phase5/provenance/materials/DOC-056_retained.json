@@ -1,0 +1,40 @@
+{
+  "DOC_ID": "DOC-056",
+  "SRC_ID": "SRC-029",
+  "source_title": "Terelj Hills Lodge — Jamogrand",
+  "source_url": "https://www.jamogrand.com/mn/lodges/terelj-hills-lodge",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Name and coordinates L19–21; facilities L81–104",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-087",
+      "entity_raw": "Terelj Hills Lodge",
+      "raw_value": "N47’52’26,57” E107’25’51’,54”",
+      "conditions": "Decimal-comma DMS interpreted as seconds 26.57 and 51.54. Datum and point role not specified; distinct from Terelj Lodge."
+    },
+    {
+      "CLM_ID": "CLM-088",
+      "entity_raw": "Terelj Hills Lodge",
+      "raw_value": "RESTAURANT",
+      "conditions": "A lodge restaurant, not a separate verified business; walk-in access and opening hours unreported."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-087",
+      "locator": "Title and coordinates L19–21",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-088",
+      "locator": "Lodge facilities L81–89",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

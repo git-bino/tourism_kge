@@ -1,0 +1,29 @@
+{
+  "DOC_ID": "DOC-010",
+  "SRC_ID": "SRC-007",
+  "source_title": "About Us",
+  "source_url": "https://www.mongoliashorttours.com/about-us/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Холбогдох хэсгийг бүрэн",
+  "read_extent": "About Us L3–28",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-038",
+      "entity_raw": "Mongolia Short Tours Agency",
+      "raw_value": "Amicus Travel Mongolia",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-038",
+      "locator": "About Us > эхний догол мөр L8",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

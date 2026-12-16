@@ -1,0 +1,52 @@
+{
+  "DOC_ID": "DOC-061",
+  "SRC_ID": "SRC-031",
+  "source_title": "Горхи-Тэрэлжийн газар зохион байгуулалтын ерөнхий төлөвлөгөө, Боть II — санал авах хувилбар",
+  "source_url": "https://mecc.gov.mn/storage/links/%D0%93%D0%A2%D0%91%D0%A6%D0%93-%D0%94%D0%A3%D0%9D%D0%94%D0%AB%D0%9D%20%D0%A2%D0%90%D0%99%D0%9B%D0%90%D0%9D08.28.pdf",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Printed pp.70–71, M2 walking-route table; extracted L2848–2867; selected text only, no verified datum",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-094",
+      "entity_raw": "Мэлхий хад–Амралт цэг 2",
+      "raw_value": "47°54′29.55″; 107°25′24.11″",
+      "conditions": "Planned rest point, not a verified visitor entrance. Datum unreported; selected extracted table text only."
+    },
+    {
+      "CLM_ID": "CLM-095",
+      "entity_raw": "Аръяабалын бясалгал бүтээлийн хийд",
+      "raw_value": "47°56′7.63″; 107°25′38.39″",
+      "conditions": "A planned waypoint, not a gate coordinate or current access confirmation. Datum unreported."
+    },
+    {
+      "CLM_ID": "CLM-096",
+      "entity_raw": "M2 walking route",
+      "raw_value": "M2; 8; 9",
+      "conditions": "A proposed ordered connection. The stated 13 km covers the whole M2 itinerary, not this segment; no segment length, turn geometry or safety inferred."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-094",
+      "locator": "Printed pp.70–71, M2 table point 8; extracted L2866",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-095",
+      "locator": "Printed pp.70–71, M2 table point 9; extracted L2867",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-096",
+      "locator": "Printed pp.70–71, M2 heading and points 8–9; L2848–2850, L2866–2867",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

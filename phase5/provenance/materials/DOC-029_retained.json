@@ -1,0 +1,41 @@
+{
+  "DOC_ID": "DOC-029",
+  "SRC_ID": "SRC-018",
+  "source_title": "X4 disruption and resumption on 16 November 2026",
+  "source_url": "https://ikon.mn/n/3rpv",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Relevant sections read",
+  "read_extent": "Update 13:16 L63–64, L79; earlier report 12:36 L66–70",
+  "source_copy_status": "No complete commercial page redistributed; brief lexical values and locators retained.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-053",
+      "entity_raw": "Х:4",
+      "raw_value": "Мэлхий хад",
+      "conditions": "Event reported on 2026-11-16; exact start time unknown; later update retained separately."
+    },
+    {
+      "CLM_ID": "CLM-054",
+      "entity_raw": "Х:4",
+      "raw_value": "13:16",
+      "conditions": "Reported event date only; no guarantee of operation on 18 November or later."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-053",
+      "locator": "12:36 update, L66–70",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-054",
+      "locator": "13:16 update, L63–64 and L79",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    }
+  ],
+  "reuse_conditions": "No general reuse licence established. Only attributed summaries, short lexical values and locators distributed."
+}

@@ -1,0 +1,15 @@
+{
+  "DOC_ID": "DOC-018",
+  "SRC_ID": "SRC-010",
+  "source_title": "Хуулийн этгээд — өгөгдлийн каталог",
+  "source_url": "https://opendata.burtgel.gov.mn/datasets/companies/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Хэсэгчлэн",
+  "read_extent": "Каталог L3–16; зорилтот нэрээр үр дүн аваагүй",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [],
+  "evidence": [],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

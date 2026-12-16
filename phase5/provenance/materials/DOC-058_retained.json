@@ -1,0 +1,28 @@
+{
+  "DOC_ID": "DOC-058",
+  "SRC_ID": "SRC-030",
+  "source_title": "Terelj National Park — riding offer",
+  "source_url": "https://www.eckashatour.com/en/tours/terelj-national-park",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Riding level L32–33; highlights L42–48; beginner policy and conditions L156–164",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-091",
+      "entity_raw": "ECKASHA TOUR / Terelj National Park",
+      "raw_value": "Beginners are welcome.",
+      "conditions": "Provider policy is explicit; exact riding start/path inside D is not documented. Weather/horse conditions can alter routes. No safety certification inferred."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-091",
+      "locator": "Important travel information L156–164",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

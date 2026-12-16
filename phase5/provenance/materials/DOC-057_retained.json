@@ -1,0 +1,40 @@
+{
+  "DOC_ID": "DOC-057",
+  "SRC_ID": "SRC-028",
+  "source_title": "Тэрэлж — Тэрэлж Хиллс (Terelj Hills Lodge)",
+  "source_url": "https://www.touristinfocenter.mn/cate22_more.aspx?ItemID=1339",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Year-round wording L11; location L13; guest facilities L14–15",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-089",
+      "entity_raw": "Terelj Hills Lodge",
+      "raw_value": "боловсон 00 босоо душтэй",
+      "conditions": "Third-party directory claim; not independently corroborated or a public toilet."
+    },
+    {
+      "CLM_ID": "CLM-090",
+      "entity_raw": "Terelj Hills Lodge",
+      "raw_value": "Жилийн дөрвөн улиралд",
+      "conditions": "Undated recurring-season statement, not a 2026 booking guarantee. Do not apply Terelj Lodge closure to this different establishment."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-089",
+      "locator": "Guest facilities L14–15",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-090",
+      "locator": "Opening description L11",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

@@ -1,0 +1,28 @@
+{
+  "DOC_ID": "DOC-059",
+  "SRC_ID": "SRC-003",
+  "source_title": "Нийтийн тээврийн Х:4 чиглэлд өөрчлөлт оруулав",
+  "source_url": "https://www.ubtransport.mn/a/47",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Publication L90; route revision L95–96",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-092",
+      "entity_raw": "Х:4",
+      "raw_value": "2025 оны 02 дугаар сарын 15",
+      "conditions": "Historical route event only. Does not establish the timetable or final return on 2026-07-15; later notices retained separately."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-092",
+      "locator": "Route change L95–96",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

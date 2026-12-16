@@ -1,0 +1,15 @@
+{
+  "DOC_ID": "DOC-035",
+  "SRC_ID": "SRC-011",
+  "source_title": "Schema.org vocabulary HTTPS JSON-LD snapshot",
+  "source_url": "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Complete file downloaded and parsed; selective semantic review",
+  "read_extent": "Entire JSON parsed; candidate records reviewed; not every definition semantically reviewed",
+  "source_copy_status": "Unchanged native file in knowledge/; SHA-256 in manifest; retrieved latest endpoint is mutable.",
+  "retained_source_values": [],
+  "evidence": [],
+  "reuse_conditions": "Нөхцөлийн хуудас: schema-д CC BY-SA 3.0; DOC-021. Энд холбоос, хураангуй л оруулсан."
+}

@@ -1,0 +1,29 @@
+{
+  "DOC_ID": "DOC-003",
+  "SRC_ID": "SRC-002",
+  "source_title": "Х:22, Х:23 автобус үйлчилж байна",
+  "source_url": "https://tourism.ub.gov.mn/?p=15256",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Холбогдох текстийг бүрэн",
+  "read_extent": "Мэдээ L85–96; зурган хуваарь уншаагүй",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-005",
+      "entity_raw": "Х:22",
+      "raw_value": "Х:22",
+      "conditions": "Мэдээлсэн огноо: 2025-01-02. Тухайн нийтлэлийн огнооны мэдэгдэл. DOC-004-ийн дараагийн өөрчлөлтийг хамт үзнэ."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-005",
+      "locator": "Үндсэн мэдээ L93",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

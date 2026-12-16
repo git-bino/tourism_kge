@@ -1,0 +1,29 @@
+{
+  "DOC_ID": "DOC-031",
+  "SRC_ID": "SRC-019",
+  "source_title": "Hike up to Mongolia’s Aryapala Temple Meditation Center",
+  "source_url": "https://jetsettimes.com/countries/mongolia-countries/hike-up-to-mongolias-aryapala-temple-meditation-center/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Relevant sections read",
+  "read_extent": "Byline/date L916–919; visiting hours L937–945",
+  "source_copy_status": "No complete commercial page redistributed; brief lexical values and locators retained.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-056",
+      "entity_raw": "Aryapala Temple",
+      "raw_value": "09:00–18:00",
+      "conditions": "Guide publication date is known; actual validity interval and operator confirmation are unknown."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-056",
+      "locator": "Hours block L937–945",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    }
+  ],
+  "reuse_conditions": "No general reuse licence established. Only attributed summaries, short lexical values and locators distributed."
+}

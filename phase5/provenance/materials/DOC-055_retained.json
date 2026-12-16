@@ -1,0 +1,40 @@
+{
+  "DOC_ID": "DOC-055",
+  "SRC_ID": "SRC-007",
+  "source_title": "Mongolia Short Tours S1-1 — current reading",
+  "source_url": "https://www.mongoliashorttours.com/one-day/gorkhi-terelj-national-park-trip/",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Tour information L14–20; Program L47–57; highlights L65–66; inclusion L99",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-085",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "Day trip; Ulaanbaatar",
+      "conditions": "Read together with retained Turtle/Aryabal inclusions CLM-023/024 and English guide CLM-026, also reconfirmed at L53–54 and L99. Not date-specific availability."
+    },
+    {
+      "CLM_ID": "CLM-086",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "Chinggis Khaan Statue",
+      "conditions": "External stop is disclosed; it is not incorporated into destination area D."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-085",
+      "locator": "Tour information L14–20; Program L47–57",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-086",
+      "locator": "Program L48",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

@@ -1,0 +1,41 @@
+{
+  "DOC_ID": "DOC-013",
+  "SRC_ID": "SRC-008",
+  "source_title": "Contact Us",
+  "source_url": "https://redrockresort.mn/contact-us/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Холбогдох хэсгийг бүрэн",
+  "read_extent": "Contact Us, Address, GPS L26–43",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-043",
+      "entity_raw": "Red Rock Resort",
+      "raw_value": "47.848117, 107.406446",
+      "conditions": "CRS ил тод заагаагүй; барилгын/орцын цэгийн үүрэг тодорхойгүй."
+    },
+    {
+      "CLM_ID": "CLM-044",
+      "entity_raw": "Red Rock Resort",
+      "raw_value": "car or minivan",
+      "conditions": "Нийтийн автобусны маршрут биш; огноо, багтаамжийг лавлаагүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-043",
+      "locator": "Contact Us > GPS L33–35",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-044",
+      "locator": "Contact Us > эхний догол мөр L28",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

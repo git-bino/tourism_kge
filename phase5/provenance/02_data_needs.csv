@@ -1,0 +1,9 @@
+﻿issue_id,CQ_IDs,requirement,issue,next_action,owner,status
+I01,CQ01;CQ03;CQ10;CQ11;CQ12,DR01,Visitor access point and datum,"Obtain source-stated entry role, coordinate reference and source locator. Re-evaluate dependent distances.",02 / research lead,Open
+I02,CQ02;CQ04,DR02,Operational road and walking segments,"Obtain directed segments, endpoints, permitted mode and route method. Preserve separate draft and cycling evidence.",02 / research lead,Open
+I03,CQ03;CQ10;CQ11,DR01;DR06,Eligible candidate set,"Check venue points, deduplicate with evidence, document category coverage and resolve access origin before ranking.",02 / research lead,Open
+I04,CQ05;CQ06,DR03,Date-valid service and latest return,"Obtain direction-specific stops, service calendar and last-return departure for the fixed test date.",02 / research lead,Open
+I05,CQ09,DR05,TIC advertiser identity,Obtain a source linking the exact advertiser to a legal name and official registration identifier; record sufficient or conflicting evidence.,02 / research lead,Open
+I06,CQ12,DR06,Essential services inside D,"Enumerate fuel, grocery/water, repair, clinic, pharmacy and public toilets, including access terms and search extent.",02 / research lead,Open
+I07,CQ14,DR07,Beginner riding site,Locate the riding activity itself within D and retain the explicit beginner policy.,02 / research lead,Open
+I11,CQ07;CQ08;CQ13;CQ15,DR04;DR07;DR08,Advertised vs delivered,Carry provider attribution and dates into Phase4. Date-specific fulfilment needs new evidence if later requested.,Phase4 modeller / 02,Open

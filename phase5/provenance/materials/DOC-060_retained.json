@@ -1,0 +1,28 @@
+{
+  "DOC_ID": "DOC-060",
+  "SRC_ID": "SRC-001",
+  "source_title": "Горхи-Тэрэлжийн 2 байршилд цогцолбор байгуулна",
+  "source_url": "https://mpa.gov.mn/page/20/news/detail/1958",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Published date L22; planned facilities L23",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-093",
+      "entity_raw": "Мэлхий хад орчмын төлөвлөсөн цогцолбор",
+      "raw_value": "эко бие засах газар",
+      "conditions": "Proposal/decision evidence; no construction completion, public opening or 2026 operation inferred."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-093",
+      "locator": "Planned facilities L23",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

@@ -1,0 +1,40 @@
+{
+  "DOC_ID": "DOC-049",
+  "SRC_ID": "SRC-026",
+  "source_title": "Terelj Lodge — seasonal notice",
+  "source_url": "https://www.tereljlodge.com/",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Thank You for an Incredible Season, L49–51; facilities L63–76",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-069",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "October 17, 2026",
+      "conditions": "Provider notice; later changes and live inventory not checked."
+    },
+    {
+      "CLM_ID": "CLM-070",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "April 20, 2027",
+      "conditions": "2027 is retained only to bound the 2026 closure, not to expand the travel window."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-069",
+      "locator": "Thank You for an Incredible Season, L49–51",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-070",
+      "locator": "Season notice L51",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

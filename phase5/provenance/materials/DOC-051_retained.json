@@ -1,0 +1,28 @@
+{
+  "DOC_ID": "DOC-051",
+  "SRC_ID": "SRC-026",
+  "source_title": "Terelj Lodge — accommodations",
+  "source_url": "https://www.tereljlodge.com/accommodations",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Deluxe Ger, L38–40 and L54–64",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-078",
+      "entity_raw": "Terelj Lodge / Deluxe Ger",
+      "raw_value": "toilet",
+      "conditions": "Guest facility, not public toilet. Lodge coordinates and 5 km eligibility unresolved. Heating description is not year-round operation."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-078",
+      "locator": "Deluxe Ger L38–40, L54–64",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

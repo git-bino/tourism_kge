@@ -1,0 +1,53 @@
+{
+  "DOC_ID": "DOC-033",
+  "SRC_ID": "SRC-010",
+  "source_title": "Company registry exact-name query: Амикус",
+  "source_url": "https://opendata.burtgel.gov.mn/api/datasets/companies/?field=%D0%9E%D0%BD%D0%BE%D0%BE%D1%81%D0%BE%D0%BD+%D0%BD%D1%8D%D1%80&q=%D0%90%D0%BC%D0%B8%D0%BA%D1%83%D1%81&match=exact",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Complete JSON parsed; selected business fields reviewed",
+  "read_extent": "Complete JSON parsed; count=1; selected business fields at /results/0/data",
+  "source_copy_status": "Business-only projection in provenance/registry_amicus_business.json; raw response hash retained; personal fields excluded.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-059",
+      "entity_raw": "Амикус",
+      "raw_value": "5532159",
+      "conditions": "Exact-name query returned one record, ID 456650. Brand linkage still requires a shared unique identifier."
+    },
+    {
+      "CLM_ID": "CLM-060",
+      "entity_raw": "Амикус",
+      "raw_value": "2011.11.12",
+      "conditions": "Historical registration date; not current operating status."
+    },
+    {
+      "CLM_ID": "CLM-061",
+      "entity_raw": "Амикус",
+      "raw_value": "Аялал жуулчлал",
+      "conditions": "Registered activity is not proof of every permit or a currently available tour."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-059",
+      "locator": "JSON /results/0/data/Регистрийн дугаар; /results/0/data/Оноосон нэр",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-060",
+      "locator": "JSON /results/0/data/Бүртгэсэн огноо",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-061",
+      "locator": "JSON /results/0/data/Үйл ажиллагаа/0/Үйл ажиллагааны чиглэл",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

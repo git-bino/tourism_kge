@@ -1,0 +1,29 @@
+{
+  "DOC_ID": "DOC-011",
+  "SRC_ID": "SRC-007",
+  "source_title": "How to Book a Trip",
+  "source_url": "https://www.mongoliashorttours.com/how-to-book-a-trip/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Хэсэгчлэн",
+  "read_extent": "Step 4 L33–39 — хуулийн этгээдийн нэрийн сэжүүр л ашигласан",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-039",
+      "entity_raw": "Amicus LLC",
+      "raw_value": "Amicus LLC",
+      "conditions": "Дансны дугаар болон төлбөрийн мэдээлэл цуглуулаагүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-039",
+      "locator": "Step 4 > эхний bullet L36",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

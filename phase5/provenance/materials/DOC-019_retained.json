@@ -1,0 +1,15 @@
+{
+  "DOC_ID": "DOC-019",
+  "SRC_ID": "SRC-010",
+  "source_title": "Хуулийн этгээд — JSON API",
+  "source_url": "https://opendata.burtgel.gov.mn/api/datasets/companies/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "API access recovered; first page parsed",
+  "read_extent": "Initial page verified operational; unrelated company rows were not extracted or distributed. Targeted queries are DOC-033/045/047.",
+  "source_copy_status": "No unrelated first-page records included.",
+  "retained_source_values": [],
+  "evidence": [],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

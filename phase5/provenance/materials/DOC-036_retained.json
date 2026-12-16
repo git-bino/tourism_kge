@@ -1,0 +1,15 @@
+{
+  "DOC_ID": "DOC-036",
+  "SRC_ID": "SRC-012",
+  "source_title": "SKOS vocabulary RDF/XML",
+  "source_url": "https://www.w3.org/2009/08/skos-reference/skos.rdf",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Complete file downloaded and parsed; selective semantic review",
+  "read_extent": "Entire XML parsed; ontology metadata and selected label concepts reviewed",
+  "source_copy_status": "Unchanged native RDF/XML in knowledge/; original notices retained.",
+  "retained_source_values": [],
+  "evidence": [],
+  "reuse_conditions": "W3C document use rules заасан; бүрэн эхийг хуулбарлан түгээгээгүй."
+}

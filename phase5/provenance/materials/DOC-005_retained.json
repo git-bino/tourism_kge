@@ -1,0 +1,41 @@
+{
+  "DOC_ID": "DOC-005",
+  "SRC_ID": "SRC-003",
+  "source_title": "Холын чиглэлүүдийн замналд зогсоол нэмэгдлээ",
+  "source_url": "https://www.gov.mn/news/n/78ea",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Мэдээний текстийг бүрэн",
+  "read_extent": "Мэдээ L69–95; хавсаргасан зургууд уншаагүй",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-008",
+      "entity_raw": "Х:4",
+      "raw_value": "Х:4",
+      "conditions": "Мэдээний нийтлэгдсэн өдөр 2026-06-30. Өнөөдрийн явалтыг батлаагүй."
+    },
+    {
+      "CLM_ID": "CLM-009",
+      "entity_raw": "Мэлхий хад",
+      "raw_value": "Мэлхий хад",
+      "conditions": "Зогсоолын нэрийн хослолыг эхийн түвшинд хадгалсан; хоёр тусдаа координат хараахан байхгүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-008",
+      "locator": "Х:4 догол мөр L86; хүчинтэй өдөр L90",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-009",
+      "locator": "Х:4 догол мөр L86; хэрэгжүүлэх өдөр L90",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

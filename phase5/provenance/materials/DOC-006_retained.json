@@ -1,0 +1,77 @@
+{
+  "DOC_ID": "DOC-006",
+  "SRC_ID": "SRC-004",
+  "source_title": "Gorkhi-Terelj National Park Travel Guide",
+  "source_url": "https://meanwhileinmongolia.com/gorkhi-terelj-national-park/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Хэсэгчлэн",
+  "read_extent": "L67–80,118–159,182–197; бусад аялал/зарын хэсгийг задлаагүй",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-011",
+      "entity_raw": "Gorkhi-Terelj National Park",
+      "raw_value": "paved",
+      "conditions": "Сүүлийн шинэчлэлт 2026-08-22; хийдийн салбар замд ерөнхийлөхгүй."
+    },
+    {
+      "CLM_ID": "CLM-012",
+      "entity_raw": "Gorkhi-Terelj National Park",
+      "raw_value": "June, August, September",
+      "conditions": "Зохиогчийн сонголт; бүх аялагчид тохирох объектив улирлын дүрэм биш."
+    },
+    {
+      "CLM_ID": "CLM-013",
+      "entity_raw": "Terelj",
+      "raw_value": "Taxi",
+      "conditions": "Зохиогчийн туршлага; баталгаатай тээврийн үйлчилгээний бүртгэл биш."
+    },
+    {
+      "CLM_ID": "CLM-014",
+      "entity_raw": "Mungut Khad",
+      "raw_value": "Mungut Khad",
+      "conditions": "Мөнгөт хад гэсэн MN alias-тай шууд нэгтгээгүй; TERM-ийг үзнэ."
+    },
+    {
+      "CLM_ID": "CLM-015",
+      "entity_raw": "Aryapala Meditation Center",
+      "raw_value": "Aryapala Meditation Center",
+      "conditions": "Нэвтрэх хууль, нээх цаг, хөтөч шаардах эсэхийг нотлоогүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-011",
+      "locator": "How do I get… > эхний догол мөр L120",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-012",
+      "locator": "Best Time to Visit L142–147",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-013",
+      "locator": "How do I get… > Taxi L134",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-014",
+      "locator": "Look for Buried Treasure at Turtle Rock L182–188",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-015",
+      "locator": "Hike the Steps… L192–195",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

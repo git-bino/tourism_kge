@@ -1,0 +1,40 @@
+{
+  "DOC_ID": "DOC-052",
+  "SRC_ID": "SRC-026",
+  "source_title": "Terelj Lodge — dining",
+  "source_url": "https://www.tereljlodge.com/dining",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Heritage Restaurant L43–46; Ger Lounge L59–61",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-079",
+      "entity_raw": "Terelj Lodge / Heritage Restaurant",
+      "raw_value": "Heritage Restaurant",
+      "conditions": "Food venue candidate; location and 5 km inclusion unresolved; lodge seasonal notice applies to candidate assessment."
+    },
+    {
+      "CLM_ID": "CLM-080",
+      "entity_raw": "Terelj Lodge / Ger Lounge",
+      "raw_value": "Ger Lounge",
+      "conditions": "Do not invent separate coordinates or count as a verified eligible venue."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-079",
+      "locator": "Dining L43–46",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-080",
+      "locator": "Dining L59–61",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

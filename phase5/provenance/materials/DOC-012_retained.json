@@ -1,0 +1,53 @@
+{
+  "DOC_ID": "DOC-012",
+  "SRC_ID": "SRC-008",
+  "source_title": "Red Rock Resort — Home",
+  "source_url": "https://redrockresort.mn/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Хэсэгчлэн",
+  "read_extent": "Welcome, In Scope L27–51; хаяг L150–158",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-040",
+      "entity_raw": "Red Rock Resort",
+      "raw_value": "Red Rock Resort",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-041",
+      "entity_raw": "Red Rock Resort",
+      "raw_value": "whole year",
+      "conditions": "Он заагаагүй. Тодорхой өдрийн нээлттэй байдлыг батлахгүй."
+    },
+    {
+      "CLM_ID": "CLM-042",
+      "entity_raw": "Red Rock Resort",
+      "raw_value": "Indoor parking",
+      "conditions": "Буудлын үйлчлүүлэгчийн нөхцөл тодорхойгүй; нийтийн зогсоол гэж үзээгүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-040",
+      "locator": "Welcome L30",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-041",
+      "locator": "In Scope L36",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-042",
+      "locator": "In Scope > Indoor parking L46–48",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

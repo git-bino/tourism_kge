@@ -1,0 +1,29 @@
+{
+  "DOC_ID": "DOC-017",
+  "SRC_ID": "SRC-005",
+  "source_title": "Aryabal Meditation Temple — газрын тэмдэглэгээ",
+  "source_url": "https://en.wikivoyage.org/wiki/Special:Map/17/47.935531/107.427437/en",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Холбогдох хэсгийг бүрэн",
+  "read_extent": "DOC-007 See > Aryabal холбоос; map URL дахь lat/lon; L75–76",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-017",
+      "entity_raw": "Aryabal Meditation Temple",
+      "raw_value": "47.935531, 107.427437",
+      "conditions": "Эхийн CRS ил тод биш. Хийдийн тэмдэглэгээ; доод хаалганы цэг гэж үзээгүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-017",
+      "locator": "DOC-007 See > Aryabal холбоосын Map URL lat/lon; L75–76",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

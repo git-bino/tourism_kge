@@ -1,0 +1,41 @@
+{
+  "DOC_ID": "DOC-004",
+  "SRC_ID": "SRC-003",
+  "source_title": "Х:22 чиглэлийг зогсоолоо",
+  "source_url": "https://www.ubtransport.mn/a/37",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Мэдээний текстийг бүрэн",
+  "read_extent": "Гарчиг ба үндсэн мэдээ L89–97",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-006",
+      "entity_raw": "Х:22",
+      "raw_value": "2025-02-04",
+      "conditions": "2025-02-03-ны А/10 тушаалыг мэдээ ишилсэн; тушаалын эхийг уншаагүй."
+    },
+    {
+      "CLM_ID": "CLM-007",
+      "entity_raw": "Х:4",
+      "raw_value": "Х:4",
+      "conditions": "Мэдээлсэн огноо: 2025-02-04. 2026 оны өөр нэртэй хувилбартай автоматаар нэг маршрут болгоогүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-006",
+      "locator": "Үндсэн мэдээ, зогсоох тухай догол мөр L95",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-007",
+      "locator": "Сүүлийн догол мөр L97",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

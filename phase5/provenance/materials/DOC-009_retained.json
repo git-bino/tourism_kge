@@ -1,0 +1,185 @@
+{
+  "DOC_ID": "DOC-009",
+  "SRC_ID": "SRC-007",
+  "source_title": "Terelj National Park – Genghis Khan’s Statue Complex, S1-1",
+  "source_url": "https://www.mongoliashorttours.com/one-day/gorkhi-terelj-national-park-trip/",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Хэсэгчлэн",
+  "read_extent": "Tour Information L12–22; Program L43–66; Inclusions L95–110. Үнэ хасаад зөвхөн pilot-д хамаарах өгүүлбэрийг задалсан.",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-018",
+      "entity_raw": "Ariyabal meditation temple",
+      "raw_value": "3 km",
+      "conditions": "Эх зайны төрөл, хэмжилтийн арга, төгсгөлийн цэгийг заагаагүй."
+    },
+    {
+      "CLM_ID": "CLM-019",
+      "entity_raw": "Ariyabal meditation temple",
+      "raw_value": "car",
+      "conditions": "Хаалга хүртэл; барилгын үүд хүртэл машинаар хүрнэ гэж үзэхгүй."
+    },
+    {
+      "CLM_ID": "CLM-020",
+      "entity_raw": "Ariyabal meditation temple",
+      "raw_value": "about 1 km",
+      "conditions": "Операторын ойролцоо явган зай; хэмжээг бие даан хэмжээгүй."
+    },
+    {
+      "CLM_ID": "CLM-021",
+      "entity_raw": "Ariyabal meditation temple",
+      "raw_value": "108",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-022",
+      "entity_raw": "Turtle Rock / Melkhi Khad",
+      "raw_value": "Melkhi Khad",
+      "conditions": "MN Мэлхий хадтай тохирох нэрийн сэжүүр; эцсийн нэршлийг Phase3-д тогтооно."
+    },
+    {
+      "CLM_ID": "CLM-023",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "S1-1",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-024",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "S1-1",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-025",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "1 January - 31 December",
+      "conditions": "Жил заагаагүй давтагдах санал. Тухайн өдөр захиалга батлагдахыг нотлоогүй."
+    },
+    {
+      "CLM_ID": "CLM-026",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "English",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-027",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "private a vehicle",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-028",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "Lunch",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-029",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "water",
+      "conditions": "Аяллын багцын ус; бие даасан аялагчийн ус авах цэг биш."
+    },
+    {
+      "CLM_ID": "CLM-030",
+      "entity_raw": "Mongolia Short Tours / S1-1",
+      "raw_value": "Travel insurance",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-031",
+      "entity_raw": "Turtle Rock",
+      "raw_value": "horseback",
+      "conditions": "Тодорхой үйлчилгээ үзүүлэгч, цаг батлагдаагүй. S1-1-д багтсан гэж дүгнээгүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-018",
+      "locator": "Attractions & Highlights > Ariyabal L65",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-019",
+      "locator": "Attractions & Highlights > Ariyabal L65",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-020",
+      "locator": "Attractions & Highlights > Ariyabal L65",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-021",
+      "locator": "Attractions & Highlights > Ariyabal L66",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-022",
+      "locator": "Attractions & Highlights > Turtle Rock L64",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-023",
+      "locator": "Tour code L14; Program L53",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-024",
+      "locator": "Tour code L14; Program L54",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-025",
+      "locator": "Tour Information > When L18",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-026",
+      "locator": "Inclusions L99",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-027",
+      "locator": "Inclusions L100",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-028",
+      "locator": "Inclusions L101",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-029",
+      "locator": "Inclusions L103",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-030",
+      "locator": "Exclusions L110",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-031",
+      "locator": "Attractions & Highlights > Turtle Rock L64",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

@@ -1,0 +1,65 @@
+{
+  "DOC_ID": "DOC-045",
+  "SRC_ID": "SRC-010",
+  "source_title": "Company registry exact-ID query: 2782111",
+  "source_url": "https://opendata.burtgel.gov.mn/api/datasets/companies/?field=%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B9%D0%BD+%D0%B4%D1%83%D0%B3%D0%B0%D0%B0%D1%80&q=2782111&match=exact",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Complete JSON parsed; selected business fields reviewed",
+  "read_extent": "Complete JSON parsed; count=1; selected business fields at /results/0/data",
+  "source_copy_status": "Business-only projection in provenance/registry_redrock_business.json; raw response hash retained; personal fields excluded.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-064",
+      "entity_raw": "Өндөр-Улаан трэвел",
+      "raw_value": "Өндөр-Улаан трэвел",
+      "conditions": "Record ID 527025. Match to EIC uses registration number, not spelling alone."
+    },
+    {
+      "CLM_ID": "CLM-065",
+      "entity_raw": "Өндөр-Улаан трэвел",
+      "raw_value": "2006.07.06",
+      "conditions": "Historical registration date; not current trading availability."
+    },
+    {
+      "CLM_ID": "CLM-066",
+      "entity_raw": "Өндөр-Улаан трэвел",
+      "raw_value": "Зочид буудал, баар, ресторан",
+      "conditions": "One source category retained intact; not three independently verified operating venues."
+    },
+    {
+      "CLM_ID": "CLM-067",
+      "entity_raw": "Өндөр-Улаан трэвел",
+      "raw_value": "Аялал жуулчлал",
+      "conditions": "Registered activity, not a current service guarantee."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-064",
+      "locator": "JSON /results/0/data/Оноосон нэр; /results/0/data/Регистрийн дугаар",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-065",
+      "locator": "JSON /results/0/data/Бүртгэсэн огноо",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-066",
+      "locator": "JSON /results/0/data/Үйл ажиллагаа/0/Үйл ажиллагааны чиглэл",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-067",
+      "locator": "JSON /results/0/data/Үйл ажиллагаа/1/Үйл ажиллагааны чиглэл",
+      "short_excerpt": "",
+      "relation": "Supports attributed statement"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

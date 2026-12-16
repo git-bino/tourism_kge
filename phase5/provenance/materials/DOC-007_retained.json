@@ -1,0 +1,29 @@
+{
+  "DOC_ID": "DOC-007",
+  "SRC_ID": "SRC-005",
+  "source_title": "Gorkhi-Terelj National Park",
+  "source_url": "https://en.wikivoyage.org/wiki/Gorkhi-Terelj_National_Park",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Хэсэгчлэн",
+  "read_extent": "Get in, See, Buy, Sleep L160–233; хэсгийн огноог тусад нь хадгалсан",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-010",
+      "entity_raw": "Route XO4",
+      "raw_value": "July 2018; 2",
+      "conditions": "Эхийн reference month: 2018-07. Хүчинтэй эхлэх/дуусах өдрийг таамгаар нөхөөгүй. Одоогийн хуваарьт ашиглахгүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-010",
+      "locator": "Get in > By bus L164–170",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

@@ -1,0 +1,89 @@
+{
+  "DOC_ID": "DOC-008",
+  "SRC_ID": "SRC-006",
+  "source_title": "Тэрэлж–Цонжин болдогийн хүүхдийн аялал",
+  "source_url": "https://www.mongolayalal.mn/tours/40",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Хэсэгчлэн",
+  "read_extent": "Хөтөлбөр, багтсан/багтаагүй зүйл, захиалгын нөхцөл L19–94",
+  "source_copy_status": "Бүрэн эхийн файл хадгалаагүй; Claims.raw_value эхийн товч хэлбэр болон EVD locator хадгалсан.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-032",
+      "entity_raw": "Монгол аялал / tours/40",
+      "raw_value": "Мэлхий хад",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-033",
+      "entity_raw": "Монгол аялал / tours/40",
+      "raw_value": "Аръяабалын бясалгалын хийд",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-034",
+      "entity_raw": "Монгол аялал / tours/40",
+      "raw_value": "Автобус",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-035",
+      "entity_raw": "Монгол аялал / tours/40",
+      "raw_value": "Хөтөч",
+      "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+    },
+    {
+      "CLM_ID": "CLM-036",
+      "entity_raw": "Монгол аялал / tours/40",
+      "raw_value": "Хоол",
+      "conditions": "Хөтөлбөрт өдрийн хоол гэж дурдсан ч үйлчилгээний багцад багтаагүй гэж ялгасан."
+    },
+    {
+      "CLM_ID": "CLM-037",
+      "entity_raw": "Монгол аялал / tours/40",
+      "raw_value": "25-с дээш",
+      "conditions": ">25 буюу 26-аас эхэлнэ. ≥25 гэж хөрвүүлээгүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-032",
+      "locator": "Аяллын хөтөлбөр > Өглөө L44",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-033",
+      "locator": "Аяллын хөтөлбөр > Өдөр L49",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-034",
+      "locator": "Багтсан зүйлс L65",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-035",
+      "locator": "Багтсан зүйлс L66",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-036",
+      "locator": "Багтаагүй зүйлс L71",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-037",
+      "locator": "Захиалгын нөхцөл L79",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Дахин түгээх нээлттэй лиценз тогтоогоогүй. URL, байрлал, богино эшлэл ба өөрийн хураангуй хадгалсан."
+}

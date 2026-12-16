@@ -1,0 +1,100 @@
+{
+  "DOC_ID": "DOC-050",
+  "SRC_ID": "SRC-026",
+  "source_title": "Terelj Lodge — activities and stay",
+  "source_url": "https://www.tereljlodge.com/activities-and-stay",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Activities, L41–69",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-071",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "BONFIRE",
+      "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+    },
+    {
+      "CLM_ID": "CLM-072",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "ARCHERY",
+      "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+    },
+    {
+      "CLM_ID": "CLM-073",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "FOLKLORE",
+      "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+    },
+    {
+      "CLM_ID": "CLM-074",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "NOMADIC CULINARY",
+      "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+    },
+    {
+      "CLM_ID": "CLM-075",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "SETTING UP AND DISMANTLING",
+      "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+    },
+    {
+      "CLM_ID": "CLM-076",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "NOMAD FAMILY",
+      "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+    },
+    {
+      "CLM_ID": "CLM-077",
+      "entity_raw": "Terelj Lodge",
+      "raw_value": "GER MUSEUM",
+      "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-071",
+      "locator": "Activities and stay, L41",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-072",
+      "locator": "Activities and stay, L48",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-073",
+      "locator": "Activities and stay, L55",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-074",
+      "locator": "Activities and stay, L58",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-075",
+      "locator": "Activities and stay, L62",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-076",
+      "locator": "Activities and stay, L66",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-077",
+      "locator": "Activities and stay, L69",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

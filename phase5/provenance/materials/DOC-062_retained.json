@@ -1,0 +1,28 @@
+{
+  "DOC_ID": "DOC-062",
+  "SRC_ID": "SRC-032",
+  "source_title": "Жийлт #28 — Горхи Тэрэлжийн уулсаар",
+  "source_url": "https://www.ubmbc.com/biking/166",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Event time L43–45; meeting point L47–54; route L57; event account L60",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-097",
+      "entity_raw": "Жийлт #28 / Сүхбаатарын талбай",
+      "raw_value": "2020 оны 7 сарын 17",
+      "conditions": "Historical cycling account. Does not establish the required motor-road segments or a current route length; 130 km is the full loop."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-097",
+      "locator": "Meeting point L47–54; route L57; event account L60",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

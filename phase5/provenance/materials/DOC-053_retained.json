@@ -1,0 +1,40 @@
+{
+  "DOC_ID": "DOC-053",
+  "SRC_ID": "SRC-027",
+  "source_title": "Terelj Hotel — getting here",
+  "source_url": "https://tereljhotel.mn/about-terelj/getting-here/",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Contact L44–50; chauffeured city transport L60–61",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-081",
+      "entity_raw": "Terelj Hotel",
+      "raw_value": "Ulaanbaatar",
+      "conditions": "Hotel city transfer advertisement. Airport transfer is separate; pickup, route via Nalaikh and actual availability require confirmation."
+    },
+    {
+      "CLM_ID": "CLM-082",
+      "entity_raw": "Terelj Hotel",
+      "raw_value": "+976 9999 2233; info@tereljhotel.mn",
+      "conditions": "Published business contact; no reservation or communication performed."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-081",
+      "locator": "Getting Here L60–61",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-082",
+      "locator": "Contact L44–50",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}

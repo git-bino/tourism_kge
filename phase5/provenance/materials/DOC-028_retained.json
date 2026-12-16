@@ -1,0 +1,53 @@
+{
+  "DOC_ID": "DOC-028",
+  "SRC_ID": "",
+  "source_title": "BATCH-001 — зайн тооцооны ажлын бүртгэл",
+  "source_url": "calculations.csv",
+  "original_checked_at": "2026-11-18",
+  "assembled_at": "2026-11-19",
+  "representation": "Retained extraction record assembled from the 18 November registers. Not a raw webpage snapshot or a fresh retrieval.",
+  "read_status": "Дотоод тооцоо",
+  "read_extent": "CALC-ID мөр, оролтын CLM-ID, Haversine арга",
+  "source_copy_status": "Энэ багцын calculations.csv болон XLSX-ийн Distances хуудас",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-050",
+      "entity_raw": "Turtle → Aryabal",
+      "raw_value": "CLM-016;CLM-017",
+      "conditions": "Haversine, R=6371 км; авто болон явган замд ашиглахгүй."
+    },
+    {
+      "CLM_ID": "CLM-051",
+      "entity_raw": "Turtle → RedRock",
+      "raw_value": "CLM-016;CLM-043",
+      "conditions": "Haversine, R=6371 км; авто болон явган замд ашиглахгүй."
+    },
+    {
+      "CLM_ID": "CLM-052",
+      "entity_raw": "Aryabal → RedRock",
+      "raw_value": "CLM-017;CLM-043",
+      "conditions": "Haversine, R=6371 км; авто болон явган замд ашиглахгүй."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-050",
+      "locator": "CALC-001; XLSX Distances, calculations.csv",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-051",
+      "locator": "CALC-002; XLSX Distances, calculations.csv",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    },
+    {
+      "EVD_ID": "EVD-052",
+      "locator": "CALC-003; XLSX Distances, calculations.csv",
+      "short_excerpt": "",
+      "relation": "Дэмжинэ"
+    }
+  ],
+  "reuse_conditions": "Internal calculation or preparation record; original input source conditions remain applicable."
+}

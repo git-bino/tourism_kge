@@ -1,0 +1,40 @@
+{
+  "DOC_ID": "DOC-054",
+  "SRC_ID": "SRC-028",
+  "source_title": "TIC 1.1 TERELJ NATIONAL PARK",
+  "source_url": "https://www.touristinfocenter.mn/tourroute_more.aspx?itemid=10",
+  "original_checked_at": "2026-11-19",
+  "representation": "Selected source extraction record; not a full webpage snapshot.",
+  "read_status": "Selected sections",
+  "read_extent": "Title L34; itinerary L83–89; contact L111–115",
+  "source_copy_status": "Short values and source-attributed summaries retained; full page not redistributed.",
+  "retained_source_values": [
+    {
+      "CLM_ID": "CLM-083",
+      "entity_raw": "TIC 1.1 TERELJ NATIONAL PARK",
+      "raw_value": "TIC 1.1 TERELJ NATIONAL PARK",
+      "conditions": "Retain exact named case. This advertisement alone establishes neither English guiding nor the registered advertiser identity."
+    },
+    {
+      "CLM_ID": "CLM-084",
+      "entity_raw": "TIC / Tourist Info Center",
+      "raw_value": "info@joinme.mn; 7744 3939",
+      "conditions": "Contact-domain association only; no unique company identifier or registry match."
+    }
+  ],
+  "evidence": [
+    {
+      "EVD_ID": "EVD-083",
+      "locator": "Title L34; itinerary L83–89",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    },
+    {
+      "EVD_ID": "EVD-084",
+      "locator": "Contact L111–115",
+      "short_excerpt": "",
+      "relation": "Supports source-attributed statement"
+    }
+  ],
+  "reuse_conditions": "No open redistribution licence established; retain short source values, locators and attributed summaries."
+}
