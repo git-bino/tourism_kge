@@ -1,0 +1,7 @@
+PREFIX r: <https://example.org/tourism-kge/relation/>
+PREFIX t: <https://example.org/tourism-kge/type/>
+SELECT ?statement ?subject ?predicate ?value ?evidence ?checked ?doc ?publisher ?locator WHERE {
+  ?statement a t:C025 ; r:R044 ?subject ; r:R045 ?predicate ; r:R046 ?value ; r:R047 ?evidence .
+  ?evidence r:R049 ?checked ; r:R054 ?locator ; r:R068 ?doc .
+  OPTIONAL { ?doc r:R069 ?publisher }
+} ORDER BY ?statement

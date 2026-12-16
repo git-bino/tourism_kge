@@ -1,0 +1,9 @@
+﻿rule_id,field_scope,procedure,limit
+T01,Source text,"Unicode NFC; retain spelling, punctuation, qualifiers and language.",No assertion strengthening or entity match.
+T02,Calendar date,"Parse explicit ISO, dotted, English month or Mongolian calendar date; emit ISO date.","Distinguish registration, effective, closure boundary and event roles."
+T03,Point,Parse signed decimal degrees or source DMS; convert using d + m/60 + s/3600.,"Decimal formatting cannot establish WGS84, entry role or precision."
+T04,Measurement,Parse amount and source unit; convert km to m; retain qualifiers and scope.,A stated approximation or estimated duration remains attributed.
+T05,Derived distance,Convert the retained CALC rounded distance in km to m; retain both inputs and Haversine assumptions.,Use original points only; never substitute CQ01 origin.
+T06,Activity category,Resolve the seven explicitly scoped Terelj Lodge source strings to the corresponding controlled value.,Match only this offer and terminology context; operation is unverified.
+T07,Identifier,Preserve an official registration number as a string.,No brand linkage from spelling or contact domain.
+T08,Lexical search key,Unicode NFC plus case-folding in a separate lookup field.,Lookup equality is not legal identity.

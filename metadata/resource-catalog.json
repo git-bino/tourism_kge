@@ -1,0 +1,275 @@
+{
+  "title": "Tourism Knowledge Graph: Ulaanbaatar–Gorkhi-Terelj",
+  "version": "1.2",
+  "release_prepared": "2026-12-16",
+  "status": "Draft for project-manager review",
+  "publisher_status": "Public repository accessible without signing in. It was empty at the 2026-12-16 check.",
+  "public_repository_url": "https://github.com/git-bino/tourism_kge",
+  "contributors": [
+    {
+      "name": "B. Ganbayar",
+      "role": "Data Scientist"
+    },
+    {
+      "name": "S. Bolor-Erdene",
+      "role": "Project Manager and sole designated submitter"
+    }
+  ],
+  "report_language": "en",
+  "resource_languages": [
+    "mn",
+    "en"
+  ],
+  "evidence_cutoff": "2026-11-19",
+  "travel_year": 2026,
+  "time_zone": "Asia/Ulaanbaatar",
+  "spatial_coverage": {
+    "D": {
+      "crs": "WGS84",
+      "latitude_inclusive": [
+        47.85,
+        48.05
+      ],
+      "longitude_inclusive": [
+        107.3,
+        107.6
+      ]
+    },
+    "A": "Documented access corridor from Ulaanbaatar through Nalaikh to D."
+  },
+  "rights": "Original rights and attribution remain with each source. Consult phase5/provenance/source_register.csv and document-specific access and reuse conditions.",
+  "distribution": "Relative paths are rooted at the top of the release. SHA256SUMS covers all other files.",
+  "fields": {
+    "id": "Local catalogue identifier.",
+    "title": "Name of this resource or resource family.",
+    "version": "Version of the distributed resource or its packaged phase snapshot.",
+    "family": "Resource role in the Producer workflow.",
+    "format": "Media type, or directory for grouped resources.",
+    "path": "Relative location in the release.",
+    "description": "Contents and interpretation of the resource.",
+    "origin": "Upstream source or derivation."
+  },
+  "graph_sha256": "1dc355307c6344a848da165a5fdaf7d2c2f1e564ac540f2fe8cad063aeae4b7c",
+  "resources": [
+    {
+      "id": "PH1",
+      "title": "Phase 1 deliverables",
+      "version": "2.0",
+      "family": "purpose",
+      "format": "directory",
+      "path": "phases/phase1/",
+      "description": "Purpose, personas, use cases, ER model and competency question contracts.",
+      "origin": "Versioned project phase deliverables"
+    },
+    {
+      "id": "PH2",
+      "title": "Phase 2 deliverables",
+      "version": "1.1",
+      "family": "collection",
+      "format": "directory",
+      "path": "phases/phase2/",
+      "description": "Source collection, claims, evidence and reuse decisions.",
+      "origin": "Versioned project phase deliverables"
+    },
+    {
+      "id": "PH3",
+      "title": "Phase 3 deliverables",
+      "version": "1.2",
+      "family": "language",
+      "format": "directory",
+      "path": "phases/phase3/",
+      "description": "Bilingual vocabulary, sense comparisons and filtering registers.",
+      "origin": "Versioned project phase deliverables"
+    },
+    {
+      "id": "PH4",
+      "title": "Phase 4 deliverables",
+      "version": "1.1",
+      "family": "knowledge",
+      "format": "directory",
+      "path": "phases/phase4/",
+      "description": "Knowledge teleontology and aligned datasets.",
+      "origin": "Versioned project phase deliverables"
+    },
+    {
+      "id": "PH5",
+      "title": "Phase 5 deliverables",
+      "version": "1.1",
+      "family": "data",
+      "format": "directory",
+      "path": "phases/phase5/",
+      "description": "Historical data definition report before the single-file graph export.",
+      "origin": "Versioned project phase deliverables"
+    },
+    {
+      "id": "M01",
+      "title": "Producer course template",
+      "version": "supplied",
+      "family": "method",
+      "format": "application/zip",
+      "path": "method/Tourism_KGE_Producer_Report_Template.zip",
+      "description": "Producer methodological instructions and source template.",
+      "origin": "Supplied course resources"
+    },
+    {
+      "id": "M02",
+      "title": "Project documentation rules",
+      "version": "1.0",
+      "family": "method",
+      "format": "text/plain",
+      "path": "method/Tourism_KGE_Documentation_Rules_v1_0.txt",
+      "description": "Naming, layout, status and contribution conventions.",
+      "origin": "Project rules"
+    },
+    {
+      "id": "L01",
+      "title": "Source terms",
+      "version": "1.1",
+      "family": "language",
+      "format": "text/csv",
+      "path": "phase5/aligned/lexical_terms.csv",
+      "description": "Source forms, lookup keys, target concepts, language candidates and source locators.",
+      "origin": "Phase3 vocabulary and Phase4 alignment"
+    },
+    {
+      "id": "K01",
+      "title": "Knowledge teleontology",
+      "version": "1.1",
+      "family": "knowledge",
+      "format": "text/turtle",
+      "path": "phase5/model/02_Knowledge_Teleontology_v1_1.ttl",
+      "description": "Bilingual concepts, classes, properties, rules and SHACL shapes.",
+      "origin": "Phase4 model"
+    },
+    {
+      "id": "K02",
+      "title": "Controlled registers",
+      "version": "1.1",
+      "family": "knowledge",
+      "format": "directory",
+      "path": "phase5/registers/",
+      "description": "Concepts, property signatures, cleanup rules, tests, exceptions and CQ contracts.",
+      "origin": "Phase4 handoff"
+    },
+    {
+      "id": "D01",
+      "title": "Source and evidence registers",
+      "version": "1.1",
+      "family": "provenance",
+      "format": "directory",
+      "path": "phase5/provenance/",
+      "description": "Source identifiers, attribution, checked dates, access and reuse terms, evidence locators, and retained source records.",
+      "origin": "Phase2 evidence collection and later retained projections"
+    },
+    {
+      "id": "D02",
+      "title": "Aligned data",
+      "version": "1.1",
+      "family": "data",
+      "format": "directory",
+      "path": "phase5/aligned/",
+      "description": "Selected claims, lexical terms, inherited statements, evidence and typed values.",
+      "origin": "Phase4 data alignment"
+    },
+    {
+      "id": "D03",
+      "title": "Resolution and mapping",
+      "version": "1.1",
+      "family": "data",
+      "format": "directory",
+      "path": "phase5/mapping/",
+      "description": "Row dispositions, entity keys, raw and normalized values, trace from source cell to RDF statement.",
+      "origin": "Phase5 data definition"
+    },
+    {
+      "id": "D04",
+      "title": "Phase5 graph layer",
+      "version": "1.1",
+      "family": "data",
+      "format": "text/turtle",
+      "path": "phase5/graph/phase5.ttl",
+      "description": "Phase5 source metadata, mapped data and qualified propositions.",
+      "origin": "Phase5 mapping"
+    },
+    {
+      "id": "D05",
+      "title": "Final knowledge graph",
+      "version": "1.2",
+      "family": "final KG",
+      "format": "text/turtle",
+      "path": "Tourism_KGE_Final_KG_v1_2.ttl",
+      "description": "Standalone graph with 9,660 triples and 82 qualified statements. UTF-8, explicit literal datatypes.",
+      "origin": "Graph-isomorphic export of four RDF inputs listed in phase5/code/common.py"
+    },
+    {
+      "id": "Q01",
+      "title": "Executable evaluation and fixtures",
+      "version": "1.1",
+      "family": "evaluation",
+      "format": "directory",
+      "path": "phase5/code/",
+      "description": "CQ implementation, graph build and validation. Synthetic fixtures are in phase5/checks/fixtures/.",
+      "origin": "Phase5 v1.1 executable pilot"
+    },
+    {
+      "id": "Q02",
+      "title": "Query and validation outcomes",
+      "version": "1.1",
+      "family": "evaluation",
+      "format": "directory",
+      "path": "phase5/results/",
+      "description": "15 query contracts and results, test inputs, expected outputs, observed outputs and status.",
+      "origin": "Executed on pilot graph or isolated test inputs as indicated per test"
+    },
+    {
+      "id": "Q03",
+      "title": "Query examples",
+      "version": "1.1",
+      "family": "evaluation",
+      "format": "directory",
+      "path": "phase5/queries/",
+      "description": "SPARQL for qualified evidence and legal identity joins.",
+      "origin": "Phase5 queries"
+    },
+    {
+      "id": "Q04",
+      "title": "Class populations",
+      "version": "1.2",
+      "family": "evaluation",
+      "format": "text/csv",
+      "path": "metadata/class-populations.csv",
+      "description": "Direct instance counts by project class, including zero counts. No inference.",
+      "origin": "Computed from the final KG"
+    },
+    {
+      "id": "P01",
+      "title": "English project report",
+      "version": "1.2",
+      "family": "report",
+      "format": "application/pdf",
+      "path": "Tourism_KGE_Project_Report_v1_2.pdf",
+      "description": "Full Producer project report, §9, evaluation, metadata, revision history and open issues.",
+      "origin": "Phase1–5 records and repeatable evaluation of this distribution"
+    },
+    {
+      "id": "P02",
+      "title": "Editable report sources",
+      "version": "1.2",
+      "family": "report",
+      "format": "directory",
+      "path": "report_source/",
+      "description": "XeLaTeX main document, section sources and artwork.",
+      "origin": "Project report v1.2"
+    },
+    {
+      "id": "D06",
+      "title": "Data dictionary and handoff",
+      "version": "1.1",
+      "family": "documentation",
+      "format": "directory",
+      "path": "phase5/documentation/",
+      "description": "Identifier schemes, field meanings, evidence limits, role statements, F06 expectations and handoff.",
+      "origin": "Phase5 project documentation"
+    }
+  ]
+}

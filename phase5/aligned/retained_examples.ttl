@@ -1,0 +1,147 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix lex: <https://example.org/tourism-kge/concept/> .
+@prefix type: <https://example.org/tourism-kge/type/> .
+@prefix rel: <https://example.org/tourism-kge/relation/> .
+@prefix val: <https://example.org/tourism-kge/value/> .
+@prefix up: <https://example.org/tourism-kge/upstream/> .
+@prefix demo: <https://example.org/tourism-kge/synthetic/> .
+
+up:CLM-016 a type:C025 ; rel:R044 up:GEO-001 ; rel:R045 rel:R002 ; rel:R046 val:C041 ; rel:R048 val:C077 ; rel:R047 up:EVD-016 .
+up:EVD-016 a type:C026 ; rel:R049 "2026-11-18"^^xsd:date ; rel:R054 "DOC-016 | DOC-007 See > Turtle Rock холбоосын Map URL lat/lon; L75–76" ; rel:R063 "https://en.wikivoyage.org/wiki/Special:Map/17/47.907533/107.422879/en"^^xsd:anyURI .
+up:CLM-094 a type:C025 ; rel:R044 up:GEO-005 ; rel:R045 rel:R002 ; rel:R046 val:C045 ; rel:R048 val:C077 ; rel:R047 up:EVD-094 .
+up:EVD-094 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-061 | Printed pp.70–71, M2 table point 8; extracted L2866" ; rel:R063 "https://mecc.gov.mn/storage/links/%D0%93%D0%A2%D0%91%D0%A6%D0%93-%D0%94%D0%A3%D0%9D%D0%94%D0%AB%D0%9D%20%D0%A2%D0%90%D0%99%D0%9B%D0%90%D0%9D08.28.pdf"^^xsd:anyURI .
+up:CLM-078 a type:C025 ; rel:R044 up:DeluxeGerToilet ; rel:R045 rel:R040 ; rel:R046 val:C055 ; rel:R048 val:C077 ; rel:R047 up:EVD-078 .
+up:EVD-078 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-051 | Deluxe Ger L38–40, L54–64" ; rel:R063 "https://www.tereljlodge.com/accommodations"^^xsd:anyURI .
+up:CLM-091 a type:C025 ; rel:R044 up:RidingOffer ; rel:R045 rel:R040 ; rel:R046 val:C057 ; rel:R048 val:C077 ; rel:R047 up:EVD-091 .
+up:EVD-091 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-058 | Important travel information L156–164" ; rel:R063 "https://www.eckashatour.com/en/tours/terelj-national-park"^^xsd:anyURI .
+up:CLM-071 a type:C025 ; rel:R044 up:LodgeActivityOffer ; rel:R045 rel:R041 ; rel:R046 val:C081 ; rel:R048 val:C077 ; rel:R047 up:EVD-071 .
+up:EVD-071 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-050 | Activities and stay, L41" ; rel:R063 "https://www.tereljlodge.com/activities-and-stay"^^xsd:anyURI .
+up:CLM-072 a type:C025 ; rel:R044 up:LodgeActivityOffer ; rel:R045 rel:R041 ; rel:R046 val:C082 ; rel:R048 val:C077 ; rel:R047 up:EVD-072 .
+up:EVD-072 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-050 | Activities and stay, L48" ; rel:R063 "https://www.tereljlodge.com/activities-and-stay"^^xsd:anyURI .
+up:CLM-073 a type:C025 ; rel:R044 up:LodgeActivityOffer ; rel:R045 rel:R041 ; rel:R046 val:C083 ; rel:R048 val:C077 ; rel:R047 up:EVD-073 .
+up:EVD-073 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-050 | Activities and stay, L55" ; rel:R063 "https://www.tereljlodge.com/activities-and-stay"^^xsd:anyURI .
+up:CLM-074 a type:C025 ; rel:R044 up:LodgeActivityOffer ; rel:R045 rel:R041 ; rel:R046 val:C084 ; rel:R048 val:C077 ; rel:R047 up:EVD-074 .
+up:EVD-074 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-050 | Activities and stay, L58" ; rel:R063 "https://www.tereljlodge.com/activities-and-stay"^^xsd:anyURI .
+up:CLM-075 a type:C025 ; rel:R044 up:LodgeActivityOffer ; rel:R045 rel:R041 ; rel:R046 val:C085 ; rel:R048 val:C077 ; rel:R047 up:EVD-075 .
+up:EVD-075 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-050 | Activities and stay, L62" ; rel:R063 "https://www.tereljlodge.com/activities-and-stay"^^xsd:anyURI .
+up:CLM-076 a type:C025 ; rel:R044 up:LodgeActivityOffer ; rel:R045 rel:R041 ; rel:R046 val:C086 ; rel:R048 val:C077 ; rel:R047 up:EVD-076 .
+up:EVD-076 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-050 | Activities and stay, L66" ; rel:R063 "https://www.tereljlodge.com/activities-and-stay"^^xsd:anyURI .
+up:CLM-077 a type:C025 ; rel:R044 up:LodgeActivityOffer ; rel:R045 rel:R041 ; rel:R046 val:C087 ; rel:R048 val:C077 ; rel:R047 up:EVD-077 .
+up:EVD-077 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-050 | Activities and stay, L69" ; rel:R063 "https://www.tereljlodge.com/activities-and-stay"^^xsd:anyURI .
+up:CLM-069 a type:C025 ; rel:R044 up:LodgeClosureInterval ; rel:R045 rel:R051 ; rel:R046 "2026-10-17"^^xsd:date ; rel:R048 val:C077 ; rel:R047 up:EVD-069 .
+up:EVD-069 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-049 | Thank You for an Incredible Season, L49–51" ; rel:R063 "https://www.tereljlodge.com/"^^xsd:anyURI .
+up:CLM-070 a type:C025 ; rel:R044 up:LodgeClosureInterval ; rel:R045 rel:R052 ; rel:R046 "2027-04-20"^^xsd:date ; rel:R048 val:C077 ; rel:R047 up:EVD-070 .
+up:EVD-070 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "DOC-049 | Season notice L51" ; rel:R063 "https://www.tereljlodge.com/"^^xsd:anyURI .
+up:GEO-001 a type:C003 .
+up:GEO-005 a type:C003 .
+up:DeluxeGerToilet a type:C020 .
+up:RidingOffer a type:C013 .
+up:LodgeActivityOffer a type:C013 .
+up:LodgeClosureInterval a type:C030 .
+up:Lodge a type:C021 .
+up:TICAdvertiser a type:C016 .
+up:TICProduct a type:C014 .
+up:RegistryAmicus a type:C019 .
+up:Registry2782111 a type:C019 .
+up:Registered2782111 a type:C018 .
+up:AmicusEntity a type:C018 .
+up:RegistryTourism a type:C040 .
+up:PlannedToilet a type:C020 .
+up:TurtleRock a type:C002 .
+up:ServiceSearch a type:C029 .
+up:CLM-083 a type:C025 ; rel:R044 up:TICAdvertiser ; rel:R045 rel:R027 ; rel:R046 up:TICProduct ; rel:R048 val:C077 ; rel:R047 up:EVD-083 .
+up:EVD-083 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "Title L34; itinerary L83–89" ; rel:R063 "https://www.touristinfocenter.mn/tourroute_more.aspx?itemid=10"^^xsd:anyURI .
+up:CLM-084 a type:C025 ; rel:R044 up:TICAdvertiser ; rel:R045 rel:R029 ; rel:R046 "info@joinme.mn; 7744 3939" ; rel:R048 val:C077 ; rel:R047 up:EVD-084 .
+up:EVD-084 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "Contact L111–115" ; rel:R063 "https://www.touristinfocenter.mn/tourroute_more.aspx?itemid=10"^^xsd:anyURI .
+up:CLM-059 a type:C025 ; rel:R044 up:RegistryAmicus ; rel:R045 rel:R037 ; rel:R046 "5532159" ; rel:R048 val:C077 ; rel:R047 up:EVD-059 .
+up:EVD-059 a type:C026 ; rel:R049 "2026-11-18"^^xsd:date ; rel:R054 "JSON /results/0/data/Регистрийн дугаар; /results/0/data/Оноосон нэр" ; rel:R063 "https://opendata.burtgel.gov.mn/api/datasets/companies/?field=%D0%9E%D0%BD%D0%BE%D0%BE%D1%81%D0%BE%D0%BD+%D0%BD%D1%8D%D1%80&q=%D0%90%D0%BC%D0%B8%D0%BA%D1%83%D1%81&match=exact"^^xsd:anyURI .
+up:CLM-064 a type:C025 ; rel:R044 up:Registered2782111 ; rel:R045 rel:R059 ; rel:R046 "Өндөр-Улаан трэвел"@mn ; rel:R048 val:C077 ; rel:R047 up:EVD-064 .
+up:EVD-064 a type:C026 ; rel:R049 "2026-11-18"^^xsd:date ; rel:R054 "JSON /results/0/data/Оноосон нэр; /results/0/data/Регистрийн дугаар" ; rel:R063 "https://opendata.burtgel.gov.mn/api/datasets/companies/?field=%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B9%D0%BD+%D0%B4%D1%83%D0%B3%D0%B0%D0%B0%D1%80&q=2782111&match=exact"^^xsd:anyURI .
+up:CLM-061 a type:C025 ; rel:R044 up:AmicusEntity ; rel:R045 rel:R083 ; rel:R046 up:RegistryTourism ; rel:R048 val:C077 ; rel:R047 up:EVD-061 .
+up:EVD-061 a type:C026 ; rel:R049 "2026-11-18"^^xsd:date ; rel:R054 "JSON /results/0/data/Үйл ажиллагаа/0/Үйл ажиллагааны чиглэл" ; rel:R063 "https://opendata.burtgel.gov.mn/api/datasets/companies/?field=%D0%9E%D0%BD%D0%BE%D0%BE%D1%81%D0%BE%D0%BD+%D0%BD%D1%8D%D1%80&q=%D0%90%D0%BC%D0%B8%D0%BA%D1%83%D1%81&match=exact"^^xsd:anyURI .
+up:CLM-093 a type:C025 ; rel:R044 up:PlannedToilet ; rel:R045 rel:R064 ; rel:R046 val:C064 ; rel:R048 val:C077 ; rel:R047 up:EVD-093 .
+up:EVD-093 a type:C026 ; rel:R049 "2026-11-19"^^xsd:date ; rel:R054 "Planned facilities L23" ; rel:R063 "https://mpa.gov.mn/page/20/news/detail/1958"^^xsd:anyURI .
+up:EVD-016 rel:R068 up:DOC-016 .
+up:DOC-016 a type:C090 .
+up:DOC-016 rel:R069 up:SRC-005 .
+up:SRC-005 a type:C091 .
+up:EVD-059 rel:R068 up:DOC-033 .
+up:DOC-033 a type:C090 .
+up:DOC-033 rel:R069 up:SRC-010 .
+up:SRC-010 a type:C091 .
+up:EVD-061 rel:R068 up:DOC-033 .
+up:DOC-033 a type:C090 .
+up:DOC-033 rel:R069 up:SRC-010 .
+up:SRC-010 a type:C091 .
+up:EVD-064 rel:R068 up:DOC-045 .
+up:DOC-045 a type:C090 .
+up:DOC-045 rel:R069 up:SRC-010 .
+up:SRC-010 a type:C091 .
+up:EVD-069 rel:R068 up:DOC-049 .
+up:DOC-049 a type:C090 .
+up:DOC-049 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-070 rel:R068 up:DOC-049 .
+up:DOC-049 a type:C090 .
+up:DOC-049 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-071 rel:R068 up:DOC-050 .
+up:DOC-050 a type:C090 .
+up:DOC-050 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-072 rel:R068 up:DOC-050 .
+up:DOC-050 a type:C090 .
+up:DOC-050 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-073 rel:R068 up:DOC-050 .
+up:DOC-050 a type:C090 .
+up:DOC-050 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-074 rel:R068 up:DOC-050 .
+up:DOC-050 a type:C090 .
+up:DOC-050 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-075 rel:R068 up:DOC-050 .
+up:DOC-050 a type:C090 .
+up:DOC-050 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-076 rel:R068 up:DOC-050 .
+up:DOC-050 a type:C090 .
+up:DOC-050 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-077 rel:R068 up:DOC-050 .
+up:DOC-050 a type:C090 .
+up:DOC-050 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-078 rel:R068 up:DOC-051 .
+up:DOC-051 a type:C090 .
+up:DOC-051 rel:R069 up:SRC-026 .
+up:SRC-026 a type:C091 .
+up:EVD-083 rel:R068 up:DOC-054 .
+up:DOC-054 a type:C090 .
+up:DOC-054 rel:R069 up:SRC-028 .
+up:SRC-028 a type:C091 .
+up:EVD-084 rel:R068 up:DOC-054 .
+up:DOC-054 a type:C090 .
+up:DOC-054 rel:R069 up:SRC-028 .
+up:SRC-028 a type:C091 .
+up:EVD-091 rel:R068 up:DOC-058 .
+up:DOC-058 a type:C090 .
+up:DOC-058 rel:R069 up:SRC-030 .
+up:SRC-030 a type:C091 .
+up:EVD-093 rel:R068 up:DOC-060 .
+up:DOC-060 a type:C090 .
+up:DOC-060 rel:R069 up:SRC-001 .
+up:SRC-001 a type:C091 .
+up:EVD-094 rel:R068 up:DOC-061 .
+up:DOC-061 a type:C090 .
+up:DOC-061 rel:R069 up:SRC-031 .
+up:SRC-031 a type:C091 .
+up:EntryRoleAssessment a type:C088 .
+up:EntryRoleAssessment rel:R066 val:C073 .
+up:EntryRoleAssessment rel:R074 rel:R001 .
+up:EntryRoleAssessment rel:R077 up:TurtleRock .
+up:EntryRoleAssessment rel:R079 "Retained points refer to a marker and a planned rest point. The visitor access point is unknown." .

@@ -1,0 +1,54 @@
+<https://example.org/tourism-kge/synthetic/p5/advertiser> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C016> .
+<https://example.org/tourism-kge/synthetic/p5/bridge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C025> .
+<https://example.org/tourism-kge/synthetic/p5/bridge> <https://example.org/tourism-kge/relation/R044> <https://example.org/tourism-kge/synthetic/p5/advertiser> .
+<https://example.org/tourism-kge/synthetic/p5/bridge> <https://example.org/tourism-kge/relation/R045> <https://example.org/tourism-kge/relation/R035> .
+<https://example.org/tourism-kge/synthetic/p5/bridge> <https://example.org/tourism-kge/relation/R046> <https://example.org/tourism-kge/synthetic/p5/legal> .
+<https://example.org/tourism-kge/synthetic/p5/bridge> <https://example.org/tourism-kge/relation/R047> <https://example.org/tourism-kge/synthetic/p5/evidence-bridge> .
+<https://example.org/tourism-kge/synthetic/p5/bridge> <https://example.org/tourism-kge/relation/R048> <https://example.org/tourism-kge/value/C077> .
+<https://example.org/tourism-kge/synthetic/p5/doc-publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C090> .
+<https://example.org/tourism-kge/synthetic/p5/doc-publisher> <https://example.org/tourism-kge/relation/R069> <https://example.org/tourism-kge/synthetic/p5/publisher> .
+<https://example.org/tourism-kge/synthetic/p5/doc-registry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C090> .
+<https://example.org/tourism-kge/synthetic/p5/doc-registry> <https://example.org/tourism-kge/relation/R069> <https://example.org/tourism-kge/synthetic/p5/registry> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-bridge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C026> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-bridge> <https://example.org/tourism-kge/relation/R049> "2026-11-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-bridge> <https://example.org/tourism-kge/relation/R054> "Isolated synthetic fixture / bridge" .
+<https://example.org/tourism-kge/synthetic/p5/evidence-bridge> <https://example.org/tourism-kge/relation/R068> <https://example.org/tourism-kge/synthetic/p5/doc-publisher> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-numberA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C026> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-numberA> <https://example.org/tourism-kge/relation/R049> "2026-11-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-numberA> <https://example.org/tourism-kge/relation/R054> "Isolated synthetic fixture / numberA" .
+<https://example.org/tourism-kge/synthetic/p5/evidence-numberA> <https://example.org/tourism-kge/relation/R068> <https://example.org/tourism-kge/synthetic/p5/doc-publisher> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-numberB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C026> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-numberB> <https://example.org/tourism-kge/relation/R049> "2026-11-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-numberB> <https://example.org/tourism-kge/relation/R054> "Isolated synthetic fixture / numberB" .
+<https://example.org/tourism-kge/synthetic/p5/evidence-numberB> <https://example.org/tourism-kge/relation/R068> <https://example.org/tourism-kge/synthetic/p5/doc-registry> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-records> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C026> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-records> <https://example.org/tourism-kge/relation/R049> "2026-11-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://example.org/tourism-kge/synthetic/p5/evidence-records> <https://example.org/tourism-kge/relation/R054> "Isolated synthetic fixture / records" .
+<https://example.org/tourism-kge/synthetic/p5/evidence-records> <https://example.org/tourism-kge/relation/R068> <https://example.org/tourism-kge/synthetic/p5/doc-registry> .
+<https://example.org/tourism-kge/synthetic/p5/legal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C018> .
+<https://example.org/tourism-kge/synthetic/p5/numberA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C025> .
+<https://example.org/tourism-kge/synthetic/p5/numberA> <https://example.org/tourism-kge/pilot/identifierScheme> "synthetic business ID" .
+<https://example.org/tourism-kge/synthetic/p5/numberA> <https://example.org/tourism-kge/pilot/issuer> <https://example.org/tourism-kge/synthetic/p5/registry> .
+<https://example.org/tourism-kge/synthetic/p5/numberA> <https://example.org/tourism-kge/relation/R044> <https://example.org/tourism-kge/synthetic/p5/legal> .
+<https://example.org/tourism-kge/synthetic/p5/numberA> <https://example.org/tourism-kge/relation/R045> <https://example.org/tourism-kge/relation/R037> .
+<https://example.org/tourism-kge/synthetic/p5/numberA> <https://example.org/tourism-kge/relation/R046> "TEST-001"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://example.org/tourism-kge/synthetic/p5/numberA> <https://example.org/tourism-kge/relation/R047> <https://example.org/tourism-kge/synthetic/p5/evidence-numberA> .
+<https://example.org/tourism-kge/synthetic/p5/numberA> <https://example.org/tourism-kge/relation/R048> <https://example.org/tourism-kge/value/C077> .
+<https://example.org/tourism-kge/synthetic/p5/numberB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C025> .
+<https://example.org/tourism-kge/synthetic/p5/numberB> <https://example.org/tourism-kge/pilot/identifierScheme> "synthetic business ID" .
+<https://example.org/tourism-kge/synthetic/p5/numberB> <https://example.org/tourism-kge/pilot/issuer> <https://example.org/tourism-kge/synthetic/p5/registry> .
+<https://example.org/tourism-kge/synthetic/p5/numberB> <https://example.org/tourism-kge/relation/R044> <https://example.org/tourism-kge/synthetic/p5/record> .
+<https://example.org/tourism-kge/synthetic/p5/numberB> <https://example.org/tourism-kge/relation/R045> <https://example.org/tourism-kge/relation/R037> .
+<https://example.org/tourism-kge/synthetic/p5/numberB> <https://example.org/tourism-kge/relation/R046> "TEST-001"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://example.org/tourism-kge/synthetic/p5/numberB> <https://example.org/tourism-kge/relation/R047> <https://example.org/tourism-kge/synthetic/p5/evidence-numberB> .
+<https://example.org/tourism-kge/synthetic/p5/numberB> <https://example.org/tourism-kge/relation/R048> <https://example.org/tourism-kge/value/C077> .
+<https://example.org/tourism-kge/synthetic/p5/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C091> .
+<https://example.org/tourism-kge/synthetic/p5/record> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C019> .
+<https://example.org/tourism-kge/synthetic/p5/records> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C025> .
+<https://example.org/tourism-kge/synthetic/p5/records> <https://example.org/tourism-kge/pilot/officialRegister> <https://example.org/tourism-kge/synthetic/p5/registry> .
+<https://example.org/tourism-kge/synthetic/p5/records> <https://example.org/tourism-kge/relation/R044> <https://example.org/tourism-kge/synthetic/p5/record> .
+<https://example.org/tourism-kge/synthetic/p5/records> <https://example.org/tourism-kge/relation/R045> <https://example.org/tourism-kge/relation/R036> .
+<https://example.org/tourism-kge/synthetic/p5/records> <https://example.org/tourism-kge/relation/R046> <https://example.org/tourism-kge/synthetic/p5/legal> .
+<https://example.org/tourism-kge/synthetic/p5/records> <https://example.org/tourism-kge/relation/R047> <https://example.org/tourism-kge/synthetic/p5/evidence-records> .
+<https://example.org/tourism-kge/synthetic/p5/records> <https://example.org/tourism-kge/relation/R048> <https://example.org/tourism-kge/value/C077> .
+<https://example.org/tourism-kge/synthetic/p5/registry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/tourism-kge/type/C091> .

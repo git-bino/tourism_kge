@@ -1,0 +1,41 @@
+\documentclass{knowdive}
+\usepackage{booktabs,array,tabularx,fancyhdr,lastpage,graphicx}
+\usepackage[table]{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\definecolor{ink}{HTML}{18343D}
+\definecolor{accent}{HTML}{135C63}
+\definecolor{pale}{HTML}{E7F0EF}
+\graphicspath{{images/}}
+\hypersetup{hypertexnames=false,colorlinks=true,linkcolor=ink,urlcolor=accent,pdftitle={Tourism Knowledge Graph | Project Report v1.2},pdfauthor={B. Ganbayar and S. Bolor-Erdene},pdfsubject={Ulaanbaatar to Gorkhi-Terelj pilot, ICSI500}}
+\renewcommand{\contentsname}{Index}
+\setcounter{tocdepth}{2}
+\newcommand{\RepoCover}{\textbf{Public GitHub repository}\\\url{https://github.com/git-bino/tourism_kge}}
+\renewcommand{\arraystretch}{1.13}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\caprow}{\rowcolor{pale}}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\basis}[1]{\par\smallskip{\small\color{accent}\textbf{Evidence.} #1}\par}
+\newcommand{\barhead}[2]{\fancyhf{}\fancyhead[L]{\small tourism\_KGE}\fancyhead[R]{\small Phase5 / v1.2}\fancyfoot[C]{\small #1}\renewcommand{\headrulewidth}{0.3pt}}
+\fancypagestyle{plain}{\barhead{Page \thepage\ / \pageref*{LastPage}}{}}
+\fancypagestyle{frontmatter}{\barhead{\thepage}{}}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{2em}
+\title{Tourism Knowledge Graph\\Project Report\\Data Definition}
+\docdata{Version 1.2 / Draft\\Gorkhi-Terelj D and UB access A\\16 December 2026}
+\author{S. Bolor-Erdene, Project Manager\\B. Ganbayar, Data Scientist}
+\revisionhistory{
+\revision{P1 v2.0}{B. Ganbayar, Data Scientist; S. Bolor-Erdene, PM}{Ganbayar developed the purpose, scope, scenarios, questions and conceptual ER content. Bolor-Erdene reviewed the earlier Phase1 content.}
+\revision{P2 v1.1}{B. Ganbayar, research lead}{Prepared the classifications, claim and evidence registers, reconciled the 15 questions with the study area and consolidated the report and dataset.}
+\revision{P3 v1.2}{B. Ganbayar, data and research; S. Bolor-Erdene, PM and reviewer}{Ganbayar carried out the data and research work. Both reviewed four evidence cases. Bolor-Erdene decided which findings to include and authorised continuation of the reviewed work.}
+\revision{P4 v1.1}{B. Ganbayar, model decisions and tests; S. Bolor-Erdene, test review}{Ganbayar selected endpoint validation, separate status dimensions and query-time evaluation. He performed the Phase4 technical tests. Bolor-Erdene reviewed those tests.}
+\revision{P5 v1.1--1.2}{B. Ganbayar, Data Scientist}{Researched, corrected and improved the project data. Requested the repair of eight competency queries identified by the audit. Contributions are recorded at the activity level.}
+\revision{P5 v1.1--1.2}{S. Bolor-Erdene, Project Manager}{Reviewed the research, handled research approvals and clarified open issues, as reported by the team. Designated to submit the final assignment on behalf of both authors.}
+}
+\begin{document}
+\maketitle
+\pagenumbering{arabic}\pagestyle{plain}\normalsize\setstretch{1.06}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.42em}
+\input{section/body}
+\end{document}

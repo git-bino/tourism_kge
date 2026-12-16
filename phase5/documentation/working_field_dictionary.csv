@@ -1,0 +1,146 @@
+﻿sheet,field,meaning,datatype,requirement,empty_means
+Decisions,decision_id,Decision id for this Decisions record.,text,Present in this release,No blanks in this release.
+Decisions,decision_mn,Decision mn for this Decisions record.,text,Present in this release,No blanks in this release.
+Decisions,decision_en,Decision en for this Decisions record.,text,Present in this release,No blanks in this release.
+Decisions,basis,Source or design basis of the decision or issue.,text,Present in this release,No blanks in this release.
+Decisions,tradeoff,Tradeoff for this Decisions record.,text,Present in this release,No blanks in this release.
+Decisions,status,"Explicit project, decision or acceptance status for this record.",text,Present in this release,No blanks in this release.
+Concepts,concept_id,Concept id for this Concepts record.,text,Present in this release,No blanks in this release.
+Concepts,key,Stable human-readable key associated with a numeric project ID.,text,Present in this release,No blanks in this release.
+Concepts,mn,Preferred Mongolian label.,text,Present in this release,No blanks in this release.
+Concepts,en,Preferred English label.,text,Present in this release,No blanks in this release.
+Concepts,definition,Meaning of the model item.,text,Present in this release,No blanks in this release.
+Concepts,role,"Semantic or project role, according to the register.",text,Present in this release,No blanks in this release.
+Concepts,parent_or_family,Parent class key for a type or class of a controlled individual.,text,Conditional,No parent class asserted or literal vocabulary entry.
+Concepts,disposition,"Phase4 decision on retaining, refining or adding the element.",text,Present in this release,No blanks in this release.
+Concepts,scope,Boundary on use of this concept.,text,Present in this release,No blanks in this release.
+Concepts,CQ_IDs,Applicable current competency-question IDs.,text,Present in this release,No blanks in this release.
+Concepts,source,"Upstream terminology, method or rule reference.",text,Present in this release,No blanks in this release.
+Relations,relation_id,Relation id for this Relations record.,text,Present in this release,No blanks in this release.
+Relations,key,Stable human-readable key associated with a numeric project ID.,text,Present in this release,No blanks in this release.
+Relations,mn,Preferred Mongolian label.,text,Present in this release,No blanks in this release.
+Relations,en,Preferred English label.,text,Present in this release,No blanks in this release.
+Relations,domain,Permitted subject types; | denotes alternatives.,text,Present in this release,No blanks in this release.
+Relations,range,"Permitted object types, literal datatype or enumerated value; | denotes alternatives.",text,Present in this release,No blanks in this release.
+Relations,direction,Direction for this Relations record.,text,Present in this release,No blanks in this release.
+Relations,definition,Meaning of the model item.,text,Present in this release,No blanks in this release.
+Relations,condition,Condition for this Relations record.,text,Present in this release,No blanks in this release.
+Relations,disposition,"Phase4 decision on retaining, refining or adding the element.",text,Present in this release,No blanks in this release.
+Relations,CQ_IDs,Applicable current competency-question IDs.,text,Present in this release,No blanks in this release.
+Relations,source,"Upstream terminology, method or rule reference.",text,Present in this release,No blanks in this release.
+CleaningRules,rule_id,Rule applied or evaluated; look up the ID in Rules or CleaningRules.,text,Present in this release,No blanks in this release.
+CleaningRules,field_scope,Field scope for this CleaningRules record.,text,Present in this release,No blanks in this release.
+CleaningRules,procedure,Procedure for this CleaningRules record.,text,Present in this release,No blanks in this release.
+CleaningRules,limit,Limit for this CleaningRules record.,text,Present in this release,No blanks in this release.
+CleanClaims,CLM_ID,Clm id for this CleanClaims record.,text,Present in this release,No blanks in this release.
+CleanClaims,filter_id,Filter id for this CleanClaims record.,text,Present in this release,No blanks in this release.
+CleanClaims,selection,Phase3 claim-use disposition.,text,Present in this release,No blanks in this release.
+CleanClaims,subject_raw,Subject raw for this CleanClaims record.,text,Present in this release,No blanks in this release.
+CleanClaims,raw_value,Exact original source string or retained calculation-input string.,text,Present in this release,No blanks in this release.
+CleanClaims,clean_value,Derived lexical or typed value after the stated transformation.,text,Present in this release,No blanks in this release.
+CleanClaims,value_type,Interpretation of the derived value in this register.,text,Present in this release,No blanks in this release.
+CleanClaims,raw_unit,Unit in the unchanged upstream row.,text,Conditional,Original source field did not give a separate unit.
+CleanClaims,clean_unit,Unit after model-dependent formatting.,text,Conditional,No unit defined for this text or value.
+CleanClaims,value_role,"Scope of the typed value, such as inclusive closure start or published marker.",text,Conditional,No additional value role assigned.
+CleanClaims,latitude,Decimal angular latitude under the recorded interpretation.,decimal lexical form,Conditional,No processed coordinate pair.
+CleanClaims,longitude,Decimal angular longitude under the recorded interpretation.,decimal lexical form,Conditional,No processed coordinate pair.
+CleanClaims,datum_status,Evidence status of the coordinate reference system; conversion of notation does not verify it.,text,Conditional,Row is not a processed coordinate pair.
+CleanClaims,rule_id,Rule applied or evaluated; look up the ID in Rules or CleaningRules.,text,Present in this release,No blanks in this release.
+CleanClaims,original_normalized,Upstream normalised value preserved separately from the derived value.,text,Conditional,No original normalisation recorded.
+CleanClaims,original_missing,Original description of a data gap. Blank does not mean complete.,text,Conditional,Original field blank; no reason inferred.
+CleanClaims,conditions,Conditions for this CleanClaims record.,text,Present in this release,No blanks in this release.
+CleanClaims,source_status,Unchanged Phase2 verification status.,text,Present in this release,No blanks in this release.
+CleanClaims,valid_from_source,Original source validity start with its recorded meaning.,text,Conditional,No start recorded in this field.
+CleanClaims,valid_to_source,Original source validity end with its recorded meaning.,text,Conditional,No end recorded in this field.
+CleanClaims,checked_at,Original source inspection date.,ISO date encoded as text,Present in this release,No blanks in this release.
+CleanClaims,EVD_ID,Stable evidence reference.,text,Present in this release,No blanks in this release.
+CleanClaims,DOC_ID,Stable retained document reference.,text,Present in this release,No blanks in this release.
+CleanClaims,SRC_ID,External source-register identifier. Internal calculations have no direct source; follow input_CLMs.,text,Conditional,Internal calculation. Follow CALC_ID and input_CLMs.
+CleanClaims,source_url,Original evidence location from the retained register.,text,Present in this release,No blanks in this release.
+CleanClaims,locator,"Location in the retained source, document or page.",text,Present in this release,No blanks in this release.
+CleanClaims,CALC_ID,Original calculation register ID.,text,Conditional,Not an upstream distance calculation.
+CleanClaims,input_CLMs,Two original source claims used for the internal distance calculation.,text,Conditional,Not an upstream distance calculation.
+CleanClaims,CQ_IDs,Applicable current competency-question IDs.,text,Present in this release,No blanks in this release.
+Transforms,transform_id,Stable identifier of the logged transformation.,text,Present in this release,No blanks in this release.
+Transforms,record_id,Record id for this Transforms record.,text,Present in this release,No blanks in this release.
+Transforms,field,Field or transition recorded by the change.,text,Present in this release,No blanks in this release.
+Transforms,raw_value,Exact original source string or retained calculation-input string.,text,Present in this release,No blanks in this release.
+Transforms,raw_unit,Unit in the unchanged upstream row.,text,Conditional,Original source field did not give a separate unit.
+Transforms,clean_value,Derived lexical or typed value after the stated transformation.,text,Present in this release,No blanks in this release.
+Transforms,clean_unit,Unit after model-dependent formatting.,text,Conditional,No unit defined for this text or value.
+Transforms,rule_id,Rule applied or evaluated; look up the ID in Rules or CleaningRules.,text,Present in this release,No blanks in this release.
+Transforms,reason,Reason for this Transforms record.,text,Present in this release,No blanks in this release.
+Transforms,validation,Result of the transformation-specific check.,text,Present in this release,No blanks in this release.
+Transforms,evidence,Evidence for this Transforms record.,text,Present in this release,No blanks in this release.
+LexicalKeys,term_id,Term id for this LexicalKeys record.,text,Present in this release,No blanks in this release.
+LexicalKeys,source_form,Source form for this LexicalKeys record.,text,Present in this release,No blanks in this release.
+LexicalKeys,lookup_key,"Case-folded, NFC-normalised lookup string. Never use alone for merging entities.",text,Present in this release,No blanks in this release.
+LexicalKeys,concept_id,Concept id for this LexicalKeys record.,text,Present in this release,No blanks in this release.
+LexicalKeys,filter_id,Filter id for this LexicalKeys record.,text,Present in this release,No blanks in this release.
+LexicalKeys,mn_candidate,Mn candidate for this LexicalKeys record.,text,Conditional,No candidate in the source register.
+LexicalKeys,en_candidate,En candidate for this LexicalKeys record.,text,Conditional,No candidate in the source register.
+LexicalKeys,context,Context for this LexicalKeys record.,text,Present in this release,No blanks in this release.
+LexicalKeys,use_limit,Use limit for this LexicalKeys record.,text,Present in this release,No blanks in this release.
+LexicalKeys,DOC_ID,Stable retained document reference.,text,Present in this release,No blanks in this release.
+LexicalKeys,locator,"Location in the retained source, document or page.",text,Present in this release,No blanks in this release.
+LexicalKeys,rule_id,Rule applied or evaluated; look up the ID in Rules or CleaningRules.,text,Present in this release,No blanks in this release.
+LexicalKeys,CQ_IDs,Applicable current competency-question IDs.,text,Present in this release,No blanks in this release.
+CQCoverage,CQ_ID,Cq id for this CQCoverage record.,text,Present in this release,No blanks in this release.
+CQCoverage,question,Question for this CQCoverage record.,text,Present in this release,No blanks in this release.
+CQCoverage,answer_format,Answer format for this CQCoverage record.,text,Present in this release,No blanks in this release.
+CQCoverage,conditions,Conditions for this CQCoverage record.,text,Present in this release,No blanks in this release.
+CQCoverage,knowledge_needed,Knowledge needed for this CQCoverage record.,text,Present in this release,No blanks in this release.
+CQCoverage,eligibility,Eligibility for this CQCoverage record.,text,Present in this release,No blanks in this release.
+CQCoverage,relation_ids,IDs of the model properties used in the required paths and validation checks.,text,Present in this release,No blanks in this release.
+CQCoverage,concept_ids,IDs of the vocabulary entries and endpoint types needed by this contract.,text,Present in this release,No blanks in this release.
+CQCoverage,rule_id,Rule applied or evaluated; look up the ID in Rules or CleaningRules.,text,Present in this release,No blanks in this release.
+CQCoverage,model_coverage,Phase4 expressibility judgement; separate from observed sources.,text,Present in this release,No blanks in this release.
+CQCoverage,case_ids,IDs of retained reproducible focal tests for this question.,text,Present in this release,No blanks in this release.
+CQCoverage,source_coverage,Retained evidence sufficiency against the full question.,text,Present in this release,No blanks in this release.
+CQCoverage,source_answer,Bounded content supported by the retained source assessment.,text,Present in this release,No blanks in this release.
+CQCoverage,open_evidence,Open evidence for this CQCoverage record.,text,Present in this release,No blanks in this release.
+CQCoverage,fallback,"Output when a required input is missing, contradictory or insufficient.",text,Present in this release,No blanks in this release.
+CQCoverage,issue_ids,Open data or model issues linked to the question.,text,Present in this release,No blanks in this release.
+CQCoverage,source_chain,Claim → evidence → document → source; internal calculation traces branch to input claims.,text,Present in this release,No blanks in this release.
+CQCoverage,source_detail,Point of entry into the original row-level evidence.,text,Present in this release,No blanks in this release.
+Rules,rule_id,Rule applied or evaluated; look up the ID in Rules or CleaningRules.,text,Present in this release,No blanks in this release.
+Rules,kind,Kind for this Rules record.,text,Present in this release,No blanks in this release.
+Rules,CQ_IDs,Applicable current competency-question IDs.,text,Present in this release,No blanks in this release.
+Rules,inputs,Inputs for this Rules record.,text,Present in this release,No blanks in this release.
+Rules,preconditions,Preconditions for this Rules record.,text,Present in this release,No blanks in this release.
+Rules,permitted,Output that the rule may support when its conditions hold.,text,Present in this release,No blanks in this release.
+Rules,unsupported,Interpretation that the rule does not license.,text,Present in this release,No blanks in this release.
+Rules,fallback,"Output when a required input is missing, contradictory or insufficient.",text,Present in this release,No blanks in this release.
+Rules,temporal_scope,Temporal scope for this Rules record.,text,Present in this release,No blanks in this release.
+Rules,positive_case,Positive case for this Rules record.,text,Present in this release,No blanks in this release.
+Rules,counter_case,Counter case for this Rules record.,text,Present in this release,No blanks in this release.
+Rules,source,"Upstream terminology, method or rule reference.",text,Present in this release,No blanks in this release.
+Rules,verification,Verification for this Rules record.,text,Present in this release,No blanks in this release.
+Tests,test_id,Test id for this Tests record.,text,Present in this release,No blanks in this release.
+Tests,suite,Suite for this Tests record.,text,Present in this release,No blanks in this release.
+Tests,rule_id,Rule applied or evaluated; look up the ID in Rules or CleaningRules.,text,Present in this release,No blanks in this release.
+Tests,input_ref,"Actual input fixture, source IDs or explicit synthetic perturbation.",text,Present in this release,No blanks in this release.
+Tests,expected,Expected for this Tests record.,text,Present in this release,No blanks in this release.
+Tests,actual,Actual for this Tests record.,text,Present in this release,No blanks in this release.
+Tests,result,Result for this Tests record.,text,Present in this release,No blanks in this release.
+Tests,difference,Difference between observed and expected when a test fails.,text,Conditional,No deviation on a passing test.
+Issues,issue_id,Issue id for this Issues record.,text,Present in this release,No blanks in this release.
+Issues,CQ_IDs,Applicable current competency-question IDs.,text,Present in this release,No blanks in this release.
+Issues,issue,Issue for this Issues record.,text,Present in this release,No blanks in this release.
+Issues,basis,Source or design basis of the decision or issue.,text,Present in this release,No blanks in this release.
+Issues,treatment,Treatment for this Issues record.,text,Present in this release,No blanks in this release.
+Issues,owner,Owner for this Issues record.,text,Present in this release,No blanks in this release.
+Issues,status,"Explicit project, decision or acceptance status for this record.",text,Present in this release,No blanks in this release.
+Exceptions,case_id,Case id for this Exceptions record.,text,Present in this release,No blanks in this release.
+Exceptions,kind,Kind for this Exceptions record.,text,Present in this release,No blanks in this release.
+Exceptions,records,Records for this Exceptions record.,text,Present in this release,No blanks in this release.
+Exceptions,issue,Issue for this Exceptions record.,text,Present in this release,No blanks in this release.
+Exceptions,handling,Treatment for the specific mismatch.,text,Present in this release,No blanks in this release.
+Exceptions,next_work,Next work for this Exceptions record.,text,Present in this release,No blanks in this release.
+Contributions,person,Person for this Contributions record.,text,Present in this release,No blanks in this release.
+Contributions,role,"Semantic or project role, according to the register.",text,Present in this release,No blanks in this release.
+Contributions,contribution,Contribution for this Contributions record.,text,Present in this release,No blanks in this release.
+Acceptance,check_id,Check id for this Acceptance record.,text,Present in this release,No blanks in this release.
+Acceptance,criterion,Criterion for this Acceptance record.,text,Present in this release,No blanks in this release.
+Acceptance,status,"Explicit project, decision or acceptance status for this record.",text,Present in this release,No blanks in this release.
+Acceptance,evidence,Evidence for this Acceptance record.,text,Present in this release,No blanks in this release.

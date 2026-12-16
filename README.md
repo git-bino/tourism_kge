@@ -1,0 +1,44 @@
+# Tourism Knowledge Graph
+
+**Version 1.2 · 16 December 2026 · Draft for project-manager review**
+
+Project repository: [https://github.com/git-bino/tourism_kge](https://github.com/git-bino/tourism_kge).
+
+The Ulaanbaatar–Gorkhi-Terelj tourism pilot connects bilingual terminology, a knowledge model and source-qualified observations. It covers the destination rectangle and its documented Ulaanbaatar access corridor. Tourism evidence is frozen at 19 November 2026.
+
+## Course submission
+
+1. `Tourism_KGE_Project_Report_v1_2.pdf` is the English report, including all twelve Producer sections, the Revision History, both authors’ contributions, metadata and evaluation.
+2. `Tourism_KGE_Final_KG_v1_2.ttl` is the standalone final graph. Load it once as Turtle into an RDF viewer with inference disabled to reproduce the reported direct counts. Its 9,660 triples include 82 qualified statements. It uses the N-Triples subset of Turtle to preserve source literal datatypes. No separate import is required.
+
+S. Bolor-Erdene, Project Manager, is the designated submitter. The two submission files are listed above. The versioned inputs, supporting resources and checks are listed below.
+
+## Resources
+
+| Path | Contents |
+| --- | --- |
+| `metadata/resource-catalog.json` | Resource descriptions, versions, paths, formats, provenance, rights and current distribution status |
+| `metadata/class-populations.csv` | Direct type counts for all 48 declared project classes |
+| `phases/phase1/` through `phases/phase5/` | Versioned reports and phase deliverables used for this edition. Earlier standard dataset archives contain editable tables, phase sources, field dictionaries and supporting resources. |
+| `phase5/` | Live model, four source RDF files, data registers, row and statement mappings, retained evidence, query code, fixtures, expected and observed results, and the original technical manifest |
+| `method/` | Course Producer template and project documentation rules |
+| `report_source/` | Editable report, NUM logo and conceptual ER artwork. Compile `main.tex` with XeLaTeX twice with the listed files in place. |
+| `phase5_export.py` | Rebuild the standalone graph and compare it with the original four graphs |
+| `SHA256SUMS` | SHA-256 hashes of all other distributed files |
+
+## Reproduce
+
+Use Python 3.10 or newer. The tested versions are RDFLib 7.6.0 and pySHACL 0.40.2. Run from the repository root.
+
+```sh
+python -m pip install -r phase5/requirements.txt
+python phase5/code/verify_manifest.py
+python phase5/code/validate.py
+python phase5/code/query.py CQ15 --day 2026-12-05 --cutoff 2026-11-19
+python phase5/code/query.py all
+python phase5_export.py
+```
+
+The first check verifies 123 technical files. The validation register has 114 passing checks, including 50 F06 regressions and SHACL validation on the real graph. The export check reparses the standalone Turtle, compares RDF graph isomorphism and compares the complete outputs of all fifteen questions with the original graph union. The four-input queries and the single-file queries produce the same answers. `phase5/queries/qualified_evidence.rq` can also be run directly against the standalone Turtle.
+
+Retained external evidence is source-scoped. Follow CLM → EVD → DOC → SRC, or follow a calculation to its input claims. A business registry record supports business identity within its recorded scope. Missing evidence and qualified advertisements have explicit limits. See the source register, individual document records, and each historical package’s attribution notes for reuse conditions.

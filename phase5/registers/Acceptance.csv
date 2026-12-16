@@ -1,0 +1,16 @@
+﻿check_id,criterion,status,evidence
+AC01,Read the inputs and agree the model choices before building,met,"Phase3 v1.2, Producer method and three accepted P4 decisions."
+AC02,"Maintain scope, cutoffs, languages and inherited decisions",met,CQCoverage reproduces the original 15 contracts. Scope and dates are documented.
+AC03,Cover all three Producer activities,met,"Report section 8, Concepts/Relations, CleanClaims/Transforms."
+AC04,Decide provisional relation signatures and preserve IDs,met,Relation review includes all 63 upstream IDs and explains retained/refined/split signatures.
+AC05,"Check five distinctions, positive and insufficient cases",met,"Tests, RC01–RC04, ACT-SCOPE, REG-SERVICE, ROAD-BUS and synthetic pairs."
+AC06,Preserve uncertainty on evidence-poor real cases,met,"CQ01 and CQ09 examples, located evidence, field and identity assessments."
+AC07,Complete individual bilingual terminology review (upstream A03),partial,Bilingual terms retained; per-term research-team disposition unrecorded.
+AC08,Complete release-specific UKC direct checks (upstream A04),partial,"7 provisional source comparisons, 140 access-blocked and 3 unchecked."
+AC09,"Preserve upstream claims, dates and lineage",met,97 raw claims and associated evidence; internal calculations point to both inputs.
+AC10,Track model-dependent changes,met,"CleanClaims, LexicalKeys, Transforms, Exceptions and CleaningRules."
+AC11,Separate model expressibility and evidence sufficiency on 15 CQs,met,"All 15 have contract, selected elements, rule, fallback, assessment, source and gap."
+AC12,Keep Phase5 implementation and final evaluation separate,met,Handoff reserves entity resolution and full mapping for Phase5.
+AC13,Research-team review of the entire Phase4 release,not assessed,The three accepted design choices are the recorded scope of approval.
+AC14,Submission and academic assessment,not assessed,No Phase4 receipt or academic assessment is recorded.
+AC15,Report conditional Phase5 readiness,met,"Five-part handoff specifies available model, review and evidence dependencies."

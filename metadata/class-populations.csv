@@ -1,0 +1,49 @@
+class_id,english_label,explicitly_typed_subjects
+C001,Place,2
+C002,Visitor attraction,8
+C003,Location point,6
+C004,Point role,5
+C005,Search region,0
+C006,Route,2
+C007,Route segment,0
+C008,Itinerary,1
+C009,Transit stop,0
+C010,Bus service,0
+C011,Service calendar,0
+C012,Scheduled departure,0
+C013,Service offer,3
+C014,Tour product,3
+C015,Brand,1
+C016,Advertiser,4
+C017,Listing platform,0
+C018,Legal entity,2
+C019,Official registration record,2
+C020,Facility,3
+C021,Accommodation facility,4
+C022,Food-service venue,4
+C023,Activity category,9
+C024,Operating notice,11
+C025,Statement,82
+C026,Evidence record,91
+C027,Distance observation,3
+C028,Service category,7
+C029,Search coverage,1
+C030,Validity interval,1
+C031,Evidence or operating status,17
+C032,Access policy,3
+C033,Travel mode,3
+C034,Restaurant,0
+C038,Distance method,3
+C039,Lexical label,3
+C040,Registered business activity,2
+C088,Field assessment,1
+C089,Answer assessment,0
+C090,Document,64
+C091,Source,34
+C092,Operating state,5
+C093,Identity state,2
+C094,Missing-data state,4
+C095,Evidence basis,4
+C096,Offer state,1
+C097,Itinerary visit,0
+C098,Service delivery,0

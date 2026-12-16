@@ -1,0 +1,18 @@
+﻿source_file,version,role,sha256,verification_and_location
+Pasted text(3).txt,P5-001 v1.0 Draft,"Execution brief, scope and acceptance",b652b580e67bbb33b4c5a4fe6863df00c0fa734f99677801d4a020940a844178,Task input only; excluded from graph
+01_Project_Report_v1_1(2).pdf,Phase4 v1.1,"English report; §§2, 8–12 and revision history",feafdab6b19497f2fe3cd030ad82f678a005c4e6ebae2ee0fdb8e0191b49e81c,11-page baseline report; §§1–8 continued in new English report
+Phase4_Audit_MN(1).pdf,2026-12-09,"Audit: CQ09, historical paths, individual contribution",54edf4c2d1dd794a4bc45f9825a0a7cbc936e0cfd1454a363c80e3cd6354847c,"3-page audit, pp. 1–3"
+02_Knowledge_Teleontology_v1_1(2).ttl,Phase4 v1.1,"Unchanged teleontology, constraints, questions and rules",3f56bb5a92442bb8b789ca4f36a9981a9554702f610c64d8241aa40e0d1c9e89,model/02_Knowledge_Teleontology_v1_1.ttl
+03_Aligned_Datasets_v1_1(2).zip,Phase4 v1.1,"Aligned data, historical checks, provenance and registers",788deb2d91e6d7228b1075183478b3a8a381796c3d76deb30434ecedf55c50ac,104/104 historical member hashes agree; current copies and changed references are identified in README
+8-dataDefinition(1).tex,Producer template,"Entity identification, mapping and trade-offs",e58c8479247ec8321badd04577e2da57e0377a53758a4d1f6753562af3601f5b,Identical hash to project source 8-dataDefinition.tex
+documentation/Phase4_v1_0_handoff.txt,member of Phase4 v1.1 ZIP,v1.0 historical handoff; superseded for v1.1 status,e6e827e1f6e6c7c8eff088dfa96e70e9f37e425796cc5233e0e5170863542214,Original ZIP reference
+aligned/query_examples.ttl,member of Phase4 v1.1 ZIP,Historical illustrative answers; excluded from query graph,b3477bc29f893c5c2a4dc27e9f79e528e523c528ef11aede583e332adcf8797d,Original ZIP reference
+checks/submission_checks.json,member of Phase4 v1.1 ZIP,Historical checks; model SHA-256 matches attached TTL,74aac98f4162e7ac2fc9174f7660ace53863d8a3c07663a1e5b920ccb1b1a5bb,Original ZIP reference
+checks/run_cases.py,member of Phase4 v1.1 ZIP,Historical CQ09 tests reviewed; replaced by graph-path check,ada253f78a6585a0f16641e35160c4a91e4dcce87279bc5ba94e666011a000d3,Original ZIP reference
+checks/dated_answers.py,member of Phase4 v1.1 ZIP,Earlier temporal behavior inspected; query reads pilot RDF,ee1fa588ac176df8d7caf45c015d6af96966185f7771409cf5d281762460597d,Original ZIP reference
+checks/check_alignment.py,member of Phase4 v1.1 ZIP,Phase4 alignment checks inspected,1b1df98e331bde9724742ca59537c20ea89a8ae4af10777232b46b28a45d19c9,Original ZIP reference
+checks/profile.py,member of Phase4 v1.1 ZIP,"Historical SHACL subset, compared with independent pySHACL run",fc5e417bbf628daa5975a7bab5c9f879d455aac4ff7398b902141e64d33a9c37,Original ZIP reference
+README.txt,member of Phase4 v1.1 ZIP,Phase4 reading sequence and row semantics,f9c9e09b6734ecdbcda026d8553b59cd19a0c935d53d459a5e73775d245a1bed,Original ZIP reference
+Tourism_KGE_Phase5_Pilot_v1_0.zip,Phase5 v1.0,Prior validated baseline,f72ecd19bfd313dbe58c50bf62667c59476a4bfb65d9b1d180316df0f4a17fa6,"Versioned input, outside live graph"
+Tourism_KGE_Phase5_Report_v1_0.pdf,Phase5 v1.0,Prior report and attribution,01672a3ca1cac14ed1c8c41e71ffcda1cbe43c199e1d690224530e0c414191ec,"Versioned input, outside live graph"
+Pasted markdown.md,Independent audit of Phase5 v1.0,F06 implementation scope and findings on contributions,d34444d4526b49af9d0d1d74e8c9a5812423c759ffa1ad396d76d052f5043f3f,"Versioned input, outside live graph"

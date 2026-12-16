@@ -1,0 +1,22 @@
+PREFIX r: <https://example.org/tourism-kge/relation/>
+PREFIX t: <https://example.org/tourism-kge/type/>
+PREFIX p: <https://example.org/tourism-kge/pilot/>
+# Bind ?advertiser, ?registrySource and ?cutoff externally (or supply VALUES).
+# The entity's number must be documented by the identity bridge's source document.
+SELECT DISTINCT ?legal ?record ?entityNumber ?recordNumber ?system ?scheme ?b ?c ?i ?j
+WHERE {
+  ?advertiser a t:C016 . ?legal a t:C018 . ?record a t:C019 .
+  ?b a t:C025 ; r:R044 ?advertiser ; r:R045 r:R035 ; r:R046 ?legal ; r:R047 ?eb .
+  ?c a t:C025 ; r:R044 ?record ; r:R045 r:R036 ; r:R046 ?legal ; r:R047 ?ec ; p:officialRegister ?registrySource .
+  ?i a t:C025 ; r:R044 ?legal ; r:R045 r:R037 ; r:R046 ?entityNumber ; r:R047 ?ei ;
+     p:issuer ?system ; p:identifierScheme ?scheme .
+  ?j a t:C025 ; r:R044 ?record ; r:R045 r:R037 ; r:R046 ?recordNumber ; r:R047 ?ej ;
+     p:issuer ?system ; p:identifierScheme ?scheme .
+  ?eb r:R068 ?bridgeDoc ; r:R049 ?db ; r:R054 ?lb .
+  ?ei r:R068 ?bridgeDoc ; r:R049 ?di ; r:R054 ?li .
+  ?ec r:R068 ?registryDoc ; r:R049 ?dc ; r:R054 ?lc .
+  ?ej r:R068 ?registryDoc ; r:R049 ?dj ; r:R054 ?lj .
+  ?bridgeDoc r:R069 ?bridgeSource . ?registryDoc r:R069 ?registrySource .
+  FILTER(?system = ?registrySource && STRLEN(STR(?scheme))>0 &&
+     ?db <= ?cutoff && ?di <= ?cutoff && ?dc <= ?cutoff && ?dj <= ?cutoff)
+}

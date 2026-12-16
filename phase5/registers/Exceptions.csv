@@ -1,0 +1,9 @@
+﻿case_id,kind,records,issue,handling,next_work
+X01,Source evidence gap,CLM-016;CLM-094,Marker and planned rest point do not establish visitor access or datum.,Keep both coordinates and roles; withhold CQ01 origin.,02 / DR01
+X02,Source format ambiguity,CLM-087,Provider uses decimal-comma seconds and uneven prime marks.,Keep exact source string; use the documented candidate parsing; leave datum and entrance unresolved.,02 / DR01
+X03,Model issue,R017;R048,"One broad state property can mix operating, identity and missing-data dimensions.",Use R064–R067 and the narrower evidence-basis range of R048; preserve older IDs.,Phase4 model review
+X04,Later mapping / identity,CLM-083;CLM-084;CLM-059;CLM-064,Contact and registry records do not uniquely name the same advertiser.,Preserve separate subjects and the unresolved identity assessment.,02 / DR05; Phase5 resolution once evidence exists
+X05,Unit and source scope,CLM-050;CLM-051;CLM-052,Stored distances refer to original marker pairs and a provisional coordinate assumption.,"Keep CALC, method, precision, original points and km. Express historical values in m without re-anchoring.",02 / DR01
+X06,Evidence access,DOC-064;SRC-034,Only a JavaScript notice was readable.,"Preserve access status, URL and date. Do not mint a legal-name assertion.",02 / DR05
+X07,Source ambiguity / timing,CLM-056;CLM-057,Directory display hours and relative time have limited date and authority.,Keep separate attributions and raw time text; no negotiated opening interval.,02 / service evidence
+X08,Missingness,provenance/extracted_claims.csv,An empty field alone does not identify why a value is absent.,Retain blanks and source missing notes. Use C073/074/075/076 only on an identified field with a supported reason.,Phase5 mapping

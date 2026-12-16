@@ -1,0 +1,211 @@
+\section{Introduction}
+A traveller comparing an independent visit to Terelj with a guided day trip needs to know who offers a service, where it takes place and when the evidence applies. These questions lead to different answers even for the same destination. Terelj Hotel advertises a city transfer. A separate property, Terelj Lodge, published a seasonal closure. A visitor searching for a place to stay needs both the source of the statement and the identity of the property it describes.
+
+This project connects Mongolian and English terminology, source records and qualified statements in one Resource Description Framework (RDF) graph. Fifteen competency questions define the pilot. Four have source-level answers, eight have partial evidence, two have evidence gaps and one has unresolved legal identity. Section~9 explains how source rows became graph statements. Sections~10 and 11 describe the measured results and the resources needed to reproduce them.
+
+\section{Domain of Interest (DoI)}
+\par\noindent\begin{tabularx}{\linewidth}{@{}P{.23\linewidth}L@{}}\toprule
+\caprow\textbf{Boundary}&\textbf{Operational definition}\\\midrule
+Destination D & Inclusive WGS84 rectangle from 47.85° to 48.05° N and 107.30° to 107.60° E in the Gorkhi-Terelj visitor area. The study rectangle can cross administrative boundaries.\\
+Access network A & From Sukhbaatar Square or a documented Ulaanbaatar boarding or pickup point through Nalaikh to D. A provider outside D may advertise an offer serving D or A.\\
+Dates & Travel scenarios use 2026. Tourism evidence was checked by 19 November 2026. The bus journey is tested for 15 July and the lodge closure for 5 December. Local departures use Asia/Ulaanbaatar time.\\
+Users and limits & Independent travellers and agency customers have equal standing. Coverage includes named offers, routes, places and services. Live booking, payment, prices and exhaustive national inventories fall outside the pilot.\\\bottomrule
+\end{tabularx}
+\basis{Phase1 v2.0, §§2 and 5. Among the retained sources, DOC-053 lines 60--61 identify the hotel transfer. DOC-049 lines 49--51 identify the lodge notice.}
+
+\clearpage
+\section{Project Development}
+\subsection{Data production}
+The iTelos Producer workflow starts with a question and its acceptance conditions. A source inspection supplies an attributed claim, the language layer fixes the meaning of its terms, and the knowledge layer supplies types and directed properties. The data layer preserves the source wording and maps a value to a typed statement when its meaning is sufficiently clear.
+
+\par\noindent\begin{tabularx}{\linewidth}{@{}P{.23\linewidth}L@{}}\toprule
+\caprow\textbf{Phase}&\textbf{Output used by the next step}\\\midrule
+1. Purpose & Five planning profiles, six use cases, 15 question contracts, study boundary and conceptual entity--relationship model.\\
+2. Information & Source, document, claim and evidence registers, access and reuse records, calculations and coverage gaps.\\
+3. Language & Bilingual senses and directed properties, source spellings, filtering decisions and comparisons with external terminology.\\
+4. Knowledge & A question-led ontology, SHACL constraints, stable identifiers, aligned evidence and qualified statements.\\
+5. Data & Entity resolution, explicit field mapping, a standalone RDF graph, 15 executed answers and a validation register.\\\bottomrule
+\end{tabularx}
+
+\section{Initial Resources}
+\textbf{Knowledge resources.} The project inspected Schema.org v30.1 in native JSON-LD and the W3C SKOS vocabulary in RDF/XML. Schema.org supplied candidate domain terms. SKOS supplied a way to carry concepts and language-tagged labels. The source inventory records format, version, attribution and reuse conditions. A borrowed label still requires a local definition and a comparison of meaning.
+
+\textbf{Data resources.} Selected public company-register results identified legal persons through business identifiers. Provider pages supplied advertised offers and notices. Official plans, directories and traveller accounts supplied different kinds of location or access evidence. A registry extract can identify a company while leaving its relationship to an advertised product unresolved. The project records the quality and limits of each resource individually. No iTelos star certification was documented.
+\basis{Phase2 v1.1, §§3--4. The distributed Phase2 and Phase4 packages retain reference versions and attribution. The active registers are under \file{phase5/provenance/}.}
+
+\clearpage
+\section{Purpose Formalization}
+\textbf{Purpose.} Help Mongolian- and English-speaking travellers plan a self-directed visit or compare it with an agency offer, using results that identify the source, date and limits of each material claim.
+
+One design profile and four profiles grounded in published first-person accounts supplied the planning conditions. Only constraints expressed in the accounts were carried forward. The study selected dates and search radii so that queries could be repeated.
+\par\noindent\begin{tabularx}{\linewidth}{@{}P{.12\linewidth}LP{.23\linewidth}@{}}\toprule
+\caprow\textbf{Case}&\textbf{Profile and decision}&\textbf{Questions}\\\midrule
+UC01 & Self-drive planner (P01). Choose a road approach, nearby attractions, food and essential stops. & 01, 03, 04, 11, 12\\
+UC02 & Solo visitor (P02). Compare a guided day trip with a driver and an overnight stay with a guest toilet. & 07--11\\
+UC03 & Independent visitor (P03). Compare walking and cultural activities and look for an explicit beginner riding policy. & 02, 03, 13, 14\\
+UC04 & Public-transport day visitor (P04). Identify boarding points and the last published return. & 05, 06\\
+UC05 & Visitor switching to independent travel (P05). Connect the arrival point to Turtle Rock and Aryabal. & 01, 02, 05, 06, 08\\
+UC06 & Overnight visitor (P02). Test whether the lodge's own notice covers the winter date. & 15\\\bottomrule
+\end{tabularx}
+
+\textbf{Concepts and constraints.} Common concepts include place, location and legal entity. Core tourism concepts include providers, attractions and service offers. A registry record or a dated eligibility condition adds contextual information. These are working reuse categories. A place may be named in an itinerary without evidence of a traversable segment between stops. Likewise, a provider may offer an activity without evidence that it took place.
+
+\textbf{Acceptance.} Each question specifies the required output, eligibility conditions, supporting evidence and an outcome when evidence is insufficient. CQ03, for example, requires a verified visitor origin, an eligible set of attractions and the distance metric. Without the origin the graph can identify a candidate but cannot compute the requested ranking.
+\basis{Phase1 v2.0, §§5.1--5.8. The full question contracts are in \file{phase5/registers/CQCoverage.csv}.}
+
+\clearpage
+\subsection{Conceptual entity--relationship model}
+The model links the traveller's decision to places, offers, providers and supporting records. Registration and actual service delivery follow separate paths. The Phase1 figure below defines the scope. Sections~8 and 9 describe its implementation as a typed RDF graph.
+\begin{center}\includegraphics[width=.92\linewidth,height=.68\textheight,keepaspectratio]{purpose-er.pdf}\end{center}
+\basis{Original Phase1 v2.0 conceptual ER figure, retained with its editable source in the Phase1 standard dataset.}
+
+\clearpage
+\section{Information Gathering}
+The Phase2 register contains 34 sources, 64 document records, 97 claims and 97 corresponding evidence records. Of the claims, 94 came from source material and three are distance calculations. The team kept the initial 68 claims and added 29 as the geographic definition and named cases became more precise. The 23 informal knowledge observations describe concepts or distinctions drawn from this evidence.
+
+Source type determines what a claim can support. A dated provider notice can support a closure statement. A plan can document a proposed rest point. A touring account can report a cycling trip through Nalaikh. Each has a different use when a traveller asks for a currently operating service or a connected motor route.
+
+The collection distinguishes Common material such as place names, Core material such as lodging amenities, and Contextual material such as draft routes or seasonal notices. For an external observation, follow the claim to its evidence record, inspected document and source. Internal calculations instead link to their original input claims. The raw values, access failures, checked dates and reuse conditions remain available for later review.
+\basis{Phase2 v1.1, §6. Example of a derived result: CLM-050, internal DOC-028 and CALC-001, using CLM-016 and CLM-017.}
+
+\section{Language Definition}
+Phase3 defined 87 bilingual concepts and 63 directed properties. The 193 filtering decisions cover claims, resources and source terms. RDF, RDFS, SKOS and Turtle support portable identifiers, explicit subject and object roles, and language-tagged forms. Compared with a labelled property graph, the RDF design adds joins for evidence but lets the same qualified claim travel between tools.
+
+\textbf{Sense alignment.} Seven project senses could be compared with identifiers printed in the course material. Direct UKC sense access was blocked for 140 comparison units and three value-bearing properties remained unchecked. A published identifier for latitude or a role-equivalent word does not establish a bilingual property match. The report retains those evidence limits.
+
+\textbf{Source spelling.} The operator pairs “Turtle Rock” with “Melkhi Khad” in DOC-009. A separate gallery supplies “Мэлхий хад” in DOC-002. Stable lexical identifiers retain spelling, source and language while linking the forms to a shared landmark where the evidence supports it.
+\basis{Phase3 v1.2, §7, the UKC register and review cases RC01--RC04. DOC-009, Attractions \& Highlights line 64; DOC-002, gallery line 22.}
+
+\clearpage
+\section{Knowledge Definition}
+\textbf{Teleology.} Starting from the 15 question contracts, the team identified evidence required for a positive answer and conditions for returning a partial, unknown or conflicting result. For a last bus, a route name alone is insufficient. The question needs the directional stop pair, a calendar applicable on the travel date and ordered local departure times.
+
+\textbf{Teleontology.} The final model contains 98 concept entries, 48 declared project classes and 83 project properties. Lexical entries, classes, controlled values and real-world instances have separate identifiers. The statement properties R044--R048 record subject, predicate, object, evidence and evidence basis. R064--R067 distinguish operating state, identity assessment, missing-field reason and offer publication.
+
+\par\noindent\begin{tabularx}{\linewidth}{@{}P{.31\linewidth}L@{}}\toprule
+\caprow\textbf{Distinction}&\textbf{Consequence for an answer}\\\midrule
+Legal entity and brand & An advertised product and a matching contact domain leave CQ09 unresolved until an identified source links the advertiser to a registered legal person.\\
+Registration and delivery & A registration documents an identity or registered activity. Observed delivery needs a service, a provider, a date and occurrence evidence.\\
+Place and activity offer & A place can support riding in general. An advertiser's particular beginner policy must attach to its offer and the riding site.\\
+Road and transport service & A road or draft route can reach a destination while the timetable for a specified day is unknown.\\
+General and dated availability & A lodge closure follows the applicable notice interval. The end of a closure alone cannot establish reopening or availability for booking.\\\bottomrule
+\end{tabularx}
+
+\textbf{Cleaning and constraint choices.} The alignment retains original spellings alongside normalized values. SHACL checks subject and object types, also inside qualified statements. Multiple valid endpoint alternatives are handled in shapes. Independent status fields avoid treating a closed facility as a missing coordinate. Dated answers are evaluated for a travel day and a separate knowledge cutoff, allowing an assessment to change while the evidence record stays stable.
+\basis{Phase4 v1.1, §8. Model, rules and test specifications are in \file{phase5/model/} and \file{phase5/registers/}.}
+
+\clearpage
+\section{Data Definition}
+\subsection{Entity identification}
+Phase5 assigns stable graph identifiers to the referents described by selected source rows. The entity register contains 66 referents and 126 claim-to-referent occurrences. One row can mention a lodging site, an amenity and an access condition. Keeping these roles separate makes the result usable for questions about either a venue or a service.
+
+\par\noindent\begin{tabularx}{\linewidth}{@{}P{.24\linewidth}L@{}}\toprule
+\caprow\textbf{Resolution decision}&\textbf{Evidence and scope}\\\midrule
+Merge legal-person mentions & The environmental project identifies its implementer with business number 2782111 (DOC-044, lines 12--13). The official lookup returns the same number (DOC-045, \file{/results/0/data}). Both mentions resolve to one legal person. The project and its registration record retain separate identifiers.\\
+Distinguish similar sites & Terelj Hotel advertises the transfer (DOC-053). Terelj Lodge issued the closure (DOC-049). Terelj Hills Lodge has a separately sourced location (DOC-056). The notice applies only to its named property.\\
+Retain ambiguity & The TIC 1.1 listing gives the advertised product and a contact (DOC-054). The records inspected do not uniquely identify its legal operator. The advertiser and candidate companies remain separate.\\\bottomrule
+\end{tabularx}
+
+\subsection{Data mapping}
+The source register preserves all 97 original claim rows. Phase3 retained 45 claims for their stated use, assigned 46 to contextual use and excluded six. All 91 selected rows have graph records, original values, dispositions and located evidence. Of these, 49 supply 82 qualified statements: 58 inherited statements with stable identifiers and 24 new statements. The other 42 retain their source context without adding a stronger domain predicate.
+
+\textbf{Example.} A directory describes Terelj Hills Lodge's guest facilities in DOC-057, lines 14--15 (CLM-089, EVD-089, SRC-028). Mapping creates three qualified statements: the lodging has the amenity (R038), its access is for guests (R040) and its category is a toilet (R039). All three lead back to the same passage. CQ10 still requires an evidenced visitor origin to test the 5,000 m radius.
+\basis{\file{phase5/mapping/row_disposition.csv}, \file{statement_mapping.csv} and \file{entity_register.csv} in the same mapping directory.}
+
+\clearpage
+\subsection{Building and validating the final graph}
+The release merges four RDF inputs into one Turtle file: the Phase4 model and shapes, the aligned evidence and values, the retained sourced examples, and the Phase5 data graph. The export preserves blank-node structure and literal datatypes. A fresh parse contains 9,660 triples. An RDF graph-isomorphism check compares structure independently of blank-node names. All 15 query outputs were also compared with the four-input baseline. Synthetic fixtures are distributed separately.
+
+\subsection{Running a competency question}
+Consider CQ15, “Does the published closure of Terelj Lodge cover 5 December 2026?” The graph follows the lodge notice to its two dated boundary statements. Both were checked by 19 November 2026. The notice covers the half-open interval from 17 October 2026 through 19 April 2027, so 5 December falls inside. The answer records a provider-stated closure. For a different travel date or evidence cutoff the query evaluates the premises again. The complete results for all questions are in §10.
+
+\subsection{Individual contributions}
+\par\noindent\begin{tabularx}{\linewidth}{@{}P{.20\linewidth}P{.21\linewidth}L@{}}\toprule
+\caprow\textbf{Author}&\textbf{Role}&\textbf{Contribution reported for Phase5}\\\midrule
+B. Ganbayar & Data Scientist & Researched the project data, corrected and improved it, and requested repair of the eight queries identified by the audit.\\
+S. Bolor-Erdene & Project Manager & Reviewed the research, handled research approvals and clarified open issues. She is the designated sole submitter.\\\bottomrule
+\end{tabularx}
+
+These entries describe the scope of the members' work as reported by B. Ganbayar. Release-wide approval of this edition is pending. AI assistance included implementing the mappings, queries and test fixtures, running technical checks, exporting the graph and drafting this report. The Revision History records the members' work across the five phases.
+
+\subsection{Audit correction F06}
+Eight queries (CQ01--04, CQ10--12 and CQ14) could previously return a gap even after sufficient evidence was supplied. The repaired queries read qualified statements at the cutoff and evaluate role, datum, route continuity, service category, access, site or radius as applicable. Fifty regression tests exercise both qualifying evidence and counterexamples. On the real graph, the same evidence gaps remain visible.
+\basis{\file{phase5/code/f06.py}, \file{phase5/checks/fixtures/f06_qualified.ttl}, \file{phase5/results/validation.csv}. The CQ15 notice is DOC-049, lines 49--51.}
+
+\clearpage
+\section{Evaluation}
+\textbf{Knowledge layer.} The final graph declares 48 project classes and 83 project properties, plus 98 concept entries and 174 SHACL node shapes. These counts distinguish model vocabulary from actual travel evidence. For example, the graph declares a Service Delivery class but contains zero explicitly typed instances of it. Appendix~A reports the population of each declared project class.
+
+\textbf{Data layer.} The graph contains 9,660 triples, including schema and provenance. All 82 qualified domain statements carry located evidence. All 97 original claim records have a trace to an evidence record and document, including the six excluded from the live graph. The SHACL validation on the real union conformed. The 114 executable checks passed, including 50 F06 regressions. Tests of synthetic evidence demonstrate query behaviour. The answer counts below measure the retained real-world evidence.
+
+\subsection{Competency query results}
+The query runner evaluates source applicability at the 19 November 2026 cutoff. “Source answer” means the source supports the requested result within the question's scope. “Partial” identifies usable evidence and a missing condition. “Gap” records insufficient evidence for the requested output. “Unresolved identity” marks a missing link to a uniquely identified legal person.
+\par\begingroup\small\noindent\begin{tabularx}{\linewidth}{@{}P{.07\linewidth}P{.19\linewidth}L@{}}\toprule
+\caprow\textbf{CQ}&\textbf{Outcome}&\textbf{Executed result and its limit}\\\midrule
+01 & Partial & Turtle Rock has a map marker and a planned rest point. Neither establishes bilingual visitor-entry coordinates and datum. CLM-016, 022, 094.\\
+02 & Partial & A draft plan orders the rest point and Aryabal. Evidence of continuous, operational walking legs is missing. CLM-018--021, 094--096.\\
+03 & Partial & Aryabal is a candidate. The 3,130 m marker-to-marker value cannot establish the top three from a verified visitor entrance. CLM-016, 017, 050.\\
+04 & Partial & A historical cycling account passes through Nalaikh. It leaves the connected motor route from Sukhbaatar Square unresolved. CLM-011, 097.\\
+05 & Partial & Route-change and stop notices exist. The directional service for 15 July 2026 is unconfirmed. CLM-008, 009, 092.\\
+06 & Gap & The last published return towards Nalaikh on 15 July is unknown. The applicable timetable and stop side are missing. CLM-092.\\
+07 & Source answer & Terelj Hotel advertises a chauffeured Ulaanbaatar city transfer and business contact. Pickup and date-specific availability require confirmation. CLM-081, 082.\\
+08 & Source answer & Mongolia Short Tours lists S1-1 with both stops and an English guide. The Chinggis Khaan Statue is a stop outside D. CLM-023, 024, 026, 085, 086.\\\bottomrule
+\end{tabularx}\par\endgroup
+\clearpage
+\subsection*{Competency query results (continued)}
+\par\begingroup\small\noindent\begin{tabularx}{\linewidth}{@{}P{.07\linewidth}P{.19\linewidth}L@{}}\toprule
+\caprow\textbf{CQ}&\textbf{Outcome}&\textbf{Executed result and its limit}\\\midrule
+09 & Unresolved identity & TIC 1.1 has a documented advertiser and contact. No qualifying source links it to either comparison company's registration. CLM-059, 064, 083, 084 and DOC-064.\\
+10 & Partial & Terelj Lodge and Terelj Hills Lodge have guest-toilet candidates. Without a verified visitor origin there is no final 5 km lodging list. CLM-078, 087, 089.\\
+11 & Partial & Three dining candidates are documented. A provisional marker-to-lodging estimate of 3,772.2 m cannot rank food venues from the visitor entrance. CLM-016, 079, 080, 087, 088.\\
+12 & Gap & The pilot cannot identify the nearest operating fuel, grocery/water, repair, clinic, pharmacy or public-toilet facility. Guest toilets and a proposed public toilet fail the access or operating test. CLM-093 and DR01/DR06.\\
+13 & Source answer & Terelj Lodge advertises seven non-riding activities, including archery, folklore and a ger museum activity. Timing depends on provider arrangements. CLM-069--077.\\
+14 & Partial & The ECKASHA riding offer explicitly accepts beginners. Its riding site within D remains unverified. CLM-031, 091.\\
+15 & Source answer & The lodge's own closure notice covers 5 December 2026. Its two recorded boundaries were known by the cutoff. CLM-069, 070.\\\bottomrule
+\end{tabularx}\par\endgroup
+
+\textbf{Interpretation.} Fifteen questions were executed. Source-level answers are available for CQ07, CQ08, CQ13 and CQ15 (4/15). Eight questions returned partial evidence, two returned a gap and one returned unresolved identity. The repeated source of uncertainty in CQ03, CQ10 and CQ11 is the visitor entrance. Verifying its role and coordinates would improve three separate spatial queries, although a bounded candidate list and valid venue coordinates would still be needed where applicable.
+
+\textbf{Verification.} Open the delivered Turtle file in an RDF tool and run \file{phase5/queries/qualified_evidence.rq}. Count distinct statement identifiers to obtain 82. Repeating a statement for multiple evidence locators can increase the result row count. The repository README gives the commands for the full validation and all 15 queries.
+\basis{\file{phase5/results/cq_matrix.csv} contains the full questions, answer contracts, rules, parameters, results, missing premises and evidence locators.}
+
+\clearpage
+\section{Metadata Definition}
+The distribution includes a machine-readable catalogue in \file{metadata/resource-catalog.json}. Each entry gives a local identifier, title, version, resource family, format, path, description and origin. The catalogue also records contributors, geographic coverage, source cutoff, release date and rights at release level. \file{SHA256SUMS} provides SHA-256 hashes of distributed files. The catalogue is separate from the 9,660-triple graph so its publication status can be updated independently.
+
+\par\noindent\begin{tabularx}{\linewidth}{@{}P{.23\linewidth}L@{}}\toprule
+\caprow\textbf{Resource family}&\textbf{Metadata and where to inspect it}\\\midrule
+Purpose and collection & Versioned Phase1 and Phase2 packages contain the question and selection registers, planning profiles and original evidence. Each external source has an SRC ID, publisher, URL, scope and conditions of reuse. DOC records carry publication, update, inspection and access fields.\\
+Language & Concept and term IDs, observed spelling, lookup form, candidate Mongolian/English labels, local sense, selection status, source document and locator. See \file{phase5/aligned/lexical_terms.csv} and the Phase3 package.\\
+Knowledge & The model records class and property IRIs, term labels, property direction and shapes. The Concepts, Relations and Rules registers describe meaning, endpoints, exceptions and linked CQs. Scope and example identifiers use the stable project namespace.\\
+Data and provenance & Stable CLM, EVD, DOC and SRC identifiers preserve source attribution. Source and statement mappings record the raw value, typed projection, language, datatype, units, conditions, verification date and locator. Calculated observations identify their inputs.\\
+Final KG & UTF-8 Turtle, media type \file{text/turtle}, release 1.2. The graph is exported from four versioned inputs. Its SHA-256 is in the catalogue and checksum manifest. RDF identifiers remain stable independently of the eventual download URL.\\
+Evaluation and report & The CSV register contains test identifier, inputs, expected and observed outputs, result and limitations. Query outputs also state travel day and evidence cutoff. The English PDF and editable LaTeX source share release 1.2.\\\bottomrule
+\end{tabularx}
+
+\textbf{Distribution.} The project repository is \url{https://github.com/git-bino/tourism_kge}. It was accessible without signing in on 16 December 2026. The distribution prepared for this repository includes the report, final graph, versioned phase outputs, source registers, metadata, code and test results. Third-party resources retain their individual attribution and terms. Where copying a full source was restricted or access failed, the distribution includes the retained record and source locator.
+\basis{\file{phase5/documentation/data_dictionary.md}, \file{phase5/provenance/source_register.csv} and \file{phase5/provenance/documents.csv}.}
+
+\clearpage
+\section{Open Issues}
+\textbf{Purpose achieved.} The pilot can distinguish an advertised offer, a dated provider notice and an unresolved legal identity. The final graph preserves enough information to explain why a query returned a partial result. Live departure times, a complete local service inventory and several spatial results still lack sufficient evidence.
+
+\par\noindent\begin{tabularx}{\linewidth}{@{}P{.23\linewidth}L@{}}\toprule
+\caprow\textbf{Open issue}&\textbf{Evidence or action required}\\\midrule
+Visitor access and nearby services & Verify the actual entrance, bilingual label, coordinate role and datum. Document in-D venue points, facility access and the eligible inventory before ranking. Affects CQ01, 03 and 10--12.\\
+Route and bus service & Obtain operational walking and motor legs, directional bus stops and a service calendar and timetable applicable on 15 July 2026. Affects CQ02 and CQ04--06.\\
+Operator and riding site & Identify the advertiser through a source carrying the official business identifier and obtain evidence of the riding site in D. Affects CQ09 and CQ14.\\
+Language and source updates & Complete term-level review and direct comparison against a versioned UKC sense source. Preserve the original cutoff and version new observations separately.\\
+Schedule & Historical reports document phase milestones. A dated baseline schedule was unavailable, so schedule adherence cannot be measured.\\
+Publication and submission & The public repository at \url{https://github.com/git-bino/tourism_kge} was empty when checked on 16 December 2026. Upload the release files and verify that the report, graph and supporting resources can be downloaded without signing in. S. Bolor-Erdene, Project Manager, is the sole designated submitter of the PDF and final KG.\\\bottomrule
+\end{tabularx}
+
+\textbf{Handoff.} The v1.2 graph preserves the v1.1 baseline. A new travel observation should retain its raw source, locator and inspection date, acquire a mapping decision, and pass the checks before the affected questions are rerun. The present evidence supports a bounded Ulaanbaatar--Terelj pilot. Release-wide human sign-off and submission remain pending.
+\basis{\file{phase5/provenance/02_data_needs.csv}, \file{phase5/registers/Issues.csv} and the versioned phase reports in \file{phases/}.}
+
+\clearpage\appendix
+\section{Class populations}
+Each row gives the number of distinct subjects explicitly typed as that declared project class in the delivered RDF graph. A resource can have more than one type. Counts exclude subclass inference, and a zero is meaningful for classes whose evidence requirements were not met. Graph infrastructure types in other namespaces are outside the table.
+\par\noindent\input{section/counts}
+
+\textbf{Source and method.} Values come from distinct subjects of \file{rdf:type} for the 48 declared classes under \file{https://example.org/tourism-kge/type/}. English names come from the corresponding SKOS concepts. The machine-readable counts are in \file{metadata/class-populations.csv}.

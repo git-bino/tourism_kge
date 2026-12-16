@@ -1,0 +1,1472 @@
+[
+  {
+    "CQ_ID": "CQ01",
+    "question": "Where is the documented visitor access point for Turtle Rock (Melkhii Khad)?",
+    "answer_contract": "One identified access point: Mongolian/English labels, WGS84 latitude/longitude and coordinate role.",
+    "conditions": "Use an entrance/access point, not an unlabelled area centroid. No coordinate is invented.",
+    "eligibility": "One documented visitor access point at Turtle Rock, with bilingual labels and explicitly established WGS84 coordinates.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/f06.py#evaluate/CQ01",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Partial",
+    "answer": "The visitor entry requires an explicit role, WGS84 datum and coordinates.",
+    "structured": {
+      "entries": [],
+      "context_points": {
+        "https://example.org/tourism-kge/upstream/GEO-001": {
+          "coordinates": [
+            47.907533,
+            107.422879
+          ],
+          "roles": [
+            "C041"
+          ]
+        },
+        "https://example.org/tourism-kge/upstream/GEO-005": {
+          "coordinates": [
+            47.9082083333,
+            107.4233638889
+          ],
+          "roles": [
+            "C045"
+          ]
+        }
+      },
+      "rdf_evidence_examined": [
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-003",
+          "document": "https://example.org/tourism-kge/upstream/DOC-002",
+          "checked": "2026-11-18",
+          "locators": [
+            "Зургийн цомог > эхний гарчиг, L22"
+          ],
+          "claim_ids": [
+            "CLM-003"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-016",
+          "document": "https://example.org/tourism-kge/upstream/DOC-016",
+          "checked": "2026-11-18",
+          "locators": [
+            "DOC-016 | DOC-007 See > Turtle Rock холбоосын Map URL lat/lon; L75–76"
+          ],
+          "claim_ids": [
+            "CLM-016"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-022",
+          "document": "https://example.org/tourism-kge/upstream/DOC-009",
+          "checked": "2026-11-18",
+          "locators": [
+            "Attractions & Highlights > Turtle Rock L64"
+          ],
+          "claim_ids": [
+            "CLM-022"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-094",
+          "document": "https://example.org/tourism-kge/upstream/DOC-061",
+          "checked": "2026-11-19",
+          "locators": [
+            "DOC-061 | Printed pp.70–71, M2 table point 8; extracted L2866"
+          ],
+          "claim_ids": [
+            "CLM-094"
+          ]
+        }
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-003": {
+        "EVD_ID": "EVD-003",
+        "DOC_ID": "DOC-002",
+        "locator": "Зургийн цомог > эхний гарчиг, L22",
+        "source_claim": "The official gallery uses the Mongolian place name “Мэлхий хад”.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-016": {
+        "EVD_ID": "EVD-016",
+        "DOC_ID": "DOC-016",
+        "locator": "DOC-007 See > Turtle Rock холбоосын Map URL lat/lon; L75–76",
+        "source_claim": "The Wikivoyage Turtle Rock marker has coordinates 47.907533, 107.422879.",
+        "checked_at": "2026-11-18",
+        "conditions": "Эхийн координатын систем ил тод заагаагүй. Орц/зогсоол биш. Тооцоонд WGS84-той нийцэх гэж түр үзсэн."
+      },
+      "CLM-022": {
+        "EVD_ID": "EVD-022",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Turtle Rock L64",
+        "source_claim": "An operator pairs Turtle Rock with the spelling Melkhi Khad.",
+        "checked_at": "2026-11-18",
+        "conditions": "MN Мэлхий хадтай тохирох нэрийн сэжүүр; эцсийн нэршлийг Phase3-д тогтооно."
+      },
+      "CLM-094": {
+        "EVD_ID": "EVD-094",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 table point 8; extracted L2866",
+        "source_claim": "The consultation plan lists M2 point 8 as a Turtle Rock rest point with DMS coordinates.",
+        "checked_at": "2026-11-19",
+        "conditions": "Planned rest point, not a verified visitor entrance. Datum unreported; selected extracted table text only."
+      }
+    },
+    "remaining_gap": "The visitor entry requires an explicit role, WGS84 datum and coordinates.",
+    "rule": "Q01"
+  },
+  {
+    "CQ_ID": "CQ02",
+    "question": "Which documented walking route connects Turtle Rock to Aryabal Meditation Temple?",
+    "answer_contract": "Ordered walking route or route candidates, mapped endpoints and documented distance if available.",
+    "conditions": "Exclude vehicle-only paths. A provider saying “hike” is insufficient to assert exact geometry or a safe path.",
+    "eligibility": "Join directed, continuous walking legs from Turtle Rock to Aryabal. Identify the status and endpoints of each leg. Report distance only with a documented metric.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/f06.py#evaluate/CQ02",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Partial",
+    "answer": "A continuous operational walking route from Turtle Rock to Aryabal is unresolved. The M2 plan orders points 8 and 9.",
+    "structured": {
+      "routes": [],
+      "candidates": [],
+      "source_readings": {
+        "CLM-015": "A blog describes walking to the meditation temple.",
+        "CLM-018": "An operator describes a distance of 3 km between Turtle Rock and the temple; the method is unspecified.",
+        "CLM-019": "An operator describes reaching the temple gate by vehicle.",
+        "CLM-020": "An operator describes a 1 km walk from the gate to the temple.",
+        "CLM-021": "An operator describes 108 steps on the temple approach.",
+        "CLM-058": "A visitor post estimates about 20 minutes on foot from the parking area to the temple.",
+        "CLM-094": "The consultation plan lists M2 point 8 as a Turtle Rock rest point with DMS coordinates.",
+        "CLM-095": "The consultation plan lists Aryabal as M2 point 9 with DMS coordinates.",
+        "CLM-096": "The draft M2 walking-route table orders Turtle Rock rest point 8 before Aryabal point 9."
+      },
+      "rdf_evidence_examined": []
+    },
+    "reviewed_evidence": {
+      "CLM-015": {
+        "EVD_ID": "EVD-015",
+        "DOC_ID": "DOC-006",
+        "locator": "Hike the Steps… L192–195",
+        "source_claim": "A blog describes walking to the meditation temple.",
+        "checked_at": "2026-11-18",
+        "conditions": "Нэвтрэх хууль, нээх цаг, хөтөч шаардах эсэхийг нотлоогүй."
+      },
+      "CLM-018": {
+        "EVD_ID": "EVD-018",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Ariyabal L65",
+        "source_claim": "An operator describes a distance of 3 km between Turtle Rock and the temple; the method is unspecified.",
+        "checked_at": "2026-11-18",
+        "conditions": "Эх зайны төрөл, хэмжилтийн арга, төгсгөлийн цэгийг заагаагүй."
+      },
+      "CLM-019": {
+        "EVD_ID": "EVD-019",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Ariyabal L65",
+        "source_claim": "An operator describes reaching the temple gate by vehicle.",
+        "checked_at": "2026-11-18",
+        "conditions": "Хаалга хүртэл; барилгын үүд хүртэл машинаар хүрнэ гэж үзэхгүй."
+      },
+      "CLM-020": {
+        "EVD_ID": "EVD-020",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Ariyabal L65",
+        "source_claim": "An operator describes a 1 km walk from the gate to the temple.",
+        "checked_at": "2026-11-18",
+        "conditions": "Операторын ойролцоо явган зай; хэмжээг бие даан хэмжээгүй."
+      },
+      "CLM-021": {
+        "EVD_ID": "EVD-021",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Ariyabal L66",
+        "source_claim": "An operator describes 108 steps on the temple approach.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-058": {
+        "EVD_ID": "EVD-058",
+        "DOC_ID": "DOC-032",
+        "locator": "Jop PM visitor narrative L52",
+        "source_claim": "A visitor post estimates about 20 minutes on foot from the parking area to the temple.",
+        "checked_at": "2026-11-18",
+        "conditions": "Personal estimate; mid-September visit without explicit year; parking point and walking pace unspecified."
+      },
+      "CLM-094": {
+        "EVD_ID": "EVD-094",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 table point 8; extracted L2866",
+        "source_claim": "The consultation plan lists M2 point 8 as a Turtle Rock rest point with DMS coordinates.",
+        "checked_at": "2026-11-19",
+        "conditions": "Planned rest point, not a verified visitor entrance. Datum unreported; selected extracted table text only."
+      },
+      "CLM-095": {
+        "EVD_ID": "EVD-095",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 table point 9; extracted L2867",
+        "source_claim": "The consultation plan lists Aryabal as M2 point 9 with DMS coordinates.",
+        "checked_at": "2026-11-19",
+        "conditions": "A planned waypoint, not a gate coordinate or current access confirmation. Datum unreported."
+      },
+      "CLM-096": {
+        "EVD_ID": "EVD-096",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 heading and points 8–9; L2848–2850, L2866–2867",
+        "source_claim": "The draft M2 walking-route table orders Turtle Rock rest point 8 before Aryabal point 9.",
+        "checked_at": "2026-11-19",
+        "conditions": "A proposed ordered connection. The stated 13 km covers the whole M2 itinerary, not this segment; no segment length, turn geometry or safety inferred."
+      }
+    },
+    "remaining_gap": "A continuous operational walking route from Turtle Rock to Aryabal is unresolved. The M2 plan orders points 8 and 9.",
+    "rule": "Q02"
+  },
+  {
+    "CQ_ID": "CQ03",
+    "question": "Which are the three nearest documented visitor attractions to Turtle Rock inside destination area D?",
+    "answer_contract": "Up to three distinct attractions, ranked by straight-line metres from the CQ01 point; ties retained.",
+    "conditions": "Exclude Turtle Rock itself. Say “nearest in the documented collection”; fewer than three is permitted with coverage stated.",
+    "eligibility": "Use CQ01 origin, document the searched population inside D, exclude Turtle Rock, select straight-line metres and retain all ties at the third distance.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/f06.py#evaluate/CQ03",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Partial",
+    "answer": "The documented Turtle–Aryabal marker distance is 3130 m. The visitor entry requires an explicit role, WGS84 datum and coordinates. A bounded, documented inventory is missing. Some candidate positions or eligibility conditions remain unresolved.",
+    "structured": {
+      "verified_entries": [],
+      "coverage": [],
+      "bounded_inventory": false,
+      "qualified_ranks": [],
+      "candidates": [
+        {
+          "iri": "https://example.org/tourism-kge/upstream/AryabalGalleryPlace",
+          "label": "Арьяабалын бясалгал, бүтээлийн хийд"
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/AryabalItineraryStop",
+          "label": "Ariyabal meditation temple"
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/StatueComplexStop",
+          "label": "StatueComplexStop"
+        }
+      ],
+      "unresolved_candidates": [
+        {
+          "iri": "https://example.org/tourism-kge/upstream/AryabalGalleryPlace",
+          "reason": "missing origin"
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/AryabalItineraryStop",
+          "reason": "missing origin"
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/StatueComplexStop",
+          "reason": "missing origin"
+        }
+      ],
+      "historical_marker_metres": [
+        "3130"
+      ],
+      "provisional_matches": [],
+      "rdf_evidence_examined": [
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-003",
+          "document": "https://example.org/tourism-kge/upstream/DOC-002",
+          "checked": "2026-11-18",
+          "locators": [
+            "Зургийн цомог > эхний гарчиг, L22"
+          ],
+          "claim_ids": [
+            "CLM-003"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-022",
+          "document": "https://example.org/tourism-kge/upstream/DOC-009",
+          "checked": "2026-11-18",
+          "locators": [
+            "Attractions & Highlights > Turtle Rock L64"
+          ],
+          "claim_ids": [
+            "CLM-022"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-050",
+          "document": "https://example.org/tourism-kge/upstream/DOC-028",
+          "checked": "2026-11-18",
+          "locators": [
+            "CALC-001; XLSX Distances, calculations.csv"
+          ],
+          "claim_ids": [
+            "CLM-050"
+          ]
+        }
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-017": {
+        "EVD_ID": "EVD-017",
+        "DOC_ID": "DOC-017",
+        "locator": "DOC-007 See > Aryabal холбоосын Map URL lat/lon; L75–76",
+        "source_claim": "The Wikivoyage Aryabal marker has coordinates 47.935531, 107.427437.",
+        "checked_at": "2026-11-18",
+        "conditions": "Эхийн CRS ил тод биш. Хийдийн тэмдэглэгээ; доод хаалганы цэг гэж үзээгүй."
+      },
+      "CLM-050": {
+        "EVD_ID": "EVD-050",
+        "DOC_ID": "DOC-028",
+        "locator": "CALC-001; XLSX Distances, calculations.csv",
+        "source_claim": "Calculated straight-line distance between the Turtle Rock and Aryabal markers is 3.13 km.",
+        "checked_at": "2026-11-18",
+        "conditions": "Haversine, R=6371 км; авто болон явган замд ашиглахгүй."
+      },
+      "CLM-016": {
+        "EVD_ID": "EVD-016",
+        "DOC_ID": "DOC-016",
+        "locator": "DOC-007 See > Turtle Rock холбоосын Map URL lat/lon; L75–76",
+        "source_claim": "The Wikivoyage Turtle Rock marker has coordinates 47.907533, 107.422879.",
+        "checked_at": "2026-11-18",
+        "conditions": "Эхийн координатын систем ил тод заагаагүй. Орц/зогсоол биш. Тооцоонд WGS84-той нийцэх гэж түр үзсэн."
+      },
+      "CLM-095": {
+        "EVD_ID": "EVD-095",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 table point 9; extracted L2867",
+        "source_claim": "The consultation plan lists Aryabal as M2 point 9 with DMS coordinates.",
+        "checked_at": "2026-11-19",
+        "conditions": "A planned waypoint, not a gate coordinate or current access confirmation. Datum unreported."
+      },
+      "CLM-094": {
+        "EVD_ID": "EVD-094",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 table point 8; extracted L2866",
+        "source_claim": "The consultation plan lists M2 point 8 as a Turtle Rock rest point with DMS coordinates.",
+        "checked_at": "2026-11-19",
+        "conditions": "Planned rest point, not a verified visitor entrance. Datum unreported; selected extracted table text only."
+      },
+      "CLM-003": {
+        "EVD_ID": "EVD-003",
+        "DOC_ID": "DOC-002",
+        "locator": "Зургийн цомог > эхний гарчиг, L22",
+        "source_claim": "The official gallery uses the Mongolian place name “Мэлхий хад”.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-022": {
+        "EVD_ID": "EVD-022",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Turtle Rock L64",
+        "source_claim": "An operator pairs Turtle Rock with the spelling Melkhi Khad.",
+        "checked_at": "2026-11-18",
+        "conditions": "MN Мэлхий хадтай тохирох нэрийн сэжүүр; эцсийн нэршлийг Phase3-д тогтооно."
+      }
+    },
+    "remaining_gap": "The visitor entry requires an explicit role, WGS84 datum and coordinates. A bounded, documented inventory is missing. Some candidate positions or eligibility conditions remain unresolved.",
+    "rule": "Q03"
+  },
+  {
+    "CQ_ID": "CQ04",
+    "question": "Which documented road route connects Sukhbaatar Square to Turtle Rock via Nalaikh?",
+    "answer_contract": "Ordered road route, endpoints, documented length and source dates; unresolved segments explicitly marked.",
+    "conditions": "A route description does not establish road condition, vehicle suitability or travel time on a particular day.",
+    "eligibility": "Require road legs from Sukhbaatar Square via Nalaikh to Turtle Rock with matching junctions, direction and motor mode. Record length only on its actual unit and leg.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/f06.py#evaluate/CQ04",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Partial",
+    "answer": "A continuous operational motor route from Sukhbaatar Square via Nalaikh to Turtle Rock is unresolved. The retained 2020 account describes cycling.",
+    "structured": {
+      "routes": [],
+      "candidates": [],
+      "source_readings": {
+        "CLM-011": "A travel blog describes the principal road to Terelj as paved.",
+        "CLM-097": "The club records a 2020 cycling itinerary from a Sukhbaatar Square meeting point through Nalaikh and Turtle Rock."
+      },
+      "rdf_evidence_examined": []
+    },
+    "reviewed_evidence": {
+      "CLM-011": {
+        "EVD_ID": "EVD-011",
+        "DOC_ID": "DOC-006",
+        "locator": "How do I get… > эхний догол мөр L120",
+        "source_claim": "A travel blog describes the principal road to Terelj as paved.",
+        "checked_at": "2026-11-18",
+        "conditions": "Сүүлийн шинэчлэлт 2026-08-22; хийдийн салбар замд ерөнхийлөхгүй."
+      },
+      "CLM-097": {
+        "EVD_ID": "EVD-097",
+        "DOC_ID": "DOC-062",
+        "locator": "Meeting point L47–54; route L57; event account L60",
+        "source_claim": "The club records a 2020 cycling itinerary from a Sukhbaatar Square meeting point through Nalaikh and Turtle Rock.",
+        "checked_at": "2026-11-19",
+        "conditions": "Historical cycling account. Does not establish the required motor-road segments or a current route length; 130 km is the full loop."
+      }
+    },
+    "remaining_gap": "A continuous operational motor route from Sukhbaatar Square via Nalaikh to Turtle Rock is unresolved. The retained 2020 account describes cycling.",
+    "rule": "Q04"
+  },
+  {
+    "CQ_ID": "CQ05",
+    "question": "Which published bus service serves the Nalaikh 119th Kindergarten to Melkhii Khad stop pair for 15 July 2026?",
+    "answer_contract": "Dated service identifier, direction and exact boarding/alighting stop identities, or insufficient evidence.",
+    "conditions": "Resolve north/south stop variants and effective dates. The date is a test input, not a traveller’s claimed itinerary.",
+    "eligibility": "Match the named boarding/alighting stops and sides, direction, calendar and service version to 2026-07-15.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/query.py#extract/CQ05",
+    "travel_day": "2026-07-15",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Partial",
+    "answer": "service unconfirmed",
+    "structured": {},
+    "reviewed_evidence": {
+      "CLM-008": {
+        "EVD_ID": "EVD-008",
+        "DOC_ID": "DOC-005",
+        "locator": "Х:4 догол мөр L86; хүчинтэй өдөр L90",
+        "source_claim": "The June 2026 notice renamed X4 to Nalaikh (Kindergarten 119)–Terelj (Shiljree), effective 1 July 2026.",
+        "checked_at": "2026-11-18",
+        "conditions": "Мэдээний нийтлэгдсэн өдөр 2026-06-30. Өнөөдрийн явалтыг батлаагүй."
+      },
+      "CLM-009": {
+        "EVD_ID": "EVD-009",
+        "DOC_ID": "DOC-005",
+        "locator": "Х:4 догол мөр L86; хэрэгжүүлэх өдөр L90",
+        "source_claim": "The June 2026 notice added north and south Turtle Rock stops to X4.",
+        "checked_at": "2026-11-18",
+        "conditions": "Зогсоолын нэрийн хослолыг эхийн түвшинд хадгалсан; хоёр тусдаа координат хараахан байхгүй."
+      },
+      "CLM-092": {
+        "EVD_ID": "EVD-092",
+        "DOC_ID": "DOC-059",
+        "locator": "Route change L95–96",
+        "source_claim": "An official notice states that X:4 changed to 10 Shar–Terelj from 15 February 2025.",
+        "checked_at": "2026-11-19",
+        "conditions": "Historical route event only. Does not establish the timetable or final return on 2026-07-15; later notices retained separately."
+      }
+    },
+    "remaining_gap": "No service calendar proving operation on 2026-07-15 or verified boarding/alighting geometry.",
+    "rule": "Q05"
+  },
+  {
+    "CQ_ID": "CQ06",
+    "question": "What is the latest published return departure from the appropriate Melkhii Khad stop toward Nalaikh on 15 July 2026?",
+    "answer_contract": "One departure time with local timezone and timetable validity, or an explicit unknown/conflict.",
+    "conditions": "Asia/Ulaanbaatar; relevant direction and service calendar required. “Last published departure” is not actual bus tracking.",
+    "eligibility": "Select the latest published local departure on 2026-07-15 for the supported return pair, direction and timetable in Asia/Ulaanbaatar.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/query.py#extract/CQ06",
+    "travel_day": "2026-07-15",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Gap",
+    "answer": "last return unknown",
+    "structured": {},
+    "reviewed_evidence": {
+      "CLM-092": {
+        "EVD_ID": "EVD-092",
+        "DOC_ID": "DOC-059",
+        "locator": "Route change L95–96",
+        "source_claim": "An official notice states that X:4 changed to 10 Shar–Terelj from 15 February 2025.",
+        "checked_at": "2026-11-19",
+        "conditions": "Historical route event only. Does not establish the timetable or final return on 2026-07-15; later notices retained separately."
+      }
+    },
+    "remaining_gap": "Latest published return departure for 2026-07-15 not established.",
+    "rule": "Q06"
+  },
+  {
+    "CQ_ID": "CQ07",
+    "question": "Which providers advertise private transfers from Ulaanbaatar to Terelj Hotel as of 19 November 2026?",
+    "answer_contract": "Provider/brand and transfer-offer records with endpoints, contact reference and evidence status.",
+    "conditions": "Advertised offer only; availability on a travel date must not be implied. Airport transfers alone do not satisfy the filter.",
+    "eligibility": "Require a provider-attributed transfer from Ulaanbaatar city to Terelj Hotel and a contact reference available at the cutoff.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/query.py#extract/CQ07",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Source answer",
+    "answer": "Terelj Hotel advertises a chauffeured city transfer. +976 9999 2233; info@tereljhotel.mn",
+    "structured": {
+      "offers": [
+        {
+          "provider": "Terelj Hotel advertiser",
+          "offer": "CityToHotelTransfer",
+          "origin": "Ulaanbaatar",
+          "destination": "Terelj Hotel",
+          "contact": [
+            "+976 9999 2233; info@tereljhotel.mn"
+          ]
+        }
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-081": {
+        "EVD_ID": "EVD-081",
+        "DOC_ID": "DOC-053",
+        "locator": "Getting Here L60–61",
+        "source_claim": "Terelj Hotel advertises chauffeured transportation to and from Ulaanbaatar city.",
+        "checked_at": "2026-11-19",
+        "conditions": "Hotel city transfer advertisement. Airport transfer is separate; pickup, route via Nalaikh and actual availability require confirmation."
+      },
+      "CLM-082": {
+        "EVD_ID": "EVD-082",
+        "DOC_ID": "DOC-053",
+        "locator": "Contact L44–50",
+        "source_claim": "The hotel publishes +976 9999 2233 and info@tereljhotel.mn as contact channels.",
+        "checked_at": "2026-11-19",
+        "conditions": "Published business contact; no reservation or communication performed."
+      }
+    },
+    "remaining_gap": "Exact pickup, route and trip availability require provider confirmation; geographic endpoint not independently checked.",
+    "rule": "Q07"
+  },
+  {
+    "CQ_ID": "CQ08",
+    "question": "Which advertised Ulaanbaatar day-tour products include Turtle Rock and Aryabal with an explicitly English-speaking guide?",
+    "answer_contract": "Product list with provider, included stops and guide-language evidence, or no evidenced match.",
+    "conditions": "As-of 19 November 2026. Both stops and English guiding must be supported. Other stops are flagged if outside D.",
+    "eligibility": "A one-day product starting in Ulaanbaatar must include Turtle Rock, Aryabal and an explicitly English-speaking guide. Flag additional stops outside D.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/query.py#extract/CQ08",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Source answer",
+    "answer": "Mongolia Short Tours Agency / S1-1 — UB day trip, Turtle Rock, Aryabal and English guide. External stop: Chinggis Khaan Statue",
+    "structured": {
+      "products": [
+        {
+          "product": "S1-1",
+          "provider": "Mongolia Short Tours Agency",
+          "included_places": [
+            "AryabalItineraryStop",
+            "StatueComplexStop",
+            "TurtleRock"
+          ],
+          "external_stop": "Chinggis Khaan Statue"
+        }
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-023": {
+        "EVD_ID": "EVD-023",
+        "DOC_ID": "DOC-009",
+        "locator": "Tour code L14; Program L53",
+        "source_claim": "An English-language tour itinerary includes Turtle Rock.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-024": {
+        "EVD_ID": "EVD-024",
+        "DOC_ID": "DOC-009",
+        "locator": "Tour code L14; Program L54",
+        "source_claim": "That tour itinerary includes Ariyabal meditation temple.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-026": {
+        "EVD_ID": "EVD-026",
+        "DOC_ID": "DOC-009",
+        "locator": "Inclusions L99",
+        "source_claim": "The operator lists an English-speaking guide in the tour inclusions.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-027": {
+        "EVD_ID": "EVD-027",
+        "DOC_ID": "DOC-009",
+        "locator": "Inclusions L100",
+        "source_claim": "The operator lists a private vehicle in the tour inclusions.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-085": {
+        "EVD_ID": "EVD-085",
+        "DOC_ID": "DOC-055",
+        "locator": "Tour information L14–20; Program L47–57",
+        "source_claim": "S1-1 is advertised as a day trip starting and ending in Ulaanbaatar.",
+        "checked_at": "2026-11-19",
+        "conditions": "Read together with retained Turtle/Aryabal inclusions CLM-023/024 and English guide CLM-026, also reconfirmed at L53–54 and L99. Not date-specific availability."
+      },
+      "CLM-086": {
+        "EVD_ID": "EVD-086",
+        "DOC_ID": "DOC-055",
+        "locator": "Program L48",
+        "source_claim": "S1-1 also includes the Chinggis Khaan statue complex, an external itinerary stop.",
+        "checked_at": "2026-11-19",
+        "conditions": "External stop is disclosed; it is not incorporated into destination area D."
+      }
+    },
+    "remaining_gap": "Chinggis statue is an external stop; current booking availability not established.",
+    "rule": "Q08"
+  },
+  {
+    "CQ_ID": "CQ09",
+    "question": "What legal-registration evidence status is recorded for the advertiser of “TIC 1.1 TERELJ NATIONAL PARK”?",
+    "answer_contract": "One of verified match / unresolved identity / conflicting evidence, with official evidence reference when available.",
+    "conditions": "As-of 19 November 2026. Match brand to legal entity explicitly. Unverified must not be rendered “unregistered”.",
+    "eligibility": "Require a source identifying the specific TIC advertiser by a unique official identifier, and a matching authoritative registry entry. Keep ambiguous or contradictory matches separate.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/query.py#extract/CQ09 + queries/identity_path.rq",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Unresolved identity",
+    "answer": "unresolved identity",
+    "structured": {
+      "advertiser": [
+        "https://example.org/tourism-kge/upstream/TICAdvertiser"
+      ],
+      "paths": [],
+      "official_registry": "https://example.org/tourism-kge/upstream/SRC-010"
+    },
+    "reviewed_evidence": {
+      "CLM-083": {
+        "EVD_ID": "EVD-083",
+        "DOC_ID": "DOC-054",
+        "locator": "Title L34; itinerary L83–89",
+        "source_claim": "TIC advertises the named TIC 1.1 day-tour case with Turtle Rock and a meditation-temple stop.",
+        "checked_at": "2026-11-19",
+        "conditions": "Retain exact named case. This advertisement alone establishes neither English guiding nor the registered advertiser identity."
+      },
+      "CLM-084": {
+        "EVD_ID": "EVD-084",
+        "DOC_ID": "DOC-054",
+        "locator": "Contact L111–115",
+        "source_claim": "The TIC page publishes a Joinme-domain email and business phone.",
+        "checked_at": "2026-11-19",
+        "conditions": "Contact-domain association only; no unique company identifier or registry match."
+      },
+      "CLM-059": {
+        "EVD_ID": "EVD-059",
+        "DOC_ID": "DOC-033",
+        "locator": "JSON /results/0/data/Регистрийн дугаар; /results/0/data/Оноосон нэр",
+        "source_claim": "The registry record names Амикус with registration number 5532159.",
+        "checked_at": "2026-11-18",
+        "conditions": "Exact-name query returned one record, ID 456650. Brand linkage still requires a shared unique identifier."
+      },
+      "CLM-064": {
+        "EVD_ID": "EVD-064",
+        "DOC_ID": "DOC-045",
+        "locator": "JSON /results/0/data/Оноосон нэр; /results/0/data/Регистрийн дугаар",
+        "source_claim": "The registry record for 2782111 is named Өндөр-Улаан трэвел.",
+        "checked_at": "2026-11-18",
+        "conditions": "Record ID 527025. Match to EIC uses registration number, not spelling alone."
+      }
+    },
+    "remaining_gap": "Legal advertiser name and unique registration identifier not established; Joinme identity page yielded no usable text.",
+    "rule": "Q09"
+  },
+  {
+    "CQ_ID": "CQ10",
+    "question": "Which documented accommodation facilities within 5 km of Turtle Rock explicitly provide guest toilets?",
+    "answer_contract": "Qualifying facilities with distance, toilet-access evidence and seasonal status; unknown toilet provision is not a match.",
+    "conditions": "Straight-line radius, restricted to D; information as-of 19 November 2026. Guest-only toilets are not public toilets.",
+    "eligibility": "Inside D, at most 5,000 straight-line metres from the CQ01 origin. Require explicit guest toilet provision; attach seasonal status independently.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/f06.py#evaluate/CQ10",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Partial",
+    "answer": "Documented candidates: Terelj Lodge, Terelj Hills Lodge. The visitor entry requires an explicit role, WGS84 datum and coordinates. Some candidate positions or eligibility conditions remain unresolved.",
+    "structured": {
+      "verified_entries": [],
+      "coverage": [],
+      "bounded_inventory": false,
+      "qualified_ranks": [],
+      "candidates": [
+        {
+          "iri": "https://example.org/tourism-kge/upstream/Lodge",
+          "label": "Terelj Lodge",
+          "guest_amenities": [
+            "https://example.org/tourism-kge/upstream/DeluxeGerToilet"
+          ],
+          "season": [
+            "unknown"
+          ],
+          "season_notices": [
+            {
+              "notice": "https://example.org/tourism-kge/pilot/E-101",
+              "start": "2026-10-17",
+              "end_exclusive": "2027-04-20",
+              "states": [
+                "C068"
+              ]
+            }
+          ],
+          "operating_state": [
+            "unknown"
+          ]
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/TereljHillsLodging",
+          "label": "Terelj Hills Lodge",
+          "guest_amenities": [
+            "https://example.org/tourism-kge/pilot/E-103"
+          ],
+          "season": [
+            "Жилийн дөрвөн улиралд"
+          ],
+          "season_notices": [],
+          "operating_state": [
+            "unknown"
+          ]
+        }
+      ],
+      "unresolved_candidates": [
+        {
+          "iri": "https://example.org/tourism-kge/upstream/Lodge",
+          "reason": "structured toilet category unconfirmed"
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/TereljHillsLodging",
+          "reason": "missing origin"
+        }
+      ],
+      "provisional_matches": [],
+      "rdf_evidence_examined": [
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-003",
+          "document": "https://example.org/tourism-kge/upstream/DOC-002",
+          "checked": "2026-11-18",
+          "locators": [
+            "Зургийн цомог > эхний гарчиг, L22"
+          ],
+          "claim_ids": [
+            "CLM-003"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-022",
+          "document": "https://example.org/tourism-kge/upstream/DOC-009",
+          "checked": "2026-11-18",
+          "locators": [
+            "Attractions & Highlights > Turtle Rock L64"
+          ],
+          "claim_ids": [
+            "CLM-022"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-069",
+          "document": "https://example.org/tourism-kge/upstream/DOC-049",
+          "checked": "2026-11-19",
+          "locators": [
+            "DOC-049 | Thank You for an Incredible Season, L49–51"
+          ],
+          "claim_ids": [
+            "CLM-069"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-070",
+          "document": "https://example.org/tourism-kge/upstream/DOC-049",
+          "checked": "2026-11-19",
+          "locators": [
+            "DOC-049 | Season notice L51"
+          ],
+          "claim_ids": [
+            "CLM-070"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-078",
+          "document": "https://example.org/tourism-kge/upstream/DOC-051",
+          "checked": "2026-11-19",
+          "locators": [
+            "DOC-051 | Deluxe Ger L38–40, L54–64"
+          ],
+          "claim_ids": [
+            "CLM-078"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-088",
+          "document": "https://example.org/tourism-kge/upstream/DOC-056",
+          "checked": "2026-11-19",
+          "locators": [
+            "Lodge facilities L81–89"
+          ],
+          "claim_ids": [
+            "CLM-088"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-089",
+          "document": "https://example.org/tourism-kge/upstream/DOC-057",
+          "checked": "2026-11-19",
+          "locators": [
+            "Guest facilities L14–15"
+          ],
+          "claim_ids": [
+            "CLM-089"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-090",
+          "document": "https://example.org/tourism-kge/upstream/DOC-057",
+          "checked": "2026-11-19",
+          "locators": [
+            "Opening description L11"
+          ],
+          "claim_ids": [
+            "CLM-090"
+          ]
+        }
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-069": {
+        "EVD_ID": "EVD-069",
+        "DOC_ID": "DOC-049",
+        "locator": "Thank You for an Incredible Season, L49–51",
+        "source_claim": "Terelj Lodge states that the season closes on 17 October 2026.",
+        "checked_at": "2026-11-19",
+        "conditions": "Provider notice; later changes and live inventory not checked."
+      },
+      "CLM-070": {
+        "EVD_ID": "EVD-070",
+        "DOC_ID": "DOC-049",
+        "locator": "Season notice L51",
+        "source_claim": "The provider announces reopening on 20 April 2027.",
+        "checked_at": "2026-11-19",
+        "conditions": "2027 is retained only to bound the 2026 closure, not to expand the travel window."
+      },
+      "CLM-078": {
+        "EVD_ID": "EVD-078",
+        "DOC_ID": "DOC-051",
+        "locator": "Deluxe Ger L38–40, L54–64",
+        "source_claim": "The Deluxe Ger listing explicitly includes a private guest toilet.",
+        "checked_at": "2026-11-19",
+        "conditions": "Guest facility, not public toilet. Lodge coordinates and 5 km eligibility unresolved. Heating description is not year-round operation."
+      },
+      "CLM-087": {
+        "EVD_ID": "EVD-087",
+        "DOC_ID": "DOC-056",
+        "locator": "Title and coordinates L19–21",
+        "source_claim": "Jamogrand publishes DMS coordinates for Terelj Hills Lodge.",
+        "checked_at": "2026-11-19",
+        "conditions": "Decimal-comma DMS interpreted as seconds 26.57 and 51.54. Datum and point role not specified; distinct from Terelj Lodge."
+      },
+      "CLM-089": {
+        "EVD_ID": "EVD-089",
+        "DOC_ID": "DOC-057",
+        "locator": "Guest facilities L14–15",
+        "source_claim": "The TIC directory explicitly describes guest toilets and showers in the gers at Terelj Hills Lodge.",
+        "checked_at": "2026-11-19",
+        "conditions": "Third-party directory claim; not independently corroborated or a public toilet."
+      },
+      "CLM-090": {
+        "EVD_ID": "EVD-090",
+        "DOC_ID": "DOC-057",
+        "locator": "Opening description L11",
+        "source_claim": "The directory describes Terelj Hills Lodge as serving guests year-round.",
+        "checked_at": "2026-11-19",
+        "conditions": "Undated recurring-season statement, not a 2026 booking guarantee. Do not apply Terelj Lodge closure to this different establishment."
+      },
+      "CLM-016": {
+        "EVD_ID": "EVD-016",
+        "DOC_ID": "DOC-016",
+        "locator": "DOC-007 See > Turtle Rock холбоосын Map URL lat/lon; L75–76",
+        "source_claim": "The Wikivoyage Turtle Rock marker has coordinates 47.907533, 107.422879.",
+        "checked_at": "2026-11-18",
+        "conditions": "Эхийн координатын систем ил тод заагаагүй. Орц/зогсоол биш. Тооцоонд WGS84-той нийцэх гэж түр үзсэн."
+      },
+      "CLM-094": {
+        "EVD_ID": "EVD-094",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 table point 8; extracted L2866",
+        "source_claim": "The consultation plan lists M2 point 8 as a Turtle Rock rest point with DMS coordinates.",
+        "checked_at": "2026-11-19",
+        "conditions": "Planned rest point, not a verified visitor entrance. Datum unreported; selected extracted table text only."
+      },
+      "CLM-003": {
+        "EVD_ID": "EVD-003",
+        "DOC_ID": "DOC-002",
+        "locator": "Зургийн цомог > эхний гарчиг, L22",
+        "source_claim": "The official gallery uses the Mongolian place name “Мэлхий хад”.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-022": {
+        "EVD_ID": "EVD-022",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Turtle Rock L64",
+        "source_claim": "An operator pairs Turtle Rock with the spelling Melkhi Khad.",
+        "checked_at": "2026-11-18",
+        "conditions": "MN Мэлхий хадтай тохирох нэрийн сэжүүр; эцсийн нэршлийг Phase3-д тогтооно."
+      },
+      "CLM-088": {
+        "EVD_ID": "EVD-088",
+        "DOC_ID": "DOC-056",
+        "locator": "Lodge facilities L81–89",
+        "source_claim": "Terelj Hills Lodge lists a restaurant among its facilities.",
+        "checked_at": "2026-11-19",
+        "conditions": "A lodge restaurant, not a separate verified business; walk-in access and opening hours unreported."
+      }
+    },
+    "remaining_gap": "The visitor entry requires an explicit role, WGS84 datum and coordinates. Some candidate positions or eligibility conditions remain unresolved.",
+    "rule": "Q10"
+  },
+  {
+    "CQ_ID": "CQ11",
+    "question": "Which are the three nearest documented food-service venues within 5 km of Turtle Rock?",
+    "answer_contract": "Up to three venues ranked by straight-line distance, with provider-stated operating status or unknown.",
+    "conditions": "Inside D; as-of 19 November 2026. A restaurant listing does not prove it is open; prices excluded.",
+    "eligibility": "Inside D and 5,000 metres, rank up to three documented venues from CQ01; return the stated operating status or explicit unknown.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/f06.py#evaluate/CQ11",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Partial",
+    "answer": "Documented candidates: Anar Restaurant, Terelj Hills restaurant listing, Terelj Lodge / Ger Lounge, Terelj Lodge / Heritage Restaurant. The visitor entry requires an explicit role, WGS84 datum and coordinates. A bounded, documented inventory is missing. Some candidate positions or eligibility conditions remain unresolved.",
+    "structured": {
+      "verified_entries": [],
+      "coverage": [],
+      "bounded_inventory": false,
+      "qualified_ranks": [],
+      "candidates": [
+        {
+          "iri": "https://example.org/tourism-kge/pilot/E-045",
+          "label": "Anar Restaurant",
+          "provider_stated_operating_state": [
+            "unknown"
+          ]
+        },
+        {
+          "iri": "https://example.org/tourism-kge/pilot/E-104",
+          "label": "Terelj Hills restaurant listing",
+          "provider_stated_operating_state": [
+            "unknown"
+          ]
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/GerLoungeListing",
+          "label": "Terelj Lodge / Ger Lounge",
+          "provider_stated_operating_state": [
+            "unknown"
+          ]
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/HeritageRestaurantListing",
+          "label": "Terelj Lodge / Heritage Restaurant",
+          "provider_stated_operating_state": [
+            "unknown"
+          ]
+        }
+      ],
+      "unresolved_candidates": [
+        {
+          "iri": "https://example.org/tourism-kge/pilot/E-045",
+          "reason": "missing origin"
+        },
+        {
+          "iri": "https://example.org/tourism-kge/pilot/E-104",
+          "reason": "missing origin"
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/GerLoungeListing",
+          "reason": "missing origin"
+        },
+        {
+          "iri": "https://example.org/tourism-kge/upstream/HeritageRestaurantListing",
+          "reason": "missing origin"
+        }
+      ],
+      "marker_to_lodging_m": {
+        "metres": 3772.2,
+        "method": "Haversine R=6371000 m; compatible datum assumed",
+        "input_claims": [
+          "CLM-016",
+          "CLM-087"
+        ],
+        "use_limit": "landmark marker and lodging proxy only"
+      },
+      "provisional_matches": [],
+      "rdf_evidence_examined": [
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-003",
+          "document": "https://example.org/tourism-kge/upstream/DOC-002",
+          "checked": "2026-11-18",
+          "locators": [
+            "Зургийн цомог > эхний гарчиг, L22"
+          ],
+          "claim_ids": [
+            "CLM-003"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-016",
+          "document": "https://example.org/tourism-kge/upstream/DOC-016",
+          "checked": "2026-11-18",
+          "locators": [
+            "DOC-016 | DOC-007 See > Turtle Rock холбоосын Map URL lat/lon; L75–76"
+          ],
+          "claim_ids": [
+            "CLM-016"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-022",
+          "document": "https://example.org/tourism-kge/upstream/DOC-009",
+          "checked": "2026-11-18",
+          "locators": [
+            "Attractions & Highlights > Turtle Rock L64"
+          ],
+          "claim_ids": [
+            "CLM-022"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-087",
+          "document": "https://example.org/tourism-kge/upstream/DOC-056",
+          "checked": "2026-11-19",
+          "locators": [
+            "Title and coordinates L19–21"
+          ],
+          "claim_ids": [
+            "CLM-087"
+          ]
+        }
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-069": {
+        "EVD_ID": "EVD-069",
+        "DOC_ID": "DOC-049",
+        "locator": "Thank You for an Incredible Season, L49–51",
+        "source_claim": "Terelj Lodge states that the season closes on 17 October 2026.",
+        "checked_at": "2026-11-19",
+        "conditions": "Provider notice; later changes and live inventory not checked."
+      },
+      "CLM-070": {
+        "EVD_ID": "EVD-070",
+        "DOC_ID": "DOC-049",
+        "locator": "Season notice L51",
+        "source_claim": "The provider announces reopening on 20 April 2027.",
+        "checked_at": "2026-11-19",
+        "conditions": "2027 is retained only to bound the 2026 closure, not to expand the travel window."
+      },
+      "CLM-079": {
+        "EVD_ID": "EVD-079",
+        "DOC_ID": "DOC-052",
+        "locator": "Dining L43–46",
+        "source_claim": "Terelj Lodge advertises the Heritage Restaurant.",
+        "checked_at": "2026-11-19",
+        "conditions": "Food venue candidate; location and 5 km inclusion unresolved; lodge seasonal notice applies to candidate assessment."
+      },
+      "CLM-080": {
+        "EVD_ID": "EVD-080",
+        "DOC_ID": "DOC-052",
+        "locator": "Dining L59–61",
+        "source_claim": "Terelj Lodge advertises the Ger Lounge.",
+        "checked_at": "2026-11-19",
+        "conditions": "Do not invent separate coordinates or count as a verified eligible venue."
+      },
+      "CLM-087": {
+        "EVD_ID": "EVD-087",
+        "DOC_ID": "DOC-056",
+        "locator": "Title and coordinates L19–21",
+        "source_claim": "Jamogrand publishes DMS coordinates for Terelj Hills Lodge.",
+        "checked_at": "2026-11-19",
+        "conditions": "Decimal-comma DMS interpreted as seconds 26.57 and 51.54. Datum and point role not specified; distinct from Terelj Lodge."
+      },
+      "CLM-088": {
+        "EVD_ID": "EVD-088",
+        "DOC_ID": "DOC-056",
+        "locator": "Lodge facilities L81–89",
+        "source_claim": "Terelj Hills Lodge lists a restaurant among its facilities.",
+        "checked_at": "2026-11-19",
+        "conditions": "A lodge restaurant, not a separate verified business; walk-in access and opening hours unreported."
+      },
+      "CLM-090": {
+        "EVD_ID": "EVD-090",
+        "DOC_ID": "DOC-057",
+        "locator": "Opening description L11",
+        "source_claim": "The directory describes Terelj Hills Lodge as serving guests year-round.",
+        "checked_at": "2026-11-19",
+        "conditions": "Undated recurring-season statement, not a 2026 booking guarantee. Do not apply Terelj Lodge closure to this different establishment."
+      },
+      "CLM-016": {
+        "EVD_ID": "EVD-016",
+        "DOC_ID": "DOC-016",
+        "locator": "DOC-007 See > Turtle Rock холбоосын Map URL lat/lon; L75–76",
+        "source_claim": "The Wikivoyage Turtle Rock marker has coordinates 47.907533, 107.422879.",
+        "checked_at": "2026-11-18",
+        "conditions": "Эхийн координатын систем ил тод заагаагүй. Орц/зогсоол биш. Тооцоонд WGS84-той нийцэх гэж түр үзсэн."
+      },
+      "CLM-094": {
+        "EVD_ID": "EVD-094",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 table point 8; extracted L2866",
+        "source_claim": "The consultation plan lists M2 point 8 as a Turtle Rock rest point with DMS coordinates.",
+        "checked_at": "2026-11-19",
+        "conditions": "Planned rest point, not a verified visitor entrance. Datum unreported; selected extracted table text only."
+      },
+      "CLM-003": {
+        "EVD_ID": "EVD-003",
+        "DOC_ID": "DOC-002",
+        "locator": "Зургийн цомог > эхний гарчиг, L22",
+        "source_claim": "The official gallery uses the Mongolian place name “Мэлхий хад”.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-022": {
+        "EVD_ID": "EVD-022",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Turtle Rock L64",
+        "source_claim": "An operator pairs Turtle Rock with the spelling Melkhi Khad.",
+        "checked_at": "2026-11-18",
+        "conditions": "MN Мэлхий хадтай тохирох нэрийн сэжүүр; эцсийн нэршлийг Phase3-д тогтооно."
+      }
+    },
+    "remaining_gap": "The visitor entry requires an explicit role, WGS84 datum and coordinates. A bounded, documented inventory is missing. Some candidate positions or eligibility conditions remain unresolved.",
+    "rule": "Q11"
+  },
+  {
+    "CQ_ID": "CQ12",
+    "question": "Which documented fuel station inside D is closest to Turtle Rock?",
+    "answer_contract": "Nearest evidenced facility and straight-line distance, or no documented match with search coverage stated.",
+    "conditions": "Category=fuel is the concrete instance. The same nearest-service question must also be tested for groceries/drinking water, repair, clinic, pharmacy and public toilet; access rules retained.",
+    "eligibility": "Choose the nearest documented operating facility in the requested category from CQ01. Test fuel, groceries/water, repair, clinic, pharmacy and public toilet separately. Require public access for the last category.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/f06.py#evaluate/CQ12",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Gap",
+    "answer": "Nearest fuel is unresolved. The visitor entry requires an explicit role, WGS84 datum and coordinates. A bounded, documented inventory is missing.",
+    "structured": {
+      "verified_entries": [],
+      "coverage": [],
+      "bounded_inventory": false,
+      "qualified_ranks": [],
+      "candidates": [],
+      "unresolved_candidates": [],
+      "category": "fuel",
+      "provisional_matches": [],
+      "rdf_evidence_examined": [
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-003",
+          "document": "https://example.org/tourism-kge/upstream/DOC-002",
+          "checked": "2026-11-18",
+          "locators": [
+            "Зургийн цомог > эхний гарчиг, L22"
+          ],
+          "claim_ids": [
+            "CLM-003"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-022",
+          "document": "https://example.org/tourism-kge/upstream/DOC-009",
+          "checked": "2026-11-18",
+          "locators": [
+            "Attractions & Highlights > Turtle Rock L64"
+          ],
+          "claim_ids": [
+            "CLM-022"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-089",
+          "document": "https://example.org/tourism-kge/upstream/DOC-057",
+          "checked": "2026-11-19",
+          "locators": [
+            "Guest facilities L14–15"
+          ],
+          "claim_ids": [
+            "CLM-089"
+          ]
+        },
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-093",
+          "document": "https://example.org/tourism-kge/upstream/DOC-060",
+          "checked": "2026-11-19",
+          "locators": [
+            "Planned facilities L23"
+          ],
+          "claim_ids": [
+            "CLM-093"
+          ]
+        }
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-093": {
+        "EVD_ID": "EVD-093",
+        "DOC_ID": "DOC-060",
+        "locator": "Planned facilities L23",
+        "source_claim": "A 2017 park notice describes planned eco-toilets near Turtle Rock.",
+        "checked_at": "2026-11-19",
+        "conditions": "Proposal/decision evidence; no construction completion, public opening or 2026 operation inferred."
+      },
+      "CLM-016": {
+        "EVD_ID": "EVD-016",
+        "DOC_ID": "DOC-016",
+        "locator": "DOC-007 See > Turtle Rock холбоосын Map URL lat/lon; L75–76",
+        "source_claim": "The Wikivoyage Turtle Rock marker has coordinates 47.907533, 107.422879.",
+        "checked_at": "2026-11-18",
+        "conditions": "Эхийн координатын систем ил тод заагаагүй. Орц/зогсоол биш. Тооцоонд WGS84-той нийцэх гэж түр үзсэн."
+      },
+      "CLM-094": {
+        "EVD_ID": "EVD-094",
+        "DOC_ID": "DOC-061",
+        "locator": "Printed pp.70–71, M2 table point 8; extracted L2866",
+        "source_claim": "The consultation plan lists M2 point 8 as a Turtle Rock rest point with DMS coordinates.",
+        "checked_at": "2026-11-19",
+        "conditions": "Planned rest point, not a verified visitor entrance. Datum unreported; selected extracted table text only."
+      },
+      "CLM-003": {
+        "EVD_ID": "EVD-003",
+        "DOC_ID": "DOC-002",
+        "locator": "Зургийн цомог > эхний гарчиг, L22",
+        "source_claim": "The official gallery uses the Mongolian place name “Мэлхий хад”.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой өдрийн хүчинтэй байдлыг шалгаагүй"
+      },
+      "CLM-022": {
+        "EVD_ID": "EVD-022",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Turtle Rock L64",
+        "source_claim": "An operator pairs Turtle Rock with the spelling Melkhi Khad.",
+        "checked_at": "2026-11-18",
+        "conditions": "MN Мэлхий хадтай тохирох нэрийн сэжүүр; эцсийн нэршлийг Phase3-д тогтооно."
+      },
+      "CLM-089": {
+        "EVD_ID": "EVD-089",
+        "DOC_ID": "DOC-057",
+        "locator": "Guest facilities L14–15",
+        "source_claim": "The TIC directory explicitly describes guest toilets and showers in the gers at Terelj Hills Lodge.",
+        "checked_at": "2026-11-19",
+        "conditions": "Third-party directory claim; not independently corroborated or a public toilet."
+      }
+    },
+    "remaining_gap": "The visitor entry requires an explicit role, WGS84 datum and coordinates. A bounded, documented inventory is missing.",
+    "rule": "Q12"
+  },
+  {
+    "CQ_ID": "CQ13",
+    "question": "Which non-riding activities does Terelj Lodge advertise as of 19 November 2026?",
+    "answer_contract": "Activity categories linked to provider offers and stated season, with no assertion of same-day operation.",
+    "conditions": "Exclude horse/camel riding. An advertised activity is not a universally permitted independent activity.",
+    "eligibility": "Select Terelj Lodge offers available in the retained sources by the cutoff. Exclude horse and camel riding by controlled category. Retain qualifications and provider attribution.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/query.py#extract/CQ13",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Source answer",
+    "answer": "Terelj Lodge advertises Bonfire, Archery, Folklore, Nomadic culinary experience, Ger setup and dismantling, Nomad family activity, Ger museum activity. Timing requires provider arrangements.",
+    "structured": {
+      "activities": [
+        "Bonfire",
+        "Archery",
+        "Folklore",
+        "Nomadic culinary experience",
+        "Ger setup and dismantling",
+        "Nomad family activity",
+        "Ger museum activity"
+      ],
+      "season_interval": [
+        [
+          "2026-10-17",
+          "2027-04-20",
+          "C068"
+        ]
+      ],
+      "offer": "https://example.org/tourism-kge/upstream/LodgeActivityOffer"
+    },
+    "reviewed_evidence": {
+      "CLM-069": {
+        "EVD_ID": "EVD-069",
+        "DOC_ID": "DOC-049",
+        "locator": "Thank You for an Incredible Season, L49–51",
+        "source_claim": "Terelj Lodge states that the season closes on 17 October 2026.",
+        "checked_at": "2026-11-19",
+        "conditions": "Provider notice; later changes and live inventory not checked."
+      },
+      "CLM-070": {
+        "EVD_ID": "EVD-070",
+        "DOC_ID": "DOC-049",
+        "locator": "Season notice L51",
+        "source_claim": "The provider announces reopening on 20 April 2027.",
+        "checked_at": "2026-11-19",
+        "conditions": "2027 is retained only to bound the 2026 closure, not to expand the travel window."
+      },
+      "CLM-071": {
+        "EVD_ID": "EVD-071",
+        "DOC_ID": "DOC-050",
+        "locator": "Activities and stay, L41",
+        "source_claim": "Terelj Lodge advertises bonfire as an activity.",
+        "checked_at": "2026-11-19",
+        "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+      },
+      "CLM-072": {
+        "EVD_ID": "EVD-072",
+        "DOC_ID": "DOC-050",
+        "locator": "Activities and stay, L48",
+        "source_claim": "Terelj Lodge advertises archery as an activity.",
+        "checked_at": "2026-11-19",
+        "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+      },
+      "CLM-073": {
+        "EVD_ID": "EVD-073",
+        "DOC_ID": "DOC-050",
+        "locator": "Activities and stay, L55",
+        "source_claim": "Terelj Lodge advertises folklore as an activity.",
+        "checked_at": "2026-11-19",
+        "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+      },
+      "CLM-074": {
+        "EVD_ID": "EVD-074",
+        "DOC_ID": "DOC-050",
+        "locator": "Activities and stay, L58",
+        "source_claim": "Terelj Lodge advertises a nomadic culinary experience as an activity.",
+        "checked_at": "2026-11-19",
+        "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+      },
+      "CLM-075": {
+        "EVD_ID": "EVD-075",
+        "DOC_ID": "DOC-050",
+        "locator": "Activities and stay, L62",
+        "source_claim": "Terelj Lodge advertises ger setup and dismantling as an activity.",
+        "checked_at": "2026-11-19",
+        "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+      },
+      "CLM-076": {
+        "EVD_ID": "EVD-076",
+        "DOC_ID": "DOC-050",
+        "locator": "Activities and stay, L66",
+        "source_claim": "Terelj Lodge advertises nomad family as an activity.",
+        "checked_at": "2026-11-19",
+        "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+      },
+      "CLM-077": {
+        "EVD_ID": "EVD-077",
+        "DOC_ID": "DOC-050",
+        "locator": "Activities and stay, L69",
+        "source_claim": "Terelj Lodge advertises ger museum as an activity.",
+        "checked_at": "2026-11-19",
+        "conditions": "Non-riding category. Subject to provider arrangements and seasonal closure CLM-069/070; not public independent permission."
+      }
+    },
+    "remaining_gap": "Individual activity timing and delivery require arrangements; no daily-operation assertion.",
+    "rule": "Q13"
+  },
+  {
+    "CQ_ID": "CQ14",
+    "question": "Which horse-riding services in D explicitly state that they accept beginners?",
+    "answer_contract": "Provider offers with a source explicitly stating beginner acceptance, or unknown/no evidenced match.",
+    "conditions": "As-of 19 November 2026. Marketing horse riding alone is insufficient; no safety certification is inferred.",
+    "eligibility": "Require an explicit beginner policy on the same horse-riding offer and evidence locating the riding site itself inside D.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/f06.py#evaluate/CQ14",
+    "travel_day": "",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Partial",
+    "answer": "Documented beginner-policy candidate(s): ECKASHA Terelj riding offer. The same offer needs an explicit beginner policy, horse-riding activity and a documented riding site in D.",
+    "structured": {
+      "matches": [],
+      "candidates": [
+        {
+          "offer": "https://example.org/tourism-kge/upstream/RidingOffer",
+          "label": "ECKASHA Terelj riding offer",
+          "horse_riding_stated": false,
+          "sites": [],
+          "in_D": []
+        }
+      ],
+      "rdf_evidence_examined": [
+        {
+          "evidence": "https://example.org/tourism-kge/upstream/EVD-091",
+          "document": "https://example.org/tourism-kge/upstream/DOC-058",
+          "checked": "2026-11-19",
+          "locators": [
+            "DOC-058 | Important travel information L156–164"
+          ],
+          "claim_ids": [
+            "CLM-091"
+          ]
+        }
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-031": {
+        "EVD_ID": "EVD-031",
+        "DOC_ID": "DOC-009",
+        "locator": "Attractions & Highlights > Turtle Rock L64",
+        "source_claim": "The operator describes horse riding as an activity option.",
+        "checked_at": "2026-11-18",
+        "conditions": "Тодорхой үйлчилгээ үзүүлэгч, цаг батлагдаагүй. S1-1-д багтсан гэж дүгнээгүй."
+      },
+      "CLM-091": {
+        "EVD_ID": "EVD-091",
+        "DOC_ID": "DOC-058",
+        "locator": "Important travel information L156–164",
+        "source_claim": "ECKASHA TOUR explicitly welcomes beginners on its Terelj riding offer.",
+        "checked_at": "2026-11-19",
+        "conditions": "Provider policy is explicit; exact riding start/path inside D is not documented. Weather/horse conditions can alter routes. No safety certification inferred."
+      }
+    },
+    "remaining_gap": "The same offer needs an explicit beginner policy, horse-riding activity and a documented riding site in D.",
+    "rule": "Q14"
+  },
+  {
+    "CQ_ID": "CQ15",
+    "question": "What operating status does Terelj Lodge state for 5 December 2026, using information checked by 19 November 2026?",
+    "answer_contract": "Provider-stated open / closed / conditional / unknown / conflicting status, validity interval and source.",
+    "conditions": "Future travel date with a fixed knowledge cut-off. A closure notice is not a live inventory feed; revised notices must remain traceable.",
+    "eligibility": "Evaluate provider-attributed notices known by 2026-11-19 on travel date 2026-12-05. Intersect the half-open interval [start, end) with the query date. Preserve conflicting applicable notices.",
+    "model_expressibility": "Expressible in draft; focal cases tested",
+    "query_ref": "code/query.py#extract/CQ15",
+    "travel_day": "2026-12-05",
+    "cutoff": "2026-11-19",
+    "run": "executed on real pilot",
+    "source_sufficiency": "Source answer",
+    "answer": "provider-stated closed",
+    "structured": {
+      "intervals_start_inclusive_end_exclusive": [
+        [
+          "2026-10-17",
+          "2027-04-20",
+          "C068"
+        ]
+      ]
+    },
+    "reviewed_evidence": {
+      "CLM-069": {
+        "EVD_ID": "EVD-069",
+        "DOC_ID": "DOC-049",
+        "locator": "Thank You for an Incredible Season, L49–51",
+        "source_claim": "Terelj Lodge states that the season closes on 17 October 2026.",
+        "checked_at": "2026-11-19",
+        "conditions": "Provider notice; later changes and live inventory not checked."
+      },
+      "CLM-070": {
+        "EVD_ID": "EVD-070",
+        "DOC_ID": "DOC-049",
+        "locator": "Season notice L51",
+        "source_claim": "The provider announces reopening on 20 April 2027.",
+        "checked_at": "2026-11-19",
+        "conditions": "2027 is retained only to bound the 2026 closure, not to expand the travel window."
+      }
+    },
+    "remaining_gap": "Derived from the notice read by the fixed cutoff; later revisions and live stock are outside this assessment.",
+    "rule": "Q15"
+  }
+]

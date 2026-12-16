@@ -1,0 +1,639 @@
+# tourism_KGE / Phase4 Knowledge Teleontology / submission edition 1.1
+# Read this file independently as Turtle. It combines the vocabulary and SHACL profile.
+# The CQ and rule descriptions below document the interpretation of each assessment.
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix kgdoc: <https://example.org/tourism-kge/spec/> .
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix lex: <https://example.org/tourism-kge/concept/> .
+@prefix type: <https://example.org/tourism-kge/type/> .
+@prefix rel: <https://example.org/tourism-kge/relation/> .
+@prefix val: <https://example.org/tourism-kge/value/> .
+@prefix up: <https://example.org/tourism-kge/upstream/> .
+@prefix demo: <https://example.org/tourism-kge/synthetic/> .
+
+lex:scheme a skos:ConceptScheme ; skos:prefLabel "Tourism planning language"@en, "Аялал төлөвлөлтийн хэл"@mn .
+lex:C001 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C001" ; skos:prefLabel "Газар"@mn, "Place"@en ; skos:definition "A named geographic feature or site used as a reference for a trip."@en .
+type:C001 a rdfs:Class ; rdfs:label "Place"@en, "Газар"@mn ; rdfs:seeAlso lex:C001 .
+lex:C002 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C002" ; skos:prefLabel "Үзмэр"@mn, "Visitor attraction"@en ; skos:definition "A documented place of visitor interest eligible for the attraction search after its location has been checked."@en .
+type:C002 a rdfs:Class ; rdfs:label "Visitor attraction"@en, "Үзмэр"@mn ; rdfs:seeAlso lex:C002 .
+lex:C003 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C003" ; skos:prefLabel "Байршлын цэг"@mn, "Location point"@en ; skos:definition "A coordinate observation associated with a subject and a recorded spatial role."@en .
+type:C003 a rdfs:Class ; rdfs:label "Location point"@en, "Байршлын цэг"@mn ; rdfs:seeAlso lex:C003 .
+lex:C004 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C004" ; skos:prefLabel "Цэгийн үүрэг"@mn, "Point role"@en ; skos:definition "What the source says its coordinates identify."@en .
+type:C004 a rdfs:Class ; rdfs:label "Point role"@en, "Цэгийн үүрэг"@mn ; rdfs:seeAlso lex:C004 .
+lex:C005 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C005" ; skos:prefLabel "Хайх бүс"@mn, "Search region"@en ; skos:definition "A project-defined inclusive WGS84 rectangle against which a point is tested."@en .
+type:C005 a rdfs:Class ; rdfs:label "Search region"@en, "Хайх бүс"@mn ; rdfs:seeAlso lex:C005 .
+lex:C006 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C006" ; skos:prefLabel "Маршрут"@mn, "Route"@en ; skos:definition "An ordered connection between places, with mode, endpoints and evidence for segments."@en .
+type:C006 a rdfs:Class ; rdfs:label "Route"@en, "Маршрут"@mn ; rdfs:seeAlso lex:C006 .
+lex:C007 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C007" ; skos:prefLabel "Замын хэсэг"@mn, "Route segment"@en ; skos:definition "A directed leg of a route with distinct endpoints and a mode."@en .
+type:C007 a rdfs:Class ; rdfs:label "Route segment"@en, "Замын хэсэг"@mn ; rdfs:seeAlso lex:C007 .
+lex:C008 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C008" ; skos:prefLabel "Аяллын хөтөлбөр"@mn, "Itinerary"@en ; skos:definition "An advertised or recorded sequence of visits; its stops alone do not establish traversable segments."@en .
+type:C008 a rdfs:Class ; rdfs:label "Itinerary"@en, "Аяллын хөтөлбөр"@mn ; rdfs:seeAlso lex:C008 .
+lex:C009 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C009" ; skos:prefLabel "Нийтийн тээврийн буудал"@mn, "Transit stop"@en ; skos:definition "A place for boarding or alighting in a stated service direction."@en .
+type:C009 a rdfs:Class ; rdfs:label "Transit stop"@en, "Нийтийн тээврийн буудал"@mn ; rdfs:seeAlso lex:C009 .
+lex:C010 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C010" ; skos:prefLabel "Автобусны үйлчилгээ"@mn, "Bus service"@en ; skos:definition "A published passenger service distinguished by route version, stops and service dates."@en ; skos:altLabel "автобусны тээврийн үйлчилгээ"@mn .
+type:C010 a rdfs:Class ; rdfs:label "Bus service"@en, "Автобусны үйлчилгээ"@mn ; rdfs:seeAlso lex:C010 .
+lex:C011 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C011" ; skos:prefLabel "Үйлчлэх өдрийн хуанли"@mn, "Service calendar"@en ; skos:definition "Dates or recurrence and exceptions that determine whether a scheduled service applies."@en .
+type:C011 a rdfs:Class ; rdfs:label "Service calendar"@en, "Үйлчлэх өдрийн хуанли"@mn ; rdfs:seeAlso lex:C011 .
+lex:C012 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C012" ; skos:prefLabel "Хуваарьт хөдлөлт"@mn, "Scheduled departure"@en ; skos:definition "A departure on a service, in a direction, from a named stop at a published local time."@en .
+type:C012 a rdfs:Class ; rdfs:label "Scheduled departure"@en, "Хуваарьт хөдлөлт"@mn ; rdfs:seeAlso lex:C012 .
+lex:C013 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C013" ; skos:prefLabel "Үйлчилгээний санал"@mn, "Service offer"@en ; skos:definition "An attributable advertisement describing service, conditions and provider."@en .
+type:C013 a rdfs:Class ; rdfs:label "Service offer"@en, "Үйлчилгээний санал"@mn ; rdfs:seeAlso lex:C013 .
+lex:C014 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C014" ; skos:prefLabel "Аяллын бүтээгдэхүүн"@mn, "Tour product"@en ; skos:definition "A named, advertised bundle with an itinerary and specified inclusions."@en .
+type:C014 a rdfs:Class ; rdfs:label "Tour product"@en, "Аяллын бүтээгдэхүүн"@mn ; rdfs:seeAlso lex:C014 .
+lex:C015 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C015" ; skos:prefLabel "Брэнд"@mn, "Brand"@en ; skos:definition "An advertised commercial identity that can appear on a product or contact page."@en .
+type:C015 a rdfs:Class ; rdfs:label "Brand"@en, "Брэнд"@mn ; rdfs:seeAlso lex:C015 .
+lex:C016 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C016" ; skos:prefLabel "Зарлагч"@mn, "Advertiser"@en ; skos:definition "The party presenting an offer under the source name."@en ; skos:altLabel "санал зарлагч"@mn ; skos:altLabel "offer advertiser"@en .
+type:C016 a rdfs:Class ; rdfs:label "Advertiser"@en, "Зарлагч"@mn ; rdfs:seeAlso lex:C016 .
+lex:C017 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C017" ; skos:prefLabel "Мэдээллийн платформ"@mn, "Listing platform"@en ; skos:definition "A publishing or listing channel that can display a third party's material."@en .
+type:C017 a rdfs:Class ; rdfs:label "Listing platform"@en, "Мэдээллийн платформ"@mn ; rdfs:seeAlso lex:C017 .
+lex:C018 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C018" ; skos:prefLabel "Хуулийн этгээд"@mn, "Legal entity"@en ; skos:definition "A legally identifiable organisation whose identity requires evidence linking its legal name and identifier."@en ; skos:altLabel "juridical person"@en .
+type:C018 a rdfs:Class ; rdfs:label "Legal entity"@en, "Хуулийн этгээд"@mn ; rdfs:seeAlso lex:C018 .
+lex:C019 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C019" ; skos:prefLabel "Улсын бүртгэлийн бичлэг"@mn, "Official registration record"@en ; skos:definition "An official entry identifying a legal entity and the recorded registration facts."@en .
+type:C019 a rdfs:Class ; rdfs:label "Official registration record"@en, "Улсын бүртгэлийн бичлэг"@mn ; rdfs:seeAlso lex:C019 .
+lex:C020 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C020" ; skos:prefLabel "Үйлчилгээний байгууламж"@mn, "Facility"@en ; skos:definition "A physical site or amenity with a distinguishable category and access conditions."@en .
+type:C020 a rdfs:Class ; rdfs:label "Facility"@en, "Үйлчилгээний байгууламж"@mn ; rdfs:seeAlso lex:C020 .
+lex:C021 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C021" ; skos:prefLabel "Байрлах газар"@mn, "Accommodation facility"@en ; skos:definition "A place offering visitor accommodation; the source may describe amenities at room level."@en .
+type:C021 a rdfs:Class ; rdfs:label "Accommodation facility"@en, "Байрлах газар"@mn ; rdfs:seeAlso lex:C021 .
+lex:C022 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C022" ; skos:prefLabel "Хоолны газар"@mn, "Food-service venue"@en ; skos:definition "A documented physical venue with food service, eligible only under the active spatial contract."@en ; skos:altLabel "хооллох газар"@mn ; skos:altLabel "dining venue"@en .
+type:C022 a rdfs:Class ; rdfs:label "Food-service venue"@en, "Хоолны газар"@mn ; rdfs:seeAlso lex:C022 .
+lex:C023 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C023" ; skos:prefLabel "Үйл ажиллагааны төрөл"@mn, "Activity category"@en ; skos:definition "An activity type that can be included in an offer or described as possible at a place."@en .
+type:C023 a rdfs:Class ; rdfs:label "Activity category"@en, "Үйл ажиллагааны төрөл"@mn ; rdfs:seeAlso lex:C023 .
+lex:C024 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C024" ; skos:prefLabel "Үйл ажиллагааны мэдэгдэл"@mn, "Operating notice"@en ; skos:definition "A dated or seasonal source statement governing a service or facility during an interval."@en .
+type:C024 a rdfs:Class ; rdfs:label "Operating notice"@en, "Үйл ажиллагааны мэдэгдэл"@mn ; rdfs:seeAlso lex:C024 .
+lex:C025 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C025" ; skos:prefLabel "Мэдэгдэл"@mn, "Statement"@en ; skos:definition "An attributable subject–predicate–value record with its own evidence, validity and evidential status."@en .
+type:C025 a rdfs:Class ; rdfs:label "Statement"@en, "Мэдэгдэл"@mn ; rdfs:seeAlso lex:C025 .
+lex:C026 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C026" ; skos:prefLabel "Нотолгооны бичлэг"@mn, "Evidence record"@en ; skos:definition "A reference to the document passage or calculation supporting a specific statement."@en .
+type:C026 a rdfs:Class ; rdfs:label "Evidence record"@en, "Нотолгооны бичлэг"@mn ; rdfs:seeAlso lex:C026 .
+lex:C027 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C027" ; skos:prefLabel "Зайн хэмжилт"@mn, "Distance observation"@en ; skos:definition "A distance with named endpoints, method, value and unit."@en .
+type:C027 a rdfs:Class ; rdfs:label "Distance observation"@en, "Зайн хэмжилт"@mn ; rdfs:seeAlso lex:C027 .
+lex:C028 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C028" ; skos:prefLabel "Үйлчилгээний ангилал"@mn, "Service category"@en ; skos:definition "A query category used to record separate coverage or eligibility for facilities and offers."@en .
+type:C028 a rdfs:Class ; rdfs:label "Service category"@en, "Үйлчилгээний ангилал"@mn ; rdfs:seeAlso lex:C028 .
+lex:C029 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C029" ; skos:prefLabel "Хайлтын хамралт"@mn, "Search coverage"@en ; skos:definition "A record of the bounded population, category, search and outcome used to interpret an empty result."@en .
+type:C029 a rdfs:Class ; rdfs:label "Search coverage"@en, "Хайлтын хамралт"@mn ; rdfs:seeAlso lex:C029 .
+lex:C030 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C030" ; skos:prefLabel "Хүчинтэй интервал"@mn, "Validity interval"@en ; skos:definition "A period with explicit boundary conventions for interpreting a dated statement."@en .
+type:C030 a rdfs:Class ; rdfs:label "Validity interval"@en, "Хүчинтэй интервал"@mn ; rdfs:seeAlso lex:C030 .
+lex:C031 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C031" ; skos:prefLabel "Мэдээллийн төлөв"@mn, "Evidence or operating status"@en ; skos:definition "A value from a named status dimension, such as evidence basis, operational state or missingness."@en .
+type:C031 a rdfs:Class ; rdfs:label "Evidence or operating status"@en, "Мэдээллийн төлөв"@mn ; rdfs:seeAlso lex:C031 .
+lex:C032 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C032" ; skos:prefLabel "Үйлчлүүлэх нөхцөл"@mn, "Access policy"@en ; skos:definition "A restriction or admission condition affecting who may use an amenity or an offer."@en .
+type:C032 a rdfs:Class ; rdfs:label "Access policy"@en, "Үйлчлүүлэх нөхцөл"@mn ; rdfs:seeAlso lex:C032 .
+lex:C033 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C033" ; skos:prefLabel "Зорчих хэлбэр"@mn, "Travel mode"@en ; skos:definition "The mode for which a route segment or offer is described."@en .
+type:C033 a rdfs:Class ; rdfs:label "Travel mode"@en, "Зорчих хэлбэр"@mn ; rdfs:seeAlso lex:C033 .
+lex:C034 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C034" ; skos:prefLabel "Ресторан"@mn, "Restaurant"@en ; skos:definition "A physical establishment whose principal service is serving meals on site."@en .
+type:C034 a rdfs:Class ; rdfs:label "Restaurant"@en, "Ресторан"@mn ; rdfs:seeAlso lex:C034 .
+lex:C035 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C035" ; skos:prefLabel "Таних дугаар"@mn, "Identifier"@en ; skos:definition "A value used within a stated identification system to distinguish a record or entity."@en .
+lex:C036 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C036" ; skos:prefLabel "Өргөрөг"@mn, "Latitude"@en ; skos:definition "The north–south angular coordinate in a named geographic reference system."@en .
+lex:C037 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C037" ; skos:prefLabel "Уртраг"@mn, "Longitude"@en ; skos:definition "The east–west angular coordinate in a named geographic reference system."@en .
+lex:C038 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C038" ; skos:prefLabel "Зай хэмжих арга"@mn, "Distance method"@en ; skos:definition "A metric specifying how distance was obtained."@en .
+type:C038 a rdfs:Class ; rdfs:label "Distance method"@en, "Зай хэмжих арга"@mn ; rdfs:seeAlso lex:C038 .
+lex:C039 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C039" ; skos:prefLabel "Үгийн нэршил"@mn, "Lexical label"@en ; skos:definition "A human-readable name in a specified language, distinct from the denoted resource."@en .
+type:C039 a rdfs:Class ; rdfs:label "Lexical label"@en, "Үгийн нэршил"@mn ; rdfs:seeAlso lex:C039 .
+lex:C040 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C040" ; skos:prefLabel "Бүртгэлд заасан үйл ажиллагаа"@mn, "Registered business activity"@en ; skos:definition "A category recorded for a legal entity by the registry; current delivery is a separate claim."@en .
+type:C040 a rdfs:Class ; rdfs:label "Registered business activity"@en, "Бүртгэлд заасан үйл ажиллагаа"@mn ; rdfs:seeAlso lex:C040 .
+lex:C041 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C041" ; skos:prefLabel "Газрын тэмдэглэгээ"@mn, "Landmark marker"@en ; skos:definition "Point placed to identify a feature on a map."@en ; skos:altLabel "газрын зургийн тэмдэглэгээ"@mn ; skos:altLabel "map marker"@en .
+val:C041 a type:C004 ; rdfs:label "Landmark marker"@en, "Газрын тэмдэглэгээ"@mn ; rdfs:seeAlso lex:C041 .
+lex:C042 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C042" ; skos:prefLabel "Жуулчин хүрэх цэг"@mn, "Visitor access point"@en ; skos:definition "A documented point where visitors reach or enter the named attraction."@en ; skos:altLabel "жуулчны нэвтрэх цэг"@mn ; skos:altLabel "visitor entry point"@en .
+val:C042 a type:C004 ; rdfs:label "Visitor access point"@en, "Жуулчин хүрэх цэг"@mn ; rdfs:seeAlso lex:C042 .
+lex:C043 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C043" ; skos:prefLabel "Хаалга"@mn, "Gate point"@en ; skos:definition "Point marking a physical gate at a specified site."@en .
+val:C043 a type:C004 ; rdfs:label "Gate point"@en, "Хаалга"@mn ; rdfs:seeAlso lex:C043 .
+lex:C044 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C044" ; skos:prefLabel "Буудлын тал"@mn, "Directional stop point"@en ; skos:definition "Boarding or alighting location for one side or direction of a service."@en .
+val:C044 a type:C004 ; rdfs:label "Directional stop point"@en, "Буудлын тал"@mn ; rdfs:seeAlso lex:C044 .
+lex:C045 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C045" ; skos:prefLabel "Амрах цэг"@mn, "Rest point"@en ; skos:definition "Waypoint designated for rest in the source; its delivery status is recorded separately."@en .
+val:C045 a type:C004 ; rdfs:label "Rest point"@en, "Амрах цэг"@mn ; rdfs:seeAlso lex:C045 .
+lex:C046 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C046" ; skos:prefLabel "Шулуун зай"@mn, "Straight-line distance"@en ; skos:definition "Geodesic or explicitly approximated surface distance between points."@en ; skos:altLabel "шулуун шугамын зай"@mn ; skos:altLabel "straight-line separation"@en .
+val:C046 a type:C038 ; rdfs:label "Straight-line distance"@en, "Шулуун зай"@mn ; rdfs:seeAlso lex:C046 .
+lex:C047 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C047" ; skos:prefLabel "Явган замын урт"@mn, "Walking-path length"@en ; skos:definition "Length accumulated along connected walkable segments."@en .
+val:C047 a type:C038 ; rdfs:label "Walking-path length"@en, "Явган замын урт"@mn ; rdfs:seeAlso lex:C047 .
+lex:C048 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C048" ; skos:prefLabel "Авто замын урт"@mn, "Road-network length"@en ; skos:definition "Length measured along ordered road segments usable by motor vehicles."@en .
+val:C048 a type:C038 ; rdfs:label "Road-network length"@en, "Авто замын урт"@mn ; rdfs:seeAlso lex:C048 .
+lex:C049 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C049" ; skos:prefLabel "Явган"@mn, "Walking"@en ; skos:definition "Travel on foot."@en .
+val:C049 a type:C033 ; rdfs:label "Walking"@en, "Явган"@mn ; rdfs:seeAlso lex:C049 .
+lex:C050 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C050" ; skos:prefLabel "Авто тээврээр"@mn, "Motor-road travel"@en ; skos:definition "Travel by motor vehicle over the road network."@en .
+val:C050 a type:C033 ; rdfs:label "Motor-road travel"@en, "Авто тээврээр"@mn ; rdfs:seeAlso lex:C050 .
+lex:C051 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C051" ; skos:prefLabel "Дугуйгаар"@mn, "Cycling"@en ; skos:definition "Travel by bicycle according to the cited account."@en .
+val:C051 a type:C033 ; rdfs:label "Cycling"@en, "Дугуйгаар"@mn ; rdfs:seeAlso lex:C051 .
+lex:C052 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C052" ; skos:prefLabel "Хувийн унааны үйлчилгээ"@mn, "Private transfer"@en ; skos:definition "An advertised vehicle transfer between defined pickup and drop-off locations."@en .
+val:C052 a type:C028 ; rdfs:label "Private transfer"@en, "Хувийн унааны үйлчилгээ"@mn ; rdfs:seeAlso lex:C052 .
+lex:C053 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C053" ; skos:prefLabel "Морь унах"@mn, "Horse riding"@en ; skos:definition "Participation in riding a horse."@en .
+val:C053 a type:C023 ; rdfs:label "Horse riding"@en, "Морь унах"@mn ; rdfs:seeAlso lex:C053 .
+lex:C054 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C054" ; skos:prefLabel "Тэмээ унах"@mn, "Camel riding"@en ; skos:definition "Participation in riding a camel. Excluded by the CQ13 contract."@en .
+val:C054 a type:C023 ; rdfs:label "Camel riding"@en, "Тэмээ унах"@mn ; rdfs:seeAlso lex:C054 .
+lex:C055 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C055" ; skos:prefLabel "Зөвхөн зочдод"@mn, "Guest access"@en ; skos:definition "Access conditional on guest or room occupancy."@en .
+val:C055 a type:C032 ; rdfs:label "Guest access"@en, "Зөвхөн зочдод"@mn ; rdfs:seeAlso lex:C055 .
+lex:C056 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C056" ; skos:prefLabel "Нийтэд нээлттэй"@mn, "Public access"@en ; skos:definition "Access available to members of the public under the stated conditions."@en .
+val:C056 a type:C032 ; rdfs:label "Public access"@en, "Нийтэд нээлттэй"@mn ; rdfs:seeAlso lex:C056 .
+lex:C057 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C057" ; skos:prefLabel "Анхлан суралцагчийг хүлээн авна"@mn, "Beginners accepted"@en ; skos:definition "The provider explicitly accepts participants without previous riding experience."@en .
+val:C057 a type:C032 ; rdfs:label "Beginners accepted"@en, "Анхлан суралцагчийг хүлээн авна"@mn ; rdfs:seeAlso lex:C057 .
+lex:C058 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C058" ; skos:prefLabel "Шатахуун түгээх станц"@mn, "Fuel station"@en ; skos:definition "Facility dispensing motor fuel."@en .
+val:C058 a type:C028 ; rdfs:label "Fuel station"@en, "Шатахуун түгээх станц"@mn ; rdfs:seeAlso lex:C058 .
+lex:C059 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C059" ; skos:prefLabel "Хүнс эсвэл ундны ус"@mn, "Groceries or drinking water"@en ; skos:definition "A public supply point for groceries or drinking water; water included in a tour is outside this use."@en .
+val:C059 a type:C028 ; rdfs:label "Groceries or drinking water"@en, "Хүнс эсвэл ундны ус"@mn ; rdfs:seeAlso lex:C059 .
+lex:C060 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C060" ; skos:prefLabel "Засварын үйлчилгээ"@mn, "Repair facility"@en ; skos:definition "A facility providing vehicle repair to travellers."@en .
+val:C060 a type:C028 ; rdfs:label "Repair facility"@en, "Засварын үйлчилгээ"@mn ; rdfs:seeAlso lex:C060 .
+lex:C061 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C061" ; skos:prefLabel "Эмнэлэг"@mn, "Clinic"@en ; skos:definition "A site delivering clinical care."@en .
+val:C061 a type:C028 ; rdfs:label "Clinic"@en, "Эмнэлэг"@mn ; rdfs:seeAlso lex:C061 .
+lex:C062 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C062" ; skos:prefLabel "Эмийн сан"@mn, "Pharmacy"@en ; skos:definition "A facility dispensing medicines."@en .
+val:C062 a type:C028 ; rdfs:label "Pharmacy"@en, "Эмийн сан"@mn ; rdfs:seeAlso lex:C062 .
+lex:C063 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C063" ; skos:prefLabel "Бие засах газар"@mn, "Toilet facility"@en ; skos:definition "A physical toilet whose accessibility must be recorded separately."@en .
+val:C063 a type:C028 ; rdfs:label "Toilet facility"@en, "Бие засах газар"@mn ; rdfs:seeAlso lex:C063 .
+lex:C064 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C064" ; skos:prefLabel "Төлөвлөсөн"@mn, "Planned"@en ; skos:definition "Proposed in a plan, with commissioning still unestablished."@en .
+val:C064 a type:C031 ; rdfs:label "Planned"@en, "Төлөвлөсөн"@mn ; rdfs:seeAlso lex:C064 .
+lex:C065 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C065" ; skos:prefLabel "Ашиглалтад орсон"@mn, "Operational facility or segment"@en ; skos:definition "Facility or segment documented as functioning for the relevant use."@en .
+val:C065 a type:C031 ; rdfs:label "Operational facility or segment"@en, "Ашиглалтад орсон"@mn ; rdfs:seeAlso lex:C065 .
+lex:C066 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C066" ; skos:prefLabel "Зарласан"@mn, "Advertised"@en ; skos:definition "Published description of a commercial offer."@en .
+val:C066 a type:C031 ; rdfs:label "Advertised"@en, "Зарласан"@mn ; rdfs:seeAlso lex:C066 .
+lex:C067 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C067" ; skos:prefLabel "Нээлттэй"@mn, "Open"@en ; skos:definition "Source-stated open status for a time interval."@en .
+val:C067 a type:C031 ; rdfs:label "Open"@en, "Нээлттэй"@mn ; rdfs:seeAlso lex:C067 .
+lex:C068 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C068" ; skos:prefLabel "Хаалттай"@mn, "Closed"@en ; skos:definition "Source-stated closure applying to an interval."@en .
+val:C068 a type:C031 ; rdfs:label "Closed"@en, "Хаалттай"@mn ; rdfs:seeAlso lex:C068 .
+lex:C069 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C069" ; skos:prefLabel "Нөхцөлтэй"@mn, "Conditional"@en ; skos:definition "Applicability depends on a stated condition or arrangement."@en .
+val:C069 a type:C031 ; rdfs:label "Conditional"@en, "Нөхцөлтэй"@mn ; rdfs:seeAlso lex:C069 .
+lex:C070 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C070" ; skos:prefLabel "Зөрчилтэй"@mn, "Conflicting"@en ; skos:definition "Relevant comparable statements disagree after scope and time are aligned."@en .
+val:C070 a type:C031 ; rdfs:label "Conflicting"@en, "Зөрчилтэй"@mn ; rdfs:seeAlso lex:C070 .
+lex:C071 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C071" ; skos:prefLabel "Этгээдийг тогтоогоогүй"@mn, "Unresolved identity"@en ; skos:definition "Evidence has yet to link the named advertiser to a registered legal entity."@en .
+val:C071 a type:C031 ; rdfs:label "Unresolved identity"@en, "Этгээдийг тогтоогоогүй"@mn ; rdfs:seeAlso lex:C071 .
+lex:C072 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C072" ; skos:prefLabel "Баримтаар тулгасан холбоо"@mn, "Verified identity link"@en ; skos:definition "An explicit identity bridge supported by an identifier and relevant official entry."@en .
+val:C072 a type:C031 ; rdfs:label "Verified identity link"@en, "Баримтаар тулгасан холбоо"@mn ; rdfs:seeAlso lex:C072 .
+lex:C073 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C073" ; skos:prefLabel "Тодорхойгүй"@mn, "Unknown"@en ; skos:definition "The value is applicable but cannot be resolved with the available evidence."@en ; skos:altLabel "үл мэдэгдэх"@mn .
+val:C073 a type:C031 ; rdfs:label "Unknown"@en, "Тодорхойгүй"@mn ; rdfs:seeAlso lex:C073 .
+lex:C074 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C074" ; skos:prefLabel "Хамаарахгүй"@mn, "Not applicable"@en ; skos:definition "The field does not apply to this kind of object or question."@en .
+val:C074 a type:C031 ; rdfs:label "Not applicable"@en, "Хамаарахгүй"@mn ; rdfs:seeAlso lex:C074 .
+lex:C075 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C075" ; skos:prefLabel "Цуглуулаагүй"@mn, "Not collected"@en ; skos:definition "An applicable input has not been obtained within the bounded collection."@en .
+val:C075 a type:C031 ; rdfs:label "Not collected"@en, "Цуглуулаагүй"@mn ; rdfs:seeAlso lex:C075 .
+lex:C076 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C076" ; skos:prefLabel "Гүйцэтгээгүй"@mn, "Not performed"@en ; skos:definition "The stated check or operation was not carried out."@en .
+val:C076 a type:C031 ; rdfs:label "Not performed"@en, "Гүйцэтгээгүй"@mn ; rdfs:seeAlso lex:C076 .
+lex:C077 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C077" ; skos:prefLabel "Эхэд дурдсан"@mn, "Source-stated"@en ; skos:definition "The source states the proposition within its documented scope."@en .
+val:C077 a type:C031 ; rdfs:label "Source-stated"@en, "Эхэд дурдсан"@mn ; rdfs:seeAlso lex:C077 .
+lex:C078 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C078" ; skos:prefLabel "Бие даасан эхээр тулгасан"@mn, "Independently corroborated"@en ; skos:definition "Independent evidence supports precisely the same proposition within its scope."@en .
+val:C078 a type:C031 ; rdfs:label "Independently corroborated"@en, "Бие даасан эхээр тулгасан"@mn ; rdfs:seeAlso lex:C078 .
+lex:C079 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C079" ; skos:prefLabel "Тооцоолсон"@mn, "Calculated"@en ; skos:definition "Derived using recorded inputs and a reproducible method."@en .
+val:C079 a type:C031 ; rdfs:label "Calculated"@en, "Тооцоолсон"@mn ; rdfs:seeAlso lex:C079 .
+lex:C080 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C080" ; skos:prefLabel "Таамагласан"@mn, "Assumed"@en ; skos:definition "An explicit analytical premise awaiting evidence."@en .
+val:C080 a type:C031 ; rdfs:label "Assumed"@en, "Таамагласан"@mn ; rdfs:seeAlso lex:C080 .
+lex:C081 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C081" ; skos:prefLabel "Түүдэг гал"@mn, "Bonfire"@en ; skos:definition "Provider-listed activity category represented by bonfire."@en .
+val:C081 a type:C023 ; rdfs:label "Bonfire"@en, "Түүдэг гал"@mn ; rdfs:seeAlso lex:C081 .
+lex:C082 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C082" ; skos:prefLabel "Нум сум харвах"@mn, "Archery"@en ; skos:definition "Provider-listed activity category represented by archery."@en .
+val:C082 a type:C023 ; rdfs:label "Archery"@en, "Нум сум харвах"@mn ; rdfs:seeAlso lex:C082 .
+lex:C083 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C083" ; skos:prefLabel "Ардын урлаг"@mn, "Folklore"@en ; skos:definition "Provider-listed activity category represented by folklore."@en .
+val:C083 a type:C023 ; rdfs:label "Folklore"@en, "Ардын урлаг"@mn ; rdfs:seeAlso lex:C083 .
+lex:C084 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C084" ; skos:prefLabel "Нүүдэлчдийн хоолны туршлага"@mn, "Nomadic culinary experience"@en ; skos:definition "Provider-listed activity category represented by nomadic culinary experience."@en .
+val:C084 a type:C023 ; rdfs:label "Nomadic culinary experience"@en, "Нүүдэлчдийн хоолны туршлага"@mn ; rdfs:seeAlso lex:C084 .
+lex:C085 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C085" ; skos:prefLabel "Гэр барих, буулгах"@mn, "Ger setup and dismantling"@en ; skos:definition "Provider-listed activity category represented by ger setup and dismantling."@en .
+val:C085 a type:C023 ; rdfs:label "Ger setup and dismantling"@en, "Гэр барих, буулгах"@mn ; rdfs:seeAlso lex:C085 .
+lex:C086 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C086" ; skos:prefLabel "Нүүдэлчин айлтай танилцах"@mn, "Nomad family activity"@en ; skos:definition "Provider-listed activity category represented by nomad family activity."@en .
+val:C086 a type:C023 ; rdfs:label "Nomad family activity"@en, "Нүүдэлчин айлтай танилцах"@mn ; rdfs:seeAlso lex:C086 .
+lex:C087 a skos:Concept ; skos:inScheme lex:scheme ; skos:notation "C087" ; skos:prefLabel "Гэр музей үзэх"@mn, "Ger museum activity"@en ; skos:definition "Provider-listed activity category represented by ger museum activity."@en .
+val:C087 a type:C023 ; rdfs:label "Ger museum activity"@en, "Гэр музей үзэх"@mn ; rdfs:seeAlso lex:C087 .
+rel:R001 a rdf:Property ; rdfs:label "has point"@en, "байршлын цэгтэй"@mn ; rdfs:comment "Link a named place to one coordinate record."@en .
+rel:R002 a rdf:Property ; rdfs:label "has point role"@en, "цэгийн үүрэгтэй"@mn ; rdfs:comment "Interpret coordinates in the role supplied by the source."@en .
+rel:R003 a rdf:Property ; rdfs:label "has latitude"@en, "өргөргийн утгатай"@mn ; rdfs:comment "Angular coordinate in decimal degrees; retain source form and datum."@en .
+rel:R004 a rdf:Property ; rdfs:label "has longitude"@en, "уртрагийн утгатай"@mn ; rdfs:comment "Angular coordinate in decimal degrees; retain source form and datum."@en .
+rel:R005 a rdf:Property ; rdfs:label "has coordinate datum"@en, "координатын суурь системтэй"@mn ; rdfs:comment "Record reported reference system, or explicit unknown."@en .
+rel:R006 a rdf:Property ; rdfs:label "falls inside"@en, "бүс дотор байна"@mn ; rdfs:comment "Result of a documented point-in-region test under its assumptions."@en .
+rel:R007 a rdf:Property ; rdfs:label "starts at point"@en, "эхлэх цэгтэй"@mn ; rdfs:comment "Anchor a measurement to the actual origin used."@en .
+rel:R008 a rdf:Property ; rdfs:label "ends at point"@en, "төгсгөлийн цэгтэй"@mn ; rdfs:comment "Identify the measured destination point."@en .
+rel:R009 a rdf:Property ; rdfs:label "uses distance method"@en, "зай хэмжих аргатай"@mn ; rdfs:comment "Identify the metric used on this measurement."@en .
+rel:R010 a rdf:Property ; rdfs:label "has magnitude"@en, "тоон хэмжээтэй"@mn ; rdfs:comment "Numeric distance paired with a unit."@en .
+rel:R011 a rdf:Property ; rdfs:label "has unit"@en, "нэгжтэй"@mn ; rdfs:comment "Unit symbol; convert km to m explicitly for radius and ranking."@en .
+rel:R012 a rdf:Property ; rdfs:label "has segment"@en, "замын хэсэгтэй"@mn ; rdfs:comment "One member of an ordered route."@en .
+rel:R013 a rdf:Property ; rdfs:label "has origin"@en, "эхлэх газартай"@mn ; rdfs:comment "Origin of a segment, transfer, itinerary or dated service."@en .
+rel:R014 a rdf:Property ; rdfs:label "has destination"@en, "очих газартай"@mn ; rdfs:comment "End of a segment, transfer, itinerary or dated service."@en .
+rel:R015 a rdf:Property ; rdfs:label "has sequence number"@en, "дарааллын дугаартай"@mn ; rdfs:comment "Ordinal of a leg or itinerary visit within its parent."@en .
+rel:R016 a rdf:Property ; rdfs:label "uses mode"@en, "зорчих хэлбэртэй"@mn ; rdfs:comment "Mode explicitly applicable to this segment."@en .
+rel:R017 a rdf:Property ; rdfs:label "has state"@en, "төлөвтэй"@mn ; rdfs:comment "A status from the dimension specified by the subject and statement."@en .
+rel:R018 a rdf:Property ; rdfs:label "uses calendar"@en, "хуанлитай"@mn ; rdfs:comment "The calendar applicable to this service version."@en .
+rel:R019 a rdf:Property ; rdfs:label "has applicable date"@en, "үйлчлэх өдөртэй"@mn ; rdfs:comment "A positively supported service date in a calendar."@en .
+rel:R020 a rdf:Property ; rdfs:label "has direction"@en, "чиглэлтэй"@mn ; rdfs:comment "Direction for the service version or departure."@en .
+rel:R021 a rdf:Property ; rdfs:label "has stop side"@en, "буудлын талтай"@mn ; rdfs:comment "Source-attested boarding or alighting side."@en .
+rel:R022 a rdf:Property ; rdfs:label "on service"@en, "үйлчилгээнд хамаарна"@mn ; rdfs:comment "Connect a published departure to its service version."@en .
+rel:R023 a rdf:Property ; rdfs:label "boards at"@en, "суух буудалтай"@mn ; rdfs:comment "Boarding stop for a service or departure."@en .
+rel:R024 a rdf:Property ; rdfs:label "alights at"@en, "буух буудалтай"@mn ; rdfs:comment "Alighting stop in the specified direction."@en .
+rel:R025 a rdf:Property ; rdfs:label "has local departure time"@en, "хөдлөх цагтай"@mn ; rdfs:comment "Published local clock time; evaluate alongside timezone."@en .
+rel:R026 a rdf:Property ; rdfs:label "has time zone"@en, "цагийн бүстэй"@mn ; rdfs:comment "IANA time zone for a published departure."@en .
+rel:R027 a rdf:Property ; rdfs:label "advertises"@en, "санал болгон зарладаг"@mn ; rdfs:comment "Directional attribution of an offer to its advertiser."@en .
+rel:R028 a rdf:Property ; rdfs:label "has offer category"@en, "саналын ангилалтай"@mn ; rdfs:comment "Category of an advertised service."@en .
+rel:R029 a rdf:Property ; rdfs:label "has contact reference"@en, "холбоо барих лавлагаатай"@mn ; rdfs:comment "Source contact reference associated with the subject."@en .
+rel:R030 a rdf:Property ; rdfs:label "includes place"@en, "хөтөлбөртөө багтаадаг"@mn ; rdfs:comment "A stop explicitly included by the product."@en .
+rel:R031 a rdf:Property ; rdfs:label "has guide language"@en, "хөтчийн хэлтэй"@mn ; rdfs:comment "The language explicitly offered for guiding."@en .
+rel:R032 a rdf:Property ; rdfs:label "has duration in days"@en, "өдрөөр илэрхийлсэн хугацаатай"@mn ; rdfs:comment "Advertised duration of a tour product."@en .
+rel:R033 a rdf:Property ; rdfs:label "listed on"@en, "платформ дээр нийтлэгдсэн"@mn ; rdfs:comment "Publishing channel carrying a listing."@en .
+rel:R034 a rdf:Property ; rdfs:label "uses brand"@en, "брэндээр нэрлэгддэг"@mn ; rdfs:comment "A source-supported name or brand association."@en .
+rel:R035 a rdf:Property ; rdfs:label "has evidenced legal operator"@en, "хуулийн этгээдтэй холбогдоно"@mn ; rdfs:comment "Use only with a documented identity bridge to the advertiser."@en .
+rel:R036 a rdf:Property ; rdfs:label "records entity"@en, "этгээдийг бүртгэсэн"@mn ; rdfs:comment "Official record identifies this legal entity."@en .
+rel:R037 a rdf:Property ; rdfs:label "has identifier"@en, "таних дугаартай"@mn ; rdfs:comment "Source identifier with its issuing system preserved in evidence."@en .
+rel:R038 a rdf:Property ; rdfs:label "has amenity"@en, "тохижилтод багтаадаг"@mn ; rdfs:comment "Distinguish a room's amenity from general public access."@en .
+rel:R039 a rdf:Property ; rdfs:label "has service category"@en, "ангилалд хамаарна"@mn ; rdfs:comment "Classify the physical service facility, independently of public access."@en .
+rel:R040 a rdf:Property ; rdfs:label "has access policy"@en, "үйлчлүүлэх нөхцөлтэй"@mn ; rdfs:comment "State an explicit restriction or participation condition."@en .
+rel:R041 a rdf:Property ; rdfs:label "offers activity"@en, "үйл ажиллагааг санал болгодог"@mn ; rdfs:comment "A provider advertises a particular activity type."@en .
+rel:R042 a rdf:Property ; rdfs:label "takes place at"@en, "явагдах газартай"@mn ; rdfs:comment "The service performance site as distinct from the registered office."@en .
+rel:R043 a rdf:Property ; rdfs:label "has documented opportunity"@en, "хийх боломж дурдагдсан"@mn ; rdfs:comment "A source describes an activity at a place independently of provider supply."@en .
+rel:R044 a rdf:Property ; rdfs:label "has statement subject"@en, "мэдэгдлийн эзэнтэй"@mn ; rdfs:comment "Subject of the quoted or derived proposition."@en .
+rel:R045 a rdf:Property ; rdfs:label "has statement predicate"@en, "холбоосыг заана"@mn ; rdfs:comment "The project predicate being qualified."@en .
+rel:R046 a rdf:Property ; rdfs:label "has statement object"@en, "мэдэгдлийн утгатай"@mn ; rdfs:comment "The resource or literal value of the qualified statement."@en .
+rel:R047 a rdf:Property ; rdfs:label "supported by"@en, "нотолгоогоор дэмжигдэнэ"@mn ; rdfs:comment "A traceable support record for this proposition."@en .
+rel:R048 a rdf:Property ; rdfs:label "has evidence basis"@en, "нотолгооны үндэстэй"@mn ; rdfs:comment "Source-stated, calculated, assumed or independently corroborated."@en .
+rel:R049 a rdf:Property ; rdfs:label "checked on"@en, "шалгасан огноотой"@mn ; rdfs:comment "Date of source inspection, separate from service applicability."@en .
+rel:R050 a rdf:Property ; rdfs:label "valid during"@en, "хүчинтэй хугацаатай"@mn ; rdfs:comment "Interval applying to a statement, notice or dated service."@en .
+rel:R051 a rdf:Property ; rdfs:label "valid from inclusive"@en, "эхлэх огноотой"@mn ; rdfs:comment "Start included in the interval."@en .
+rel:R052 a rdf:Property ; rdfs:label "valid until exclusive"@en, "дуусах огноотой"@mn ; rdfs:comment "First date outside the interval."@en .
+rel:R053 a rdf:Property ; rdfs:label "describes"@en, "хэнд хамаарахыг заана"@mn ; rdfs:comment "Site or service addressed by the notice."@en .
+rel:R054 a rdf:Property ; rdfs:label "has source locator"@en, "эхийн байршилтай"@mn ; rdfs:comment "Original file, page, section, row or other source anchor."@en .
+rel:R055 a rdf:Property ; rdfs:label "uses input statement"@en, "оролтын мэдэгдэлтэй"@mn ; rdfs:comment "Identifies each source input to a derived statement."@en .
+rel:R056 a rdf:Property ; rdfs:label "searched category"@en, "хайсан ангилалтай"@mn ; rdfs:comment "A service category inspected within a given search extent."@en .
+rel:R057 a rdf:Property ; rdfs:label "has search extent"@en, "хайлтын бүстэй"@mn ; rdfs:comment "Extent of the recorded category search."@en .
+rel:R058 a rdf:Property ; rdfs:label "has coverage note"@en, "хамралтын тайлбартай"@mn ; rdfs:comment "Limits of the documented candidate universe."@en .
+rel:R059 a rdf:Property ; rdfs:label "has source name"@en, "эхэд тэмдэглэсэн нэртэй"@mn ; rdfs:comment "Preserve a source spelling with its language when known."@en .
+rel:R060 a rdf:Property ; rdfs:label "has itinerary"@en, "хөтөлбөртэй"@mn ; rdfs:comment "Link a marketed product to its itinerary description."@en .
+rel:R061 a rdf:Property ; rdfs:label "has stated season"@en, "улирлын мэдэгдэлтэй"@mn ; rdfs:comment "Original general season or recurring availability statement."@en .
+rel:R062 a rdf:Property ; rdfs:label "has service version"@en, "чиглэлийн хувилбартай"@mn ; rdfs:comment "Version or effective notice distinguishing reused route codes."@en .
+rel:R063 a rdf:Property ; rdfs:label "has evidence URL"@en, "эхийн холбоостой"@mn ; rdfs:comment "Address of the retained document or live source."@en .
+
+# Phase4 additions and concept hierarchy
+type:C002 rdfs:subClassOf type:C001 .
+type:C009 rdfs:subClassOf type:C001 .
+type:C014 rdfs:subClassOf type:C013 .
+type:C020 rdfs:subClassOf type:C001 .
+type:C021 rdfs:subClassOf type:C020 .
+type:C022 rdfs:subClassOf type:C020 .
+type:C034 rdfs:subClassOf type:C022 .
+val:C064 a type:C092 .
+val:C065 a type:C092 .
+val:C066 a type:C096 .
+val:C067 a type:C092 .
+val:C068 a type:C092 .
+val:C069 a type:C092 .
+val:C071 a type:C093 .
+val:C072 a type:C093 .
+val:C073 a type:C094 .
+val:C074 a type:C094 .
+val:C075 a type:C094 .
+val:C076 a type:C094 .
+val:C077 a type:C095 .
+val:C078 a type:C095 .
+val:C079 a type:C095 .
+val:C080 a type:C095 .
+lex:C088 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Талбарын үнэлгээ"@mn, "Field assessment"@en ; skos:definition "An assessment identifying the resource and field for which a value is unresolved, inapplicable, uncollected or untested."@en .
+type:C088 a rdfs:Class ; rdfs:seeAlso lex:C088 ; rdfs:label "Талбарын үнэлгээ"@mn, "Field assessment"@en .
+lex:C089 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Асуултын хариуны үнэлгээ"@mn, "Answer assessment"@en ; skos:definition "A bounded query result, which records the question, rule, inputs, cutoff and any travel date."@en .
+type:C089 a rdfs:Class ; rdfs:seeAlso lex:C089 ; rdfs:label "Асуултын хариуны үнэлгээ"@mn, "Answer assessment"@en .
+lex:C090 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Эх баримт"@mn, "Document"@en ; skos:definition "A retrievable source document or an internal calculation record identified by its DOC ID."@en .
+type:C090 a rdfs:Class ; rdfs:seeAlso lex:C090 ; rdfs:label "Эх баримт"@mn, "Document"@en .
+lex:C091 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Эх сурвалж"@mn, "Source"@en ; skos:definition "A source-register entry for a publisher or data service."@en .
+type:C091 a rdfs:Class ; rdfs:seeAlso lex:C091 ; rdfs:label "Эх сурвалж"@mn, "Source"@en .
+lex:C092 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Ажиллагааны төлөв"@mn, "Operating state"@en ; skos:definition "Stage or opening condition asserted about a facility, segment, notice or service."@en .
+type:C092 a rdfs:Class ; rdfs:seeAlso lex:C092 ; rdfs:label "Ажиллагааны төлөв"@mn, "Operating state"@en .
+type:C092 rdfs:subClassOf type:C031 .
+lex:C093 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Таних холбооны төлөв"@mn, "Identity state"@en ; skos:definition "Outcome of assessing a named advertiser against legal-identity evidence."@en .
+type:C093 a rdfs:Class ; rdfs:seeAlso lex:C093 ; rdfs:label "Таних холбооны төлөв"@mn, "Identity state"@en .
+type:C093 rdfs:subClassOf type:C031 .
+lex:C094 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Утга дутуу шалтгаан"@mn, "Missing-data state"@en ; skos:definition "Reason an identified field lacks a value in a stated assessment."@en .
+type:C094 a rdfs:Class ; rdfs:seeAlso lex:C094 ; rdfs:label "Утга дутуу шалтгаан"@mn, "Missing-data state"@en .
+type:C094 rdfs:subClassOf type:C031 .
+lex:C095 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Мэдэгдлийн үндэслэл"@mn, "Evidence basis"@en ; skos:definition "How a proposition was obtained, as distinct from the status of the object."@en .
+type:C095 a rdfs:Class ; rdfs:seeAlso lex:C095 ; rdfs:label "Мэдэгдлийн үндэслэл"@mn, "Evidence basis"@en .
+type:C095 rdfs:subClassOf type:C031 .
+lex:C096 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Саналын төлөв"@mn, "Offer state"@en ; skos:definition "Publication state of a provider offer."@en .
+type:C096 a rdfs:Class ; rdfs:seeAlso lex:C096 ; rdfs:label "Саналын төлөв"@mn, "Offer state"@en .
+type:C096 rdfs:subClassOf type:C031 .
+lex:C097 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Маршрутын зогсолт"@mn, "Itinerary visit"@en ; skos:definition "One ordered visit in an itinerary, allowing repeated visits to the same place."@en .
+type:C097 a rdfs:Class ; rdfs:seeAlso lex:C097 ; rdfs:label "Маршрутын зогсолт"@mn, "Itinerary visit"@en .
+lex:C098 a skos:Concept ; skos:inScheme lex:scheme ; skos:prefLabel "Үйлчилгээ үзүүлсэн тохиолдол"@mn, "Service delivery"@en ; skos:definition "An observed performance event with identified provider, service and date, supported by evidence of occurrence."@en .
+type:C098 a rdfs:Class ; rdfs:seeAlso lex:C098 ; rdfs:label "Үйлчилгээ үзүүлсэн тохиолдол"@mn, "Service delivery"@en .
+rel:R001 rdfs:comment "Link a named place to one coordinate record."@en .
+rel:R002 rdfs:comment "Interpret coordinates in the role supplied by the source."@en .
+rel:R003 rdfs:comment "Angular coordinate in decimal degrees; retain source form and datum."@en .
+rel:R004 rdfs:comment "Angular coordinate in decimal degrees; retain source form and datum."@en .
+rel:R005 rdfs:comment "Record reported reference system, or explicit unknown."@en .
+rel:R006 rdfs:comment "Result of a documented point-in-region test under its assumptions."@en .
+rel:R007 rdfs:comment "Anchor a measurement to the actual origin used."@en .
+rel:R008 rdfs:comment "Identify the measured destination point."@en .
+rel:R009 rdfs:comment "Identify the metric used on this measurement."@en .
+rel:R010 rdfs:comment "Numeric distance paired with a unit."@en .
+rel:R011 rdfs:comment "Unit symbol; convert km to m explicitly for radius and ranking."@en .
+rel:R012 rdfs:comment "One member of an ordered route."@en .
+rel:R013 rdfs:comment "Origin of a segment, transfer, itinerary or dated service."@en .
+rel:R014 rdfs:comment "End of a segment, transfer, itinerary or dated service."@en .
+rel:R015 rdfs:comment "Ordinal of a leg or itinerary visit within its parent."@en .
+rel:R016 rdfs:comment "Mode explicitly applicable to this segment."@en .
+rel:R017 rdfs:comment "A status from the dimension specified by the subject and statement."@en .
+rel:R018 rdfs:comment "The calendar applicable to this service version."@en .
+rel:R019 rdfs:comment "A positively supported service date in a calendar."@en .
+rel:R020 rdfs:comment "Direction for the service version or departure."@en .
+rel:R021 rdfs:comment "Source-attested boarding or alighting side."@en .
+rel:R022 rdfs:comment "Connect a published departure to its service version."@en .
+rel:R023 rdfs:comment "Boarding stop for a service or departure."@en .
+rel:R024 rdfs:comment "Alighting stop in the specified direction."@en .
+rel:R025 rdfs:comment "Published local clock time; evaluate alongside timezone."@en .
+rel:R026 rdfs:comment "IANA time zone for a published departure."@en .
+rel:R027 rdfs:comment "Directional attribution of an offer to its advertiser."@en .
+rel:R028 rdfs:comment "Category of an advertised service."@en .
+rel:R029 rdfs:comment "Source contact reference associated with the subject."@en .
+rel:R030 rdfs:comment "A stop explicitly included by the product."@en .
+rel:R031 rdfs:comment "The language explicitly offered for guiding."@en .
+rel:R032 rdfs:comment "Advertised duration of a tour product."@en .
+rel:R033 rdfs:comment "Publishing channel carrying a listing."@en .
+rel:R034 rdfs:comment "A source-supported name or brand association."@en .
+rel:R035 rdfs:comment "Use only with a documented identity bridge to the advertiser."@en .
+rel:R036 rdfs:comment "Official record identifies this legal entity."@en .
+rel:R037 rdfs:comment "Source identifier with its issuing system preserved in evidence."@en .
+rel:R038 rdfs:comment "Distinguish a room's amenity from general public access."@en .
+rel:R039 rdfs:comment "Classify the physical service facility, independently of public access."@en .
+rel:R040 rdfs:comment "State an explicit restriction or participation condition."@en .
+rel:R041 rdfs:comment "A provider advertises a particular activity type."@en .
+rel:R042 rdfs:comment "The service performance site as distinct from the registered office."@en .
+rel:R043 rdfs:comment "A source describes an activity at a place independently of provider supply."@en .
+rel:R044 rdfs:comment "Subject of the quoted or derived proposition."@en .
+rel:R045 rdfs:comment "The project predicate being qualified."@en .
+rel:R046 rdfs:comment "The resource or literal value of the qualified statement."@en .
+rel:R047 rdfs:comment "A traceable support record for this proposition."@en .
+rel:R048 rdfs:comment "Source-stated, calculated, assumed or independently corroborated."@en .
+rel:R049 rdfs:comment "Date of source inspection, separate from service applicability."@en .
+rel:R050 rdfs:comment "Interval applying to a statement, notice or dated service."@en .
+rel:R051 rdfs:comment "Start included in the interval."@en .
+rel:R052 rdfs:comment "First date outside the interval."@en .
+rel:R053 rdfs:comment "Site or service addressed by the notice."@en .
+rel:R054 rdfs:comment "Original file, page, section, row or other source anchor."@en .
+rel:R055 rdfs:comment "Identifies each source input to a derived statement."@en .
+rel:R056 rdfs:comment "A service category inspected within a given search extent."@en .
+rel:R057 rdfs:comment "Extent of the recorded category search."@en .
+rel:R058 rdfs:comment "Limits of the documented candidate universe."@en .
+rel:R059 rdfs:comment "Preserve a source spelling with its language when known."@en .
+rel:R060 rdfs:comment "Link a marketed product to its itinerary description."@en .
+rel:R061 rdfs:comment "Original general season or recurring availability statement."@en .
+rel:R062 rdfs:comment "Version or effective notice distinguishing reused route codes."@en .
+rel:R063 rdfs:comment "Address of the retained document or live source."@en .
+rel:R064 a rdf:Property ; rdfs:label "ажиллагааны төлөвтэй"@mn, "has operating state"@en .
+rel:R064 rdfs:comment "Use source-attributed planned, operational, open, closed or conditional; attach validity when dated."@en .
+rel:R065 a rdf:Property ; rdfs:label "таних холбооны үнэлгээтэй"@mn, "has identity outcome"@en .
+rel:R065 rdfs:comment "Preserve verified, unresolved or conflicting identity; verified requires an explicit identity bridge."@en .
+rel:R066 a rdf:Property ; rdfs:label "утга дутуу шалтгаантай"@mn, "has missing-data state"@en .
+rel:R066 rdfs:comment "Use R077 for the resource and R074 for the field. Record the reason only when supported."@en .
+rel:R067 a rdf:Property ; rdfs:label "саналын төлөвтэй"@mn, "has offer state"@en .
+rel:R067 rdfs:comment "An advertisement is a publication state; proof of fulfilment needs separate dated evidence."@en .
+rel:R068 a rdf:Property ; rdfs:label "эх баримтад байрласан"@mn, "is located in document"@en .
+rel:R068 rdfs:comment "Link the evidence locator to the retained DOC record."@en .
+rel:R069 a rdf:Property ; rdfs:label "эх сурвалжаас гаралтай"@mn, "comes from source"@en .
+rel:R069 rdfs:comment "External document has an SRC ID. Internal calculations trace through input statements."@en .
+rel:R070 a rdf:Property ; rdfs:label "аяллын огноотой"@mn, "has travel date"@en .
+rel:R070 rdfs:comment "Query date for applicability; do not replace with access date."@en .
+rel:R071 a rdf:Property ; rdfs:label "мэдээллийн таслах огноотой"@mn, "has knowledge cutoff"@en .
+rel:R071 rdfs:comment "Latest permitted knowledge date for the answer."@en .
+rel:R072 a rdf:Property ; rdfs:label "хэрэглэсэн дүрэмтэй"@mn, "uses decision rule"@en .
+rel:R072 rdfs:comment "Preserve the stable ID of the rule producing the evaluation."@en .
+rel:R073 a rdf:Property ; rdfs:label "асуултын дугаартай"@mn, "answers question"@en .
+rel:R073 rdfs:comment "Identify the question contract used for the evaluation."@en .
+rel:R074 a rdf:Property ; rdfs:label "үнэлсэн талбартай"@mn, "assesses field"@en .
+rel:R074 rdfs:comment "Identify the missing field separately from the missingness assertion."@en .
+rel:R075 a rdf:Property ; rdfs:label "зогсолттой"@mn, "has itinerary visit"@en .
+rel:R075 rdfs:comment "Use an individual visit to carry its sequence."@en .
+rel:R076 a rdf:Property ; rdfs:label "зогсох газартай"@mn, "visits place"@en .
+rel:R076 rdfs:comment "Site for an ordered visit; two visits may share a site."@en .
+rel:R077 a rdf:Property ; rdfs:label "үнэлгээний объекттой"@mn, "assesses resource"@en .
+rel:R077 rdfs:comment "Identify the resource being assessed independently from the result statement."@en .
+rel:R078 a rdf:Property ; rdfs:label "хариуны утгатай"@mn, "has answer text"@en .
+rel:R078 rdfs:comment "Record the bounded result; preserve competing source claims if the result is conflicting."@en .
+rel:R079 a rdf:Property ; rdfs:label "үндэслэлийн тайлбартай"@mn, "has reason"@en .
+rel:R079 rdfs:comment "State which input was missing or which condition controlled the result."@en .
+rel:R080 a rdf:Property ; rdfs:label "үйлчилгээг гүйцэтгэсэн"@mn, "has actual provider"@en .
+rel:R080 rdfs:comment "Link an observed event to an independently identified provider. A registration or advertisement alone cannot establish occurrence."@en .
+rel:R081 a rdf:Property ; rdfs:label "гүйцэтгэсэн саналтай"@mn, "performs offer"@en .
+rel:R081 rdfs:comment "Identify which advertised service was actually delivered."@en .
+rel:R082 a rdf:Property ; rdfs:label "үйлчилгээ үзүүлсэн огноотой"@mn, "has delivery date"@en .
+rel:R082 rdfs:comment "Date supported by an occurrence record; do not substitute advertisement or retrieval date."@en .
+rel:R083 a rdf:Property ; rdfs:label "бүртгэлд заасан үйл ажиллагаатай"@mn, "has registered activity"@en .
+rel:R083 rdfs:comment "Use the activity description recorded in a registry extract; no delivery implication."@en .
+rel:R064 rdfs:subPropertyOf rel:R017 .
+rel:R065 rdfs:subPropertyOf rel:R017 .
+rel:R066 rdfs:subPropertyOf rel:R017 .
+rel:R067 rdfs:subPropertyOf rel:R017 .
+
+# Phase4 validation constraints
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix lex: <https://example.org/tourism-kge/concept/> .
+@prefix type: <https://example.org/tourism-kge/type/> .
+@prefix rel: <https://example.org/tourism-kge/relation/> .
+@prefix val: <https://example.org/tourism-kge/value/> .
+@prefix up: <https://example.org/tourism-kge/upstream/> .
+@prefix demo: <https://example.org/tourism-kge/synthetic/> .
+
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix shape: <https://example.org/tourism-kge/shape/> .
+shape:R001Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R001 ; sh:class type:C001 ; sh:property [ sh:path rel:R001 ; sh:class type:C003 ] .
+shape:R001Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R001 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C001 ], [ sh:path rel:R046 ; sh:class type:C003 ] ] ) .
+shape:R002Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R002 ; sh:class type:C003 ; sh:property [ sh:path rel:R002 ; sh:class type:C004 ] .
+shape:R002Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R002 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C003 ], [ sh:path rel:R046 ; sh:class type:C004 ] ] ) .
+shape:R003Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R003 ; sh:class type:C003 ; sh:property [ sh:path rel:R003 ; sh:datatype xsd:decimal ] .
+shape:R003Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R003 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C003 ], [ sh:path rel:R046 ; sh:datatype xsd:decimal ] ] ) .
+shape:R004Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R004 ; sh:class type:C003 ; sh:property [ sh:path rel:R004 ; sh:datatype xsd:decimal ] .
+shape:R004Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R004 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C003 ], [ sh:path rel:R046 ; sh:datatype xsd:decimal ] ] ) .
+shape:R005Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R005 ; sh:class type:C003 ; sh:property [ sh:path rel:R005 ; sh:datatype xsd:string ] .
+shape:R005Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R005 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C003 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R006Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R006 ; sh:class type:C003 ; sh:property [ sh:path rel:R006 ; sh:class type:C005 ] .
+shape:R006Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R006 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C003 ], [ sh:path rel:R046 ; sh:class type:C005 ] ] ) .
+shape:R007Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R007 ; sh:class type:C027 ; sh:property [ sh:path rel:R007 ; sh:class type:C003 ] .
+shape:R007Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R007 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C027 ], [ sh:path rel:R046 ; sh:class type:C003 ] ] ) .
+shape:R008Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R008 ; sh:class type:C027 ; sh:property [ sh:path rel:R008 ; sh:class type:C003 ] .
+shape:R008Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R008 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C027 ], [ sh:path rel:R046 ; sh:class type:C003 ] ] ) .
+shape:R009Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R009 ; sh:class type:C027 ; sh:property [ sh:path rel:R009 ; sh:class type:C038 ] .
+shape:R009Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R009 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C027 ], [ sh:path rel:R046 ; sh:class type:C038 ] ] ) .
+shape:R010Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R010 ; sh:class type:C027 ; sh:property [ sh:path rel:R010 ; sh:datatype xsd:decimal ] .
+shape:R010Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R010 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C027 ], [ sh:path rel:R046 ; sh:datatype xsd:decimal ] ] ) .
+shape:R011Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R011 ; sh:class type:C027 ; sh:property [ sh:path rel:R011 ; sh:datatype xsd:string ] .
+shape:R011Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R011 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C027 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R012Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R012 ; sh:class type:C006 ; sh:property [ sh:path rel:R012 ; sh:class type:C007 ] .
+shape:R012Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R012 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C006 ], [ sh:path rel:R046 ; sh:class type:C007 ] ] ) .
+shape:R013Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R013 ; sh:or ( [ sh:class type:C007 ] [ sh:class type:C013 ] [ sh:class type:C008 ] [ sh:class type:C010 ] ) ; sh:property [ sh:path rel:R013 ; sh:class type:C001 ] .
+shape:R013Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R013 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C007 ] [ sh:class type:C013 ] [ sh:class type:C008 ] [ sh:class type:C010 ] ) ], [ sh:path rel:R046 ; sh:class type:C001 ] ] ) .
+shape:R014Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R014 ; sh:or ( [ sh:class type:C007 ] [ sh:class type:C013 ] [ sh:class type:C008 ] [ sh:class type:C010 ] ) ; sh:property [ sh:path rel:R014 ; sh:class type:C001 ] .
+shape:R014Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R014 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C007 ] [ sh:class type:C013 ] [ sh:class type:C008 ] [ sh:class type:C010 ] ) ], [ sh:path rel:R046 ; sh:class type:C001 ] ] ) .
+shape:R015Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R015 ; sh:or ( [ sh:class type:C007 ] [ sh:class type:C097 ] ) ; sh:property [ sh:path rel:R015 ; sh:datatype xsd:integer ] .
+shape:R015Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R015 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C007 ] [ sh:class type:C097 ] ) ], [ sh:path rel:R046 ; sh:datatype xsd:integer ] ] ) .
+shape:R016Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R016 ; sh:class type:C007 ; sh:property [ sh:path rel:R016 ; sh:class type:C033 ] .
+shape:R016Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R016 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C007 ], [ sh:path rel:R046 ; sh:class type:C033 ] ] ) .
+shape:R017Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R017 ; sh:nodeKind sh:IRI ; sh:property [ sh:path rel:R017 ; sh:class type:C031 ] .
+shape:R017Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R017 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:nodeKind sh:IRI ], [ sh:path rel:R046 ; sh:class type:C031 ] ] ) .
+shape:R018Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R018 ; sh:class type:C010 ; sh:property [ sh:path rel:R018 ; sh:class type:C011 ] .
+shape:R018Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R018 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C010 ], [ sh:path rel:R046 ; sh:class type:C011 ] ] ) .
+shape:R019Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R019 ; sh:class type:C011 ; sh:property [ sh:path rel:R019 ; sh:datatype xsd:date ] .
+shape:R019Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R019 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C011 ], [ sh:path rel:R046 ; sh:datatype xsd:date ] ] ) .
+shape:R020Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R020 ; sh:or ( [ sh:class type:C010 ] [ sh:class type:C012 ] ) ; sh:property [ sh:path rel:R020 ; sh:datatype xsd:string ] .
+shape:R020Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R020 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C010 ] [ sh:class type:C012 ] ) ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R021Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R021 ; sh:class type:C009 ; sh:property [ sh:path rel:R021 ; sh:datatype xsd:string ] .
+shape:R021Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R021 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C009 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R022Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R022 ; sh:class type:C012 ; sh:property [ sh:path rel:R022 ; sh:class type:C010 ] .
+shape:R022Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R022 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C012 ], [ sh:path rel:R046 ; sh:class type:C010 ] ] ) .
+shape:R023Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R023 ; sh:or ( [ sh:class type:C010 ] [ sh:class type:C012 ] ) ; sh:property [ sh:path rel:R023 ; sh:class type:C009 ] .
+shape:R023Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R023 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C010 ] [ sh:class type:C012 ] ) ], [ sh:path rel:R046 ; sh:class type:C009 ] ] ) .
+shape:R024Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R024 ; sh:class type:C010 ; sh:property [ sh:path rel:R024 ; sh:class type:C009 ] .
+shape:R024Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R024 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C010 ], [ sh:path rel:R046 ; sh:class type:C009 ] ] ) .
+shape:R025Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R025 ; sh:class type:C012 ; sh:property [ sh:path rel:R025 ; sh:datatype xsd:time ] .
+shape:R025Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R025 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C012 ], [ sh:path rel:R046 ; sh:datatype xsd:time ] ] ) .
+shape:R026Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R026 ; sh:class type:C012 ; sh:property [ sh:path rel:R026 ; sh:datatype xsd:string ] .
+shape:R026Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R026 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C012 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R027Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R027 ; sh:class type:C016 ; sh:property [ sh:path rel:R027 ; sh:class type:C013 ] .
+shape:R027Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R027 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C016 ], [ sh:path rel:R046 ; sh:class type:C013 ] ] ) .
+shape:R028Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R028 ; sh:class type:C013 ; sh:property [ sh:path rel:R028 ; sh:class type:C028 ] .
+shape:R028Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R028 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C013 ], [ sh:path rel:R046 ; sh:class type:C028 ] ] ) .
+shape:R029Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R029 ; sh:or ( [ sh:class type:C016 ] [ sh:class type:C013 ] [ sh:class type:C020 ] [ sh:class type:C017 ] ) ; sh:property [ sh:path rel:R029 ; sh:datatype xsd:string ] .
+shape:R029Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R029 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C016 ] [ sh:class type:C013 ] [ sh:class type:C020 ] [ sh:class type:C017 ] ) ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R030Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R030 ; sh:class type:C014 ; sh:property [ sh:path rel:R030 ; sh:class type:C001 ] .
+shape:R030Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R030 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C014 ], [ sh:path rel:R046 ; sh:class type:C001 ] ] ) .
+shape:R031Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R031 ; sh:class type:C014 ; sh:property [ sh:path rel:R031 ; sh:datatype xsd:language ] .
+shape:R031Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R031 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C014 ], [ sh:path rel:R046 ; sh:datatype xsd:language ] ] ) .
+shape:R032Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R032 ; sh:class type:C014 ; sh:property [ sh:path rel:R032 ; sh:datatype xsd:decimal ] .
+shape:R032Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R032 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C014 ], [ sh:path rel:R046 ; sh:datatype xsd:decimal ] ] ) .
+shape:R033Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R033 ; sh:class type:C013 ; sh:property [ sh:path rel:R033 ; sh:class type:C017 ] .
+shape:R033Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R033 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C013 ], [ sh:path rel:R046 ; sh:class type:C017 ] ] ) .
+shape:R034Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R034 ; sh:class type:C016 ; sh:property [ sh:path rel:R034 ; sh:class type:C015 ] .
+shape:R034Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R034 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C016 ], [ sh:path rel:R046 ; sh:class type:C015 ] ] ) .
+shape:R035Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R035 ; sh:class type:C016 ; sh:property [ sh:path rel:R035 ; sh:class type:C018 ] .
+shape:R035Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R035 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C016 ], [ sh:path rel:R046 ; sh:class type:C018 ] ] ) .
+shape:R036Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R036 ; sh:class type:C019 ; sh:property [ sh:path rel:R036 ; sh:class type:C018 ] .
+shape:R036Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R036 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C019 ], [ sh:path rel:R046 ; sh:class type:C018 ] ] ) .
+shape:R037Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R037 ; sh:or ( [ sh:class type:C018 ] [ sh:class type:C019 ] [ sh:class type:C010 ] [ sh:class type:C013 ] [ sh:class type:C009 ] ) ; sh:property [ sh:path rel:R037 ; sh:datatype xsd:string ] .
+shape:R037Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R037 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C018 ] [ sh:class type:C019 ] [ sh:class type:C010 ] [ sh:class type:C013 ] [ sh:class type:C009 ] ) ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R038Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R038 ; sh:class type:C020 ; sh:property [ sh:path rel:R038 ; sh:class type:C020 ] .
+shape:R038Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R038 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C020 ], [ sh:path rel:R046 ; sh:class type:C020 ] ] ) .
+shape:R039Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R039 ; sh:class type:C020 ; sh:property [ sh:path rel:R039 ; sh:class type:C028 ] .
+shape:R039Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R039 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C020 ], [ sh:path rel:R046 ; sh:class type:C028 ] ] ) .
+shape:R040Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R040 ; sh:or ( [ sh:class type:C020 ] [ sh:class type:C013 ] [ sh:class type:C001 ] ) ; sh:property [ sh:path rel:R040 ; sh:class type:C032 ] .
+shape:R040Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R040 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C020 ] [ sh:class type:C013 ] [ sh:class type:C001 ] ) ], [ sh:path rel:R046 ; sh:class type:C032 ] ] ) .
+shape:R041Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R041 ; sh:class type:C013 ; sh:property [ sh:path rel:R041 ; sh:class type:C023 ] .
+shape:R041Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R041 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C013 ], [ sh:path rel:R046 ; sh:class type:C023 ] ] ) .
+shape:R042Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R042 ; sh:class type:C013 ; sh:property [ sh:path rel:R042 ; sh:class type:C001 ] .
+shape:R042Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R042 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C013 ], [ sh:path rel:R046 ; sh:class type:C001 ] ] ) .
+shape:R043Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R043 ; sh:class type:C001 ; sh:property [ sh:path rel:R043 ; sh:class type:C023 ] .
+shape:R043Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R043 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C001 ], [ sh:path rel:R046 ; sh:class type:C023 ] ] ) .
+shape:R044Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R044 ; sh:class type:C025 ; sh:property [ sh:path rel:R044 ; sh:nodeKind sh:IRI ] .
+shape:R044Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R044 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C025 ], [ sh:path rel:R046 ; sh:nodeKind sh:IRI ] ] ) .
+shape:R045Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R045 ; sh:class type:C025 ; sh:property [ sh:path rel:R045 ; sh:class rdf:Property ] .
+shape:R045Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R045 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C025 ], [ sh:path rel:R046 ; sh:class rdf:Property ] ] ) .
+shape:R046Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R046 ; sh:class type:C025 ; sh:property [ sh:path rel:R046 ; sh:nodeKind sh:IRIOrLiteral ] .
+shape:R046Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R046 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C025 ], [ sh:path rel:R046 ; sh:nodeKind sh:IRIOrLiteral ] ] ) .
+shape:R047Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R047 ; sh:or ( [ sh:class type:C025 ] [ sh:class type:C089 ] ) ; sh:property [ sh:path rel:R047 ; sh:class type:C026 ] .
+shape:R047Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R047 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C025 ] [ sh:class type:C089 ] ) ], [ sh:path rel:R046 ; sh:class type:C026 ] ] ) .
+shape:R048Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R048 ; sh:class type:C025 ; sh:property [ sh:path rel:R048 ; sh:class type:C095 ] .
+shape:R048Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R048 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C025 ], [ sh:path rel:R046 ; sh:class type:C095 ] ] ) .
+shape:R049Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R049 ; sh:class type:C026 ; sh:property [ sh:path rel:R049 ; sh:datatype xsd:date ] .
+shape:R049Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R049 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C026 ], [ sh:path rel:R046 ; sh:datatype xsd:date ] ] ) .
+shape:R050Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R050 ; sh:or ( [ sh:class type:C024 ] [ sh:class type:C025 ] [ sh:class type:C010 ] [ sh:class type:C013 ] ) ; sh:property [ sh:path rel:R050 ; sh:class type:C030 ] .
+shape:R050Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R050 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C024 ] [ sh:class type:C025 ] [ sh:class type:C010 ] [ sh:class type:C013 ] ) ], [ sh:path rel:R046 ; sh:class type:C030 ] ] ) .
+shape:R051Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R051 ; sh:class type:C030 ; sh:property [ sh:path rel:R051 ; sh:datatype xsd:date ] .
+shape:R051Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R051 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C030 ], [ sh:path rel:R046 ; sh:datatype xsd:date ] ] ) .
+shape:R052Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R052 ; sh:class type:C030 ; sh:property [ sh:path rel:R052 ; sh:datatype xsd:date ] .
+shape:R052Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R052 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C030 ], [ sh:path rel:R046 ; sh:datatype xsd:date ] ] ) .
+shape:R053Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R053 ; sh:class type:C024 ; sh:property [ sh:path rel:R053 ; sh:or ( [ sh:class type:C020 ] [ sh:class type:C010 ] [ sh:class type:C013 ] [ sh:class type:C001 ] ) ] .
+shape:R053Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R053 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C024 ], [ sh:path rel:R046 ; sh:or ( [ sh:class type:C020 ] [ sh:class type:C010 ] [ sh:class type:C013 ] [ sh:class type:C001 ] ) ] ] ) .
+shape:R054Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R054 ; sh:class type:C026 ; sh:property [ sh:path rel:R054 ; sh:datatype xsd:string ] .
+shape:R054Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R054 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C026 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R055Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R055 ; sh:or ( [ sh:class type:C025 ] [ sh:class type:C089 ] ) ; sh:property [ sh:path rel:R055 ; sh:class type:C025 ] .
+shape:R055Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R055 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C025 ] [ sh:class type:C089 ] ) ], [ sh:path rel:R046 ; sh:class type:C025 ] ] ) .
+shape:R056Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R056 ; sh:class type:C029 ; sh:property [ sh:path rel:R056 ; sh:class type:C028 ] .
+shape:R056Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R056 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C029 ], [ sh:path rel:R046 ; sh:class type:C028 ] ] ) .
+shape:R057Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R057 ; sh:class type:C029 ; sh:property [ sh:path rel:R057 ; sh:class type:C005 ] .
+shape:R057Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R057 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C029 ], [ sh:path rel:R046 ; sh:class type:C005 ] ] ) .
+shape:R058Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R058 ; sh:class type:C029 ; sh:property [ sh:path rel:R058 ; sh:datatype xsd:string ] .
+shape:R058Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R058 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C029 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R059Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R059 ; sh:nodeKind sh:IRI ; sh:property [ sh:path rel:R059 ; sh:datatype rdf:langString ] .
+shape:R059Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R059 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:nodeKind sh:IRI ], [ sh:path rel:R046 ; sh:datatype rdf:langString ] ] ) .
+shape:R060Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R060 ; sh:class type:C014 ; sh:property [ sh:path rel:R060 ; sh:class type:C008 ] .
+shape:R060Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R060 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C014 ], [ sh:path rel:R046 ; sh:class type:C008 ] ] ) .
+shape:R061Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R061 ; sh:or ( [ sh:class type:C013 ] [ sh:class type:C020 ] [ sh:class type:C024 ] ) ; sh:property [ sh:path rel:R061 ; sh:datatype xsd:string ] .
+shape:R061Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R061 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C013 ] [ sh:class type:C020 ] [ sh:class type:C024 ] ) ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R062Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R062 ; sh:class type:C010 ; sh:property [ sh:path rel:R062 ; sh:datatype xsd:string ] .
+shape:R062Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R062 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C010 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R063Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R063 ; sh:class type:C026 ; sh:property [ sh:path rel:R063 ; sh:datatype xsd:anyURI ] .
+shape:R063Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R063 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C026 ], [ sh:path rel:R046 ; sh:datatype xsd:anyURI ] ] ) .
+shape:R064Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R064 ; sh:or ( [ sh:class type:C020 ] [ sh:class type:C007 ] [ sh:class type:C010 ] [ sh:class type:C024 ] ) ; sh:property [ sh:path rel:R064 ; sh:class type:C092 ] .
+shape:R064Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R064 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C020 ] [ sh:class type:C007 ] [ sh:class type:C010 ] [ sh:class type:C024 ] ) ], [ sh:path rel:R046 ; sh:class type:C092 ] ] ) .
+shape:R065Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R065 ; sh:class type:C089 ; sh:property [ sh:path rel:R065 ; sh:or ( [ sh:class type:C093 ] [ sh:in ( val:C070 ) ] ) ] .
+shape:R065Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R065 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C089 ], [ sh:path rel:R046 ; sh:or ( [ sh:class type:C093 ] [ sh:in ( val:C070 ) ] ) ] ] ) .
+shape:R066Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R066 ; sh:class type:C088 ; sh:property [ sh:path rel:R066 ; sh:class type:C094 ] .
+shape:R066Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R066 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C088 ], [ sh:path rel:R046 ; sh:class type:C094 ] ] ) .
+shape:R067Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R067 ; sh:class type:C013 ; sh:property [ sh:path rel:R067 ; sh:class type:C096 ] .
+shape:R067Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R067 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C013 ], [ sh:path rel:R046 ; sh:class type:C096 ] ] ) .
+shape:R068Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R068 ; sh:class type:C026 ; sh:property [ sh:path rel:R068 ; sh:class type:C090 ] .
+shape:R068Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R068 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C026 ], [ sh:path rel:R046 ; sh:class type:C090 ] ] ) .
+shape:R069Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R069 ; sh:class type:C090 ; sh:property [ sh:path rel:R069 ; sh:class type:C091 ] .
+shape:R069Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R069 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C090 ], [ sh:path rel:R046 ; sh:class type:C091 ] ] ) .
+shape:R070Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R070 ; sh:class type:C089 ; sh:property [ sh:path rel:R070 ; sh:datatype xsd:date ] .
+shape:R070Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R070 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C089 ], [ sh:path rel:R046 ; sh:datatype xsd:date ] ] ) .
+shape:R071Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R071 ; sh:class type:C089 ; sh:property [ sh:path rel:R071 ; sh:datatype xsd:date ] .
+shape:R071Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R071 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C089 ], [ sh:path rel:R046 ; sh:datatype xsd:date ] ] ) .
+shape:R072Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R072 ; sh:class type:C089 ; sh:property [ sh:path rel:R072 ; sh:datatype xsd:string ] .
+shape:R072Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R072 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C089 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R073Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R073 ; sh:class type:C089 ; sh:property [ sh:path rel:R073 ; sh:datatype xsd:string ] .
+shape:R073Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R073 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C089 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R074Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R074 ; sh:class type:C088 ; sh:property [ sh:path rel:R074 ; sh:class rdf:Property ] .
+shape:R074Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R074 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C088 ], [ sh:path rel:R046 ; sh:class rdf:Property ] ] ) .
+shape:R075Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R075 ; sh:class type:C008 ; sh:property [ sh:path rel:R075 ; sh:class type:C097 ] .
+shape:R075Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R075 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C008 ], [ sh:path rel:R046 ; sh:class type:C097 ] ] ) .
+shape:R076Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R076 ; sh:class type:C097 ; sh:property [ sh:path rel:R076 ; sh:class type:C001 ] .
+shape:R076Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R076 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C097 ], [ sh:path rel:R046 ; sh:class type:C001 ] ] ) .
+shape:R077Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R077 ; sh:or ( [ sh:class type:C088 ] [ sh:class type:C089 ] ) ; sh:property [ sh:path rel:R077 ; sh:nodeKind sh:IRI ] .
+shape:R077Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R077 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C088 ] [ sh:class type:C089 ] ) ], [ sh:path rel:R046 ; sh:nodeKind sh:IRI ] ] ) .
+shape:R078Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R078 ; sh:class type:C089 ; sh:property [ sh:path rel:R078 ; sh:datatype xsd:string ] .
+shape:R078Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R078 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C089 ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R079Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R079 ; sh:or ( [ sh:class type:C089 ] [ sh:class type:C088 ] ) ; sh:property [ sh:path rel:R079 ; sh:datatype xsd:string ] .
+shape:R079Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R079 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:or ( [ sh:class type:C089 ] [ sh:class type:C088 ] ) ], [ sh:path rel:R046 ; sh:datatype xsd:string ] ] ) .
+shape:R080Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R080 ; sh:class type:C098 ; sh:property [ sh:path rel:R080 ; sh:class type:C018 ] .
+shape:R080Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R080 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C098 ], [ sh:path rel:R046 ; sh:class type:C018 ] ] ) .
+shape:R081Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R081 ; sh:class type:C098 ; sh:property [ sh:path rel:R081 ; sh:class type:C013 ] .
+shape:R081Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R081 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C098 ], [ sh:path rel:R046 ; sh:class type:C013 ] ] ) .
+shape:R082Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R082 ; sh:class type:C098 ; sh:property [ sh:path rel:R082 ; sh:datatype xsd:date ] .
+shape:R082Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R082 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C098 ], [ sh:path rel:R046 ; sh:datatype xsd:date ] ] ) .
+shape:R083Direct a sh:NodeShape ; sh:targetSubjectsOf rel:R083 ; sh:class type:C018 ; sh:property [ sh:path rel:R083 ; sh:class type:C040 ] .
+shape:R083Quoted a sh:NodeShape ; sh:targetClass type:C025 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R045 ; sh:hasValue rel:R083 ] ] ] [ sh:property [ sh:path rel:R044 ; sh:class type:C018 ], [ sh:path rel:R046 ; sh:class type:C040 ] ] ) .
+shape:Proposition a sh:NodeShape ; sh:targetClass type:C025 ; sh:property [ sh:path rel:R044 ; sh:minCount 1 ; sh:maxCount 1 ], [ sh:path rel:R045 ; sh:minCount 1 ; sh:maxCount 1 ], [ sh:path rel:R046 ; sh:minCount 1 ; sh:maxCount 1 ], [ sh:path rel:R048 ; sh:minCount 1 ; sh:maxCount 1 ], [ sh:path rel:R047 ; sh:minCount 1 ] .
+shape:Evidence a sh:NodeShape ; sh:targetClass type:C026 ; sh:property [ sh:path rel:R049 ; sh:minCount 1 ], [ sh:path rel:R054 ; sh:minCount 1 ], [ sh:path rel:R068 ; sh:minCount 1 ] .
+shape:Answer a sh:NodeShape ; sh:targetClass type:C089 ; sh:property [ sh:path rel:R071 ; sh:minCount 1 ], [ sh:path rel:R072 ; sh:minCount 1 ], [ sh:path rel:R073 ; sh:minCount 1 ], [ sh:path rel:R077 ; sh:minCount 1 ], [ sh:path rel:R078 ; sh:minCount 1 ], [ sh:path rel:R079 ; sh:minCount 1 ] .
+shape:AnswerTrace a sh:NodeShape ; sh:targetClass type:C089 ; sh:or ( [ sh:property [ sh:path rel:R055 ; sh:minCount 1 ] ] [ sh:property [ sh:path rel:R047 ; sh:minCount 1 ] ] ) .
+shape:CQ05Date a sh:NodeShape ; sh:targetClass type:C089 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R073 ; sh:hasValue "CQ05" ] ] ] [ sh:property [ sh:path rel:R070 ; sh:minCount 1 ; sh:maxCount 1 ] ] ) .
+shape:CQ06Date a sh:NodeShape ; sh:targetClass type:C089 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R073 ; sh:hasValue "CQ06" ] ] ] [ sh:property [ sh:path rel:R070 ; sh:minCount 1 ; sh:maxCount 1 ] ] ) .
+shape:CQ15Date a sh:NodeShape ; sh:targetClass type:C089 ; sh:or ( [ sh:not [ sh:property [ sh:path rel:R073 ; sh:hasValue "CQ15" ] ] ] [ sh:property [ sh:path rel:R070 ; sh:minCount 1 ; sh:maxCount 1 ] ] ) .
+shape:Field a sh:NodeShape ; sh:targetClass type:C088 ; sh:property [ sh:path rel:R066 ; sh:minCount 1 ; sh:maxCount 1 ], [ sh:path rel:R074 ; sh:minCount 1 ; sh:maxCount 1 ], [ sh:path rel:R077 ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+# Question and rule index
+kgdoc:Teleontology dct:title "Tourism Knowledge Graph: Knowledge Teleontology"@en, "Аялал жуулчлалын мэдлэгийн загвар"@mn ; dct:identifier "tourism_KGE Phase4 1.1" ; dct:description "Pilot vocabulary, explicit type hierarchy, SHACL profile and question decision rules for Gorkhi-Terelj D and Ulaanbaatar access network A."@en .
+kgdoc:CQ01 dct:title "Where is the documented visitor access point for Turtle Rock (Melkhii Khad)?"@en ; dct:description "Answer: One identified access point: Mongolian/English labels, WGS84 latitude/longitude and coordinate role. Conditions: Use an entrance/access point, not an unlabelled area centroid. No coordinate is invented."@en ; dct:relation kgdoc:Q01, rel:R001, rel:R002, rel:R003, rel:R004, rel:R005, rel:R059, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R066, rel:R074 .
+kgdoc:CQ02 dct:title "Which documented walking route connects Turtle Rock to Aryabal Meditation Temple?"@en ; dct:description "Answer: Ordered walking route or route candidates, mapped endpoints and documented distance if available. Conditions: Exclude vehicle-only paths. A provider saying “hike” is insufficient to assert exact geometry or a safe path."@en ; dct:relation kgdoc:Q02, rel:R012, rel:R013, rel:R014, rel:R015, rel:R016, rel:R064, rel:R009, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079 .
+kgdoc:CQ03 dct:title "Which are the three nearest documented visitor attractions to Turtle Rock inside destination area D?"@en ; dct:description "Answer: Up to three distinct attractions, ranked by straight-line metres from the CQ01 point; ties retained. Conditions: Exclude Turtle Rock itself. Say “nearest in the documented collection”; fewer than three is permitted with coverage stated."@en ; dct:relation kgdoc:Q03, rel:R001, rel:R002, rel:R005, rel:R006, rel:R007, rel:R008, rel:R009, rel:R010, rel:R011, rel:R057, rel:R058, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R066, rel:R074 .
+kgdoc:CQ04 dct:title "Which documented road route connects Sukhbaatar Square to Turtle Rock via Nalaikh?"@en ; dct:description "Answer: Ordered road route, endpoints, documented length and source dates; unresolved segments explicitly marked. Conditions: A route description does not establish road condition, vehicle suitability or travel time on a particular day."@en ; dct:relation kgdoc:Q04, rel:R012, rel:R013, rel:R014, rel:R015, rel:R016, rel:R064, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079 .
+kgdoc:CQ05 dct:title "Which published bus service serves the Nalaikh 119th Kindergarten to Melkhii Khad stop pair for 15 July 2026?"@en ; dct:description "Answer: Dated service identifier, direction and exact boarding/alighting stop identities, or insufficient evidence. Conditions: Resolve north/south stop variants and effective dates. The date is a test input, not a traveller’s claimed itinerary."@en ; dct:relation kgdoc:Q05, rel:R018, rel:R019, rel:R020, rel:R021, rel:R023, rel:R024, rel:R037, rel:R062, rel:R070, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079 .
+kgdoc:CQ06 dct:title "What is the latest published return departure from the appropriate Melkhii Khad stop toward Nalaikh on 15 July 2026?"@en ; dct:description "Answer: One departure time with local timezone and timetable validity, or an explicit unknown/conflict. Conditions: Asia/Ulaanbaatar; relevant direction and service calendar required. “Last published departure” is not actual bus tracking."@en ; dct:relation kgdoc:Q06, rel:R018, rel:R019, rel:R020, rel:R022, rel:R023, rel:R024, rel:R025, rel:R026, rel:R062, rel:R070, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R066, rel:R074 .
+kgdoc:CQ07 dct:title "Which providers advertise private transfers from Ulaanbaatar to Terelj Hotel as of 19 November 2026?"@en ; dct:description "Answer: Provider/brand and transfer-offer records with endpoints, contact reference and evidence status. Conditions: Advertised offer only; availability on a travel date must not be implied. Airport transfers alone do not satisfy the filter."@en ; dct:relation kgdoc:Q07, rel:R013, rel:R014, rel:R027, rel:R028, rel:R029, rel:R067, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R080, rel:R081, rel:R082 .
+kgdoc:CQ08 dct:title "Which advertised Ulaanbaatar day-tour products include Turtle Rock and Aryabal with an explicitly English-speaking guide?"@en ; dct:description "Answer: Product list with provider, included stops and guide-language evidence, or no evidenced match. Conditions: As-of 19 November 2026. Both stops and English guiding must be supported. Other stops are flagged if outside D."@en ; dct:relation kgdoc:Q08, rel:R027, rel:R030, rel:R031, rel:R032, rel:R060, rel:R075, rel:R076, rel:R067, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079 .
+kgdoc:CQ09 dct:title "What legal-registration evidence status is recorded for the advertiser of “TIC 1.1 TERELJ NATIONAL PARK”?"@en ; dct:description "Answer: One of verified match / unresolved identity / conflicting evidence, with official evidence reference when available. Conditions: As-of 19 November 2026. Match brand to legal entity explicitly. Unverified must not be rendered “unregistered”."@en ; dct:relation kgdoc:Q09, rel:R027, rel:R033, rel:R034, rel:R035, rel:R036, rel:R037, rel:R065, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R080, rel:R081, rel:R082, rel:R083, rel:R066, rel:R074 .
+kgdoc:CQ10 dct:title "Which documented accommodation facilities within 5 km of Turtle Rock explicitly provide guest toilets?"@en ; dct:description "Answer: Qualifying facilities with distance, toilet-access evidence and seasonal status; unknown toilet provision is not a match. Conditions: Straight-line radius, restricted to D; information as-of 19 November 2026. Guest-only toilets are not public toilets."@en ; dct:relation kgdoc:Q10, rel:R001, rel:R006, rel:R007, rel:R008, rel:R009, rel:R010, rel:R011, rel:R038, rel:R039, rel:R040, rel:R061, rel:R064, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R066, rel:R074 .
+kgdoc:CQ11 dct:title "Which are the three nearest documented food-service venues within 5 km of Turtle Rock?"@en ; dct:description "Answer: Up to three venues ranked by straight-line distance, with provider-stated operating status or unknown. Conditions: Inside D; as-of 19 November 2026. A restaurant listing does not prove it is open; prices excluded."@en ; dct:relation kgdoc:Q11, rel:R001, rel:R006, rel:R007, rel:R008, rel:R009, rel:R010, rel:R011, rel:R058, rel:R064, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R066, rel:R074 .
+kgdoc:CQ12 dct:title "Which documented fuel station inside D is closest to Turtle Rock?"@en ; dct:description "Answer: Nearest evidenced facility and straight-line distance, or no documented match with search coverage stated. Conditions: Category=fuel is the concrete instance. The same nearest-service question must also be tested for groceries/drinking water, repair, clinic, pharmacy and public toilet; access rules retained."@en ; dct:relation kgdoc:Q12, rel:R039, rel:R040, rel:R056, rel:R057, rel:R058, rel:R064, rel:R006, rel:R007, rel:R008, rel:R009, rel:R010, rel:R011, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R066, rel:R074 .
+kgdoc:CQ13 dct:title "Which non-riding activities does Terelj Lodge advertise as of 19 November 2026?"@en ; dct:description "Answer: Activity categories linked to provider offers and stated season, with no assertion of same-day operation. Conditions: Exclude horse/camel riding. An advertised activity is not a universally permitted independent activity."@en ; dct:relation kgdoc:Q13, rel:R027, rel:R041, rel:R043, rel:R061, rel:R067, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R080, rel:R081, rel:R082 .
+kgdoc:CQ14 dct:title "Which horse-riding services in D explicitly state that they accept beginners?"@en ; dct:description "Answer: Provider offers with a source explicitly stating beginner acceptance, or unknown/no evidenced match. Conditions: As-of 19 November 2026. Marketing horse riding alone is insufficient; no safety certification is inferred."@en ; dct:relation kgdoc:Q14, rel:R040, rel:R041, rel:R042, rel:R006, rel:R067, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R071, rel:R072, rel:R073, rel:R077, rel:R078, rel:R079, rel:R066, rel:R074 .
+kgdoc:CQ15 dct:title "What operating status does Terelj Lodge state for 5 December 2026, using information checked by 19 November 2026?"@en ; dct:description "Answer: Provider-stated open / closed / conditional / unknown / conflicting status, validity interval and source. Conditions: Future travel date with a fixed knowledge cut-off. A closure notice is not a live inventory feed; revised notices must remain traceable."@en ; dct:relation kgdoc:Q15, rel:R050, rel:R051, rel:R052, rel:R053, rel:R055, rel:R064, rel:R070, rel:R071, rel:R072, rel:R044, rel:R045, rel:R046, rel:R047, rel:R048, rel:R049, rel:R068, rel:R069, rel:R073, rel:R077, rel:R078, rel:R079, rel:R080, rel:R081, rel:R082 .
+kgdoc:Q01 dct:identifier "Q01" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Place → Point → role, datum and coordinates | Criteria: One documented visitor access point at Turtle Rock, with bilingual labels and explicitly established WGS84 coordinates. | Permitted: One identified access point: Mongolian/English labels, WGS84 latitude/longitude and coordinate role. | Unsupported: No navigation, substitute marker or automatically converted datum. | Missing/conflict: No accepted access point; identify the missing role or datum."@en .
+kgdoc:Q02 dct:identifier "Q02" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Route → ordered Segment → endpoints and mode | Criteria: Join directed, continuous walking legs from Turtle Rock to Aryabal. Identify the status and endpoints of each leg. Report distance only with a documented metric. | Permitted: Ordered walking route or route candidates, mapped endpoints and documented distance if available. | Unsupported: No safety, precise geometry or operating route from a planned path or hiking advertisement. | Missing/conflict: Show the proposed route as a candidate with unresolved legs."@en .
+kgdoc:Q03 dct:identifier "Q03" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Origin Point → Distance → distinct Attraction | Criteria: Use CQ01 origin, document the searched population inside D, exclude Turtle Rock, select straight-line metres and retain all ties at the third distance. | Permitted: Up to three distinct attractions, ranked by straight-line metres from the CQ01 point; ties retained. | Unsupported: A marker-to-marker estimate cannot determine an entry-based rank. | Missing/conflict: Withhold final ranks until origin and eligible candidates are supported; identify coverage."@en .
+kgdoc:Q04 dct:identifier "Q04" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Road Route → ordered Segment → mode and endpoints | Criteria: Require road legs from Sukhbaatar Square via Nalaikh to Turtle Rock with matching junctions, direction and motor mode. Record length only on its actual unit and leg. | Permitted: Ordered road route, endpoints, documented length and source dates; unresolved segments explicitly marked. | Unsupported: No daily road condition, travel time, bus availability or safety. | Missing/conflict: Return documented portions and identify the missing road segment or endpoint."@en .
+kgdoc:Q05 dct:identifier "Q05" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: BusService → numbered version → Calendar and directional Stop pair | Criteria: Match the named boarding/alighting stops and sides, direction, calendar and service version to 2026-07-15. | Permitted: Dated service identifier, direction and exact boarding/alighting stop identities, or insufficient evidence. | Unsupported: A road or an earlier service notice does not establish day-specific service. | Missing/conflict: Unconfirmed on the test date; show stop/calendar evidence needed."@en .
+kgdoc:Q06 dct:identifier "Q06" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Departure → service version → return stops and Calendar | Criteria: Select the latest published local departure on 2026-07-15 for the supported return pair, direction and timetable in Asia/Ulaanbaatar. | Permitted: One departure time with local timezone and timetable validity, or an explicit unknown/conflict. | Unsupported: Published departure is not observed operation. | Missing/conflict: Unknown when schedule coverage is missing; preserve unresolved conflicting timetables."@en .
+kgdoc:Q07 dct:identifier "Q07" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Advertiser → private-transfer Offer → city and hotel | Criteria: Require a provider-attributed transfer from Ulaanbaatar city to Terelj Hotel and a contact reference available at the cutoff. | Permitted: Provider/brand and transfer-offer records with endpoints, contact reference and evidence status. | Unsupported: No booking, trip fulfilment or automatic identity resolution. | Missing/conflict: Report the advertised endpoints; identify missing pickup detail or absence of an evidenced offer."@en .
+kgdoc:Q08 dct:identifier "Q08" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Advertiser → Product → itinerary stops and guide language | Criteria: A one-day product starting in Ulaanbaatar must include Turtle Rock, Aryabal and an explicitly English-speaking guide. Flag additional stops outside D. | Permitted: Product list with provider, included stops and guide-language evidence, or no evidenced match. | Unsupported: The language of the advertisement cannot establish guide language. | Missing/conflict: List evidenced products only; missing language leaves a product unqualified."@en .
+kgdoc:Q09 dct:identifier "Q09" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Advertiser → evidenced LegalEntity ← RegistryRecord | Criteria: Require a source identifying the specific TIC advertiser by a unique official identifier, and a matching authoritative registry entry. Keep ambiguous or contradictory matches separate. | Permitted: One of verified match / unresolved identity / conflicting evidence, with official evidence reference when available. | Unsupported: No legal-operator link from a phone, email domain, brand, or registration alone. No operating claim. | Missing/conflict: Return unresolved identity or conflicting evidence and cite the search and candidates."@en .
+kgdoc:Q10 dct:identifier "Q10" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Lodging → guest amenity → category and access; Point → Distance | Criteria: Inside D, at most 5,000 straight-line metres from the CQ01 origin. Require explicit guest toilet provision; attach seasonal status independently. | Permitted: Qualifying facilities with distance, toilet-access evidence and seasonal status; unknown toilet provision is not a match. | Unsupported: No public toilet or year-round availability inferred from an amenity. | Missing/conflict: Unranked or unqualified candidates if origin, venue point or amenity conditions are missing."@en .
+kgdoc:Q11 dct:identifier "Q11" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: FoodVenue → Point → Distance; attributed hours or state | Criteria: Inside D and 5,000 metres, rank up to three documented venues from CQ01; return the stated operating status or explicit unknown. | Permitted: Up to three venues ranked by straight-line distance, with provider-stated operating status or unknown. | Unsupported: Restaurant listing is insufficient to infer current opening or public access. | Missing/conflict: Retain venue names and source-stated hours independently; withhold final rank without origin/coverage."@en .
+kgdoc:Q12 dct:identifier "Q12" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Coverage → requested Category and D; Facility → access, state, point | Criteria: Choose the nearest documented operating facility in the requested category from CQ01. Test fuel, groceries/water, repair, clinic, pharmacy and public toilet separately. Require public access for the last category. | Permitted: Nearest evidenced facility and straight-line distance, or no documented match with search coverage stated. | Unsupported: No cross-category fallback, planned site or guest-only toilet as public. | Missing/conflict: State missing origin or coverage. Report no documented match only within an evidenced search."@en .
+kgdoc:Q13 dct:identifier "Q13" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Advertiser → Offer → named Activity and stated season | Criteria: Select Terelj Lodge offers available in the retained sources by the cutoff. Exclude horse and camel riding by controlled category. Retain qualifications and provider attribution. | Permitted: Activity categories linked to provider offers and stated season, with no assertion of same-day operation. | Unsupported: No independent permission, all-year operation or actual participation. | Missing/conflict: No documented non-riding offer in the searched collection, or explicit season unknown."@en .
+kgdoc:Q14 dct:identifier "Q14" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Offer → horseback Activity; stated policy; performance site → D | Criteria: Require an explicit beginner policy on the same horse-riding offer and evidence locating the riding site itself inside D. | Permitted: Provider offers with a source explicitly stating beginner acceptance, or unknown/no evidenced match. | Unsupported: No safety certification and no site location inferred from the office address. | Missing/conflict: Beginner policy with unverified site yields a candidate, with missing geography named."@en .
+kgdoc:Q15 dct:identifier "Q15" ; dct:type "Query-time answer rule"@en ; dct:description "Inputs: Notice → Lodging; boundary Statements → Interval; AnswerAssessment → date and cutoff | Criteria: Evaluate provider-attributed notices known by 2026-11-19 on travel date 2026-12-05. Intersect the half-open interval [start, end) with the query date. Preserve conflicting applicable notices. | Permitted: Provider-stated open / closed / conditional / unknown / conflicting status, validity interval and source. | Unsupported: No live inventory and no open status inferred at the end of a closure. | Missing/conflict: Unknown outside evidenced validity or before knowledge date; conflicting for incompatible applicable notices."@en .
+kgdoc:V01 dct:identifier "V01" ; dct:type "Validation"@en ; dct:description "Inputs: Individual or qualified subject / predicate / object | Criteria: Match the allowed domain, range, datatype or named value using explicit type declarations and subclass hierarchy. | Permitted: Type and direction check | Unsupported: Report a validation error. Never create a type to repair an edge. | Missing/conflict: Flag the failing condition."@en .
+kgdoc:V02 dct:identifier "V02" ; dct:type "Validation"@en ; dct:description "Inputs: Claim, evidence, document, source | Criteria: A factual proposition has a located evidence record, original inspection date and source document. For internal calculations follow each input to an external source. | Permitted: Evidence trace check | Unsupported: Report broken evidence and suppress the positive answer. | Missing/conflict: Flag the failing condition."@en .
+kgdoc:V03 dct:identifier "V03" ; dct:type "Validation"@en ; dct:description "Inputs: R064–R067 and R048 | Criteria: Require an allowed value for the dimension. Field assessments identify the subject and missing field. Keep source basis separate. | Permitted: State dimensions check | Unsupported: Report a dimension error; no default for blanks. | Missing/conflict: Flag the failing condition."@en .
+kgdoc:V04 dct:identifier "V04" ; dct:type "Validation"@en ; dct:description "Inputs: Coordinates, units, dates | Criteria: Angular coordinates in range. Source CRS and point role must support spatial use. An interval with explicit start/end requires start < end. | Permitted: Spatial and interval validity check | Unsupported: Flag invalid value; withhold dependent rankings or date answer. | Missing/conflict: Flag the failing condition."@en .
+kgdoc:V05 dct:identifier "V05" ; dct:type "Validation"@en ; dct:description "Inputs: Question, rule, inputs, time and outcome | Criteria: Preserve rule, request, reason, query cutoff and trace to claims or documented search. Dated decisions also carry the travel date. | Permitted: Traceable answer check | Unsupported: Suppress an untraceable sourced conclusion. | Missing/conflict: Flag the failing condition."@en .
+kgdoc:V06 dct:identifier "V06" ; dct:type "Validation"@en ; dct:description "Inputs: Advertiser, official ID, legal-entity record | Criteria: The same uniquely evidenced identifier links this advertiser and this record. Type conformance alone is insufficient. | Permitted: Legal evidence bridge check | Unsupported: Record unresolved or competing identity; no negative registration claim. | Missing/conflict: Flag the failing condition."@en .

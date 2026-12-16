@@ -1,0 +1,18 @@
+﻿dataset,source field,target in the teleontology,scope and conversion
+claims.csv,CLM_ID,upstream/CLM-ID,"Retain the original source claim. See statement_index.csv for strict projections, which may be more specific than the original row."
+claims.csv,raw_value; original_normalized; clean_value,Tabular source and working values,Raw and original-normalised values are preserved. Each clean value cites its rule and remains qualified by source_status and conditions.
+claims.csv,EVD_ID; evidence_node,type/C026 Evidence,Every selected row joins to a located evidence record.
+claims.csv,checked_at,relation/R049 checkedAt,"Original inspection date, parsed as xsd:date in RDF."
+claims.csv,locator,relation/R054 sourceLocator,"Source-specific page, line or field location."
+claims.csv,source_url,relation/R063 evidenceURL,Use xsd:anyURI for an HTTP(S) source. A local calculation locator remains in the original row.
+claims.csv,DOC_ID; SRC_ID,relation/R068 → type/C090 → relation/R069 → type/C091,An internal DOC-028 calculation has no external publisher; CALC_ID and input_CLMs provide its origins.
+claims.csv,latitude; longitude,relation/R003; relation/R004,Two xsd:decimal values on the same documented point. Notation conversion does not verify datum or change point role.
+claims.csv,CALC_ID; clean_value; clean_unit,type/C027; relation/R010; relation/R011; relation/R009,"For three internal distances, retain both input claims, their coordinate components and the original straight-line method."
+claims.csv,selection; conditions; source_status,Source context,A contextual-use record remains subject to its original restrictions. No new evidence status follows from cleaning.
+claims.csv,source_claim,Original source-attributed claim wording,English rendering from the original Phase2 extraction where available; the original Mongolian wording remains in provenance.
+claims.csv,alignment_scope; domain_properties_in_rdf,RDF projection coverage,For 43 rows the list enumerates materialised domain predicates. For 48 rows this list is empty; evidence metadata and the tabular value are still aligned.
+lexical_terms.csv,TERM ID; source_form; lookup_key,Source form and search key,Source occurrence retains its original spelling. NFC and case-folding serve only lookup.
+lexical_terms.csv,concept_id; skos_concept_iri,"concept/Cnnn, skos:Concept",All 26 retained source terms point to a declared lexical concept. Translation candidates remain marked.
+statement_index.csv,statement_iri; subject_iri; relation_id; object_value,type/C025; R044; R045; R046,One row per actual qualified proposition in the supplied aligned RDF. The evidence and basis remain attached in the graph. Language tags and datatypes are authoritative in Turtle.
+statement_index.csv,qualification; CLM_ID; EVD_ID,R047 + raw source context,Always use the qualifier and original source chain when interpreting a proposition.
+query_examples.ttl,up:AnswerXX,type/C089 AnswerAssessment,Five derived answers held separately from the evidence. Travel day and information cutoff have different roles.

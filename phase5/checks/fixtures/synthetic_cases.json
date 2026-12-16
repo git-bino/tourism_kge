@@ -1,0 +1,1698 @@
+{
+  "CQ01a": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    }
+  },
+  "CQ01b": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@Marker",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    }
+  },
+  "CQ02a": {
+    "r": {
+      "type": "Route",
+      "hasLeg": [
+        "@l1",
+        "@l2"
+      ]
+    },
+    "l1": {
+      "type": "Segment",
+      "sequence": 1,
+      "origin": "@a",
+      "destination": "@b",
+      "mode": "@Walking",
+      "state": "@Operational"
+    },
+    "l2": {
+      "type": "Segment",
+      "sequence": 2,
+      "origin": "@b",
+      "destination": "@c",
+      "mode": "@Walking",
+      "state": "@Operational"
+    },
+    "a": {
+      "type": "Place"
+    },
+    "b": {
+      "type": "Place"
+    },
+    "c": {
+      "type": "Place"
+    }
+  },
+  "CQ02b": {
+    "r": {
+      "type": "Route",
+      "hasLeg": [
+        "@l1",
+        "@l2"
+      ]
+    },
+    "l1": {
+      "type": "Segment",
+      "sequence": 1,
+      "origin": "@a",
+      "destination": "@b",
+      "mode": "@Walking",
+      "state": "@Operational"
+    },
+    "l2": {
+      "type": "Segment",
+      "sequence": 2,
+      "origin": "@b",
+      "destination": "@c",
+      "mode": "@Walking",
+      "state": "@Planned"
+    },
+    "a": {
+      "type": "Place"
+    },
+    "b": {
+      "type": "Place"
+    },
+    "c": {
+      "type": "Place"
+    }
+  },
+  "CQ03a": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Attraction",
+      "hasPoint": "@p1"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "v2": {
+      "type": "Attraction",
+      "hasPoint": "@p2"
+    },
+    "p2": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m2": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p2",
+      "distanceMethod": "@Straight",
+      "magnitude": 400,
+      "unit": "m"
+    },
+    "v3": {
+      "type": "Attraction",
+      "hasPoint": "@p3"
+    },
+    "p3": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m3": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p3",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    },
+    "v4": {
+      "type": "Attraction",
+      "hasPoint": "@p4"
+    },
+    "p4": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m4": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p4",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    }
+  },
+  "CQ03b": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@RestPoint",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Attraction",
+      "hasPoint": "@p1"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "v2": {
+      "type": "Attraction",
+      "hasPoint": "@p2"
+    },
+    "p2": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m2": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p2",
+      "distanceMethod": "@Straight",
+      "magnitude": 400,
+      "unit": "m"
+    },
+    "v3": {
+      "type": "Attraction",
+      "hasPoint": "@p3"
+    },
+    "p3": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m3": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p3",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    },
+    "v4": {
+      "type": "Attraction",
+      "hasPoint": "@p4"
+    },
+    "p4": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m4": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p4",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    }
+  },
+  "CQ04a": {
+    "r": {
+      "type": "Route",
+      "hasLeg": [
+        "@l1",
+        "@l2"
+      ]
+    },
+    "l1": {
+      "type": "Segment",
+      "sequence": 1,
+      "origin": "@a",
+      "destination": "@b",
+      "mode": "@Motor",
+      "state": "@Operational"
+    },
+    "l2": {
+      "type": "Segment",
+      "sequence": 2,
+      "origin": "@b",
+      "destination": "@c",
+      "mode": "@Motor",
+      "state": "@Operational"
+    },
+    "a": {
+      "type": "Place"
+    },
+    "b": {
+      "type": "Place"
+    },
+    "c": {
+      "type": "Place"
+    }
+  },
+  "CQ04b": {
+    "r": {
+      "type": "Route",
+      "hasLeg": [
+        "@l1",
+        "@l2"
+      ]
+    },
+    "l1": {
+      "type": "Segment",
+      "sequence": 1,
+      "origin": "@a",
+      "destination": "@b",
+      "mode": "@Cycling",
+      "state": "@Operational"
+    },
+    "l2": {
+      "type": "Segment",
+      "sequence": 2,
+      "origin": "@b",
+      "destination": "@c",
+      "mode": "@Motor",
+      "state": "@Operational"
+    },
+    "a": {
+      "type": "Place"
+    },
+    "b": {
+      "type": "Place"
+    },
+    "c": {
+      "type": "Place"
+    }
+  },
+  "CQ05a": {
+    "s": {
+      "type": "BusService",
+      "identifier": "synthetic-X",
+      "serviceVersion": "summer",
+      "calendar": "@cal",
+      "boardsAt": "@board",
+      "alightsAt": "@alight",
+      "direction": "outbound"
+    },
+    "board": {
+      "type": "Stop",
+      "stopSide": "test boarding side"
+    },
+    "alight": {
+      "type": "Stop",
+      "stopSide": "test alighting side"
+    },
+    "cal": {
+      "type": "Calendar",
+      "serviceDate": "2026-07-15"
+    }
+  },
+  "CQ05b": {
+    "s": {
+      "type": "BusService",
+      "identifier": "synthetic-X",
+      "serviceVersion": "summer",
+      "calendar": "@cal",
+      "boardsAt": "@board",
+      "alightsAt": "@alight",
+      "direction": "outbound"
+    },
+    "board": {
+      "type": "Stop",
+      "stopSide": "test boarding side"
+    },
+    "alight": {
+      "type": "Stop",
+      "stopSide": "test alighting side"
+    },
+    "cal": {
+      "type": "Calendar",
+      "serviceDate": "2026-07-16"
+    }
+  },
+  "CQ06a": {
+    "s": {
+      "type": "BusService",
+      "identifier": "synthetic-X",
+      "serviceVersion": "summer",
+      "calendar": "@cal",
+      "boardsAt": "@alight",
+      "alightsAt": "@board",
+      "direction": "return"
+    },
+    "board": {
+      "type": "Stop",
+      "stopSide": "test boarding side"
+    },
+    "alight": {
+      "type": "Stop",
+      "stopSide": "test alighting side"
+    },
+    "cal": {
+      "type": "Calendar",
+      "serviceDate": "2026-07-15"
+    },
+    "d1": {
+      "type": "Departure",
+      "onService": "@s",
+      "boardsAt": "@alight",
+      "direction": "return",
+      "timezone": "Asia/Ulaanbaatar",
+      "departureTime": "16:15:00"
+    },
+    "d2": {
+      "type": "Departure",
+      "onService": "@s",
+      "boardsAt": "@alight",
+      "direction": "return",
+      "timezone": "Asia/Ulaanbaatar",
+      "departureTime": "18:30:00"
+    }
+  },
+  "CQ06b": {
+    "s": {
+      "type": "BusService",
+      "identifier": "synthetic-X",
+      "serviceVersion": "summer",
+      "calendar": "@cal",
+      "boardsAt": "@alight",
+      "alightsAt": "@board",
+      "direction": "return"
+    },
+    "board": {
+      "type": "Stop",
+      "stopSide": "test boarding side"
+    },
+    "alight": {
+      "type": "Stop",
+      "stopSide": "test alighting side"
+    },
+    "cal": {
+      "type": "Calendar",
+      "serviceDate": "2026-07-16"
+    },
+    "d1": {
+      "type": "Departure",
+      "onService": "@s",
+      "boardsAt": "@alight",
+      "direction": "return",
+      "timezone": "Asia/Ulaanbaatar",
+      "departureTime": "16:15:00"
+    },
+    "d2": {
+      "type": "Departure",
+      "onService": "@s",
+      "boardsAt": "@alight",
+      "direction": "return",
+      "timezone": "Asia/Ulaanbaatar",
+      "departureTime": "18:30:00"
+    }
+  },
+  "CQ07a": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer"
+    },
+    "offer": {
+      "type": "Offer",
+      "state": "@Advertised",
+      "origin": "@city",
+      "destination": "@hotel",
+      "offerCategory": "@PrivateTransfer",
+      "contact": "test reference"
+    },
+    "city": {
+      "type": "Place"
+    },
+    "hotel": {
+      "type": "Lodging"
+    },
+    "airport": {
+      "type": "Place"
+    }
+  },
+  "CQ07b": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer"
+    },
+    "offer": {
+      "type": "Offer",
+      "state": "@Advertised",
+      "origin": "@airport",
+      "destination": "@hotel",
+      "offerCategory": "@PrivateTransfer",
+      "contact": "test reference"
+    },
+    "city": {
+      "type": "Place"
+    },
+    "hotel": {
+      "type": "Lodging"
+    },
+    "airport": {
+      "type": "Place"
+    }
+  },
+  "CQ08a": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer"
+    },
+    "offer": {
+      "type": "Product",
+      "state": "@Advertised",
+      "origin": "@city",
+      "durationDays": 1,
+      "includesPlace": [
+        "@rock",
+        "@temple",
+        "@external"
+      ],
+      "guideLanguage": "en"
+    },
+    "city": {
+      "type": "Place"
+    },
+    "rock": {
+      "type": "Attraction"
+    },
+    "temple": {
+      "type": "Attraction"
+    },
+    "external": {
+      "type": "Place"
+    }
+  },
+  "CQ08b": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer"
+    },
+    "offer": {
+      "type": "Product",
+      "state": "@Advertised",
+      "origin": "@city",
+      "durationDays": 1,
+      "includesPlace": [
+        "@rock",
+        "@temple",
+        "@external"
+      ]
+    },
+    "city": {
+      "type": "Place"
+    },
+    "rock": {
+      "type": "Attraction"
+    },
+    "temple": {
+      "type": "Attraction"
+    },
+    "external": {
+      "type": "Place"
+    }
+  },
+  "CQ09a": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer",
+      "legalOperator": "@company",
+      "usesBrand": "@brand"
+    },
+    "offer": {
+      "type": "Product",
+      "state": "@Advertised",
+      "listedOn": "@platform"
+    },
+    "company": {
+      "type": "LegalEntity",
+      "identifier": "TEST-01"
+    },
+    "reg": {
+      "type": "RegistryRecord",
+      "recordsEntity": "@company",
+      "identifier": "TEST-01"
+    },
+    "platform": {
+      "type": "Platform"
+    },
+    "brand": {
+      "type": "Brand"
+    }
+  },
+  "CQ09b": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer",
+      "usesBrand": "@brand"
+    },
+    "offer": {
+      "type": "Product",
+      "state": "@Advertised",
+      "listedOn": "@platform"
+    },
+    "company": {
+      "type": "LegalEntity",
+      "identifier": "TEST-01"
+    },
+    "reg": {
+      "type": "RegistryRecord",
+      "recordsEntity": "@company",
+      "identifier": "TEST-01"
+    },
+    "platform": {
+      "type": "Platform"
+    },
+    "brand": {
+      "type": "Brand"
+    }
+  },
+  "CQ10a": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Lodging",
+      "hasPoint": "@p1",
+      "hasAmenity": "@t"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "t": {
+      "type": "Facility",
+      "category": "@Toilet",
+      "access": "@GuestOnly"
+    }
+  },
+  "CQ10b": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Lodging",
+      "hasPoint": "@p1",
+      "hasAmenity": "@t"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "t": {
+      "type": "Facility",
+      "access": "@GuestOnly"
+    }
+  },
+  "CQ11a": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "FoodVenue",
+      "hasPoint": "@p1",
+      "state": "@Unknown"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "v2": {
+      "type": "FoodVenue",
+      "hasPoint": "@p2"
+    },
+    "p2": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m2": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p2",
+      "distanceMethod": "@Straight",
+      "magnitude": 400,
+      "unit": "m"
+    },
+    "v3": {
+      "type": "FoodVenue",
+      "hasPoint": "@p3"
+    },
+    "p3": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m3": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p3",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    },
+    "v4": {
+      "type": "FoodVenue",
+      "hasPoint": "@p4"
+    },
+    "p4": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m4": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p4",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    },
+    "v5": {
+      "type": "FoodVenue",
+      "hasPoint": "@p5"
+    },
+    "p5": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m5": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p5",
+      "distanceMethod": "@Straight",
+      "magnitude": 5500,
+      "unit": "m"
+    }
+  },
+  "CQ11b": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@Marker",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "FoodVenue",
+      "hasPoint": "@p1",
+      "state": "@Unknown"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "v2": {
+      "type": "FoodVenue",
+      "hasPoint": "@p2"
+    },
+    "p2": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m2": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p2",
+      "distanceMethod": "@Straight",
+      "magnitude": 400,
+      "unit": "m"
+    },
+    "v3": {
+      "type": "FoodVenue",
+      "hasPoint": "@p3"
+    },
+    "p3": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m3": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p3",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    },
+    "v4": {
+      "type": "FoodVenue",
+      "hasPoint": "@p4"
+    },
+    "p4": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m4": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p4",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    },
+    "v5": {
+      "type": "FoodVenue",
+      "hasPoint": "@p5"
+    },
+    "p5": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m5": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p5",
+      "distanceMethod": "@Straight",
+      "magnitude": 5500,
+      "unit": "m"
+    }
+  },
+  "CQ12a": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Fuel",
+      "state": "@Operational"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Fuel",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12b": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Fuel",
+      "state": "@Planned"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Fuel",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ13a": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer"
+    },
+    "offer": {
+      "type": "Offer",
+      "state": "@Advertised",
+      "offersActivity": [
+        "@archery",
+        "@HorseRiding",
+        "@CamelRiding"
+      ],
+      "seasonText": "by arrangement"
+    },
+    "archery": {
+      "type": "Activity",
+      "sourceName": "archery"
+    }
+  },
+  "CQ13b": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer"
+    },
+    "offer": {
+      "type": "Offer",
+      "state": "@Advertised",
+      "offersActivity": [
+        "@HorseRiding",
+        "@CamelRiding"
+      ],
+      "seasonText": "by arrangement"
+    },
+    "archery": {
+      "type": "Activity",
+      "sourceName": "archery"
+    }
+  },
+  "CQ14a": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer"
+    },
+    "offer": {
+      "type": "Offer",
+      "state": "@Advertised",
+      "offersActivity": "@HorseRiding",
+      "access": "@Beginner",
+      "atPlace": "@ridingSite"
+    },
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "ridingSite": {
+      "type": "Place",
+      "hasPoint": "@p"
+    }
+  },
+  "CQ14b": {
+    "agent": {
+      "type": "Advertiser",
+      "advertises": "@offer"
+    },
+    "offer": {
+      "type": "Offer",
+      "state": "@Advertised",
+      "offersActivity": "@HorseRiding",
+      "access": "@Beginner",
+      "atPlace": "@ridingSite"
+    },
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "ridingSite": {
+      "type": "Place",
+      "hasPoint": "@p"
+    }
+  },
+  "CQ15a": {
+    "lodge": {
+      "type": "Lodging"
+    },
+    "n": {
+      "type": "Notice",
+      "describes": "@lodge",
+      "state": "@Closed",
+      "validDuring": "@i"
+    },
+    "i": {
+      "type": "Interval",
+      "validFrom": "2026-10-17",
+      "validUntil": "2027-04-20"
+    },
+    "e": {
+      "type": "Evidence",
+      "checkedAt": "2026-11-19",
+      "sourceLocator": "Synthetic notice / paragraph 1"
+    },
+    "claim": {
+      "type": "Statement",
+      "subject": "@n",
+      "predicate": "@state",
+      "object": "@Closed",
+      "basis": "@SourceStated",
+      "supportedBy": "@e"
+    }
+  },
+  "CQ15b": {
+    "lodge": {
+      "type": "Lodging"
+    },
+    "n": {
+      "type": "Notice",
+      "describes": "@lodge",
+      "state": "@Closed",
+      "validDuring": "@i"
+    },
+    "i": {
+      "type": "Interval",
+      "validFrom": "2026-10-17",
+      "validUntil": "2027-04-20"
+    },
+    "e": {
+      "type": "Evidence",
+      "checkedAt": "2026-11-20",
+      "sourceLocator": "Synthetic notice / paragraph 1"
+    },
+    "claim": {
+      "type": "Statement",
+      "subject": "@n",
+      "predicate": "@state",
+      "object": "@Closed",
+      "basis": "@SourceStated",
+      "supportedBy": "@e"
+    }
+  },
+  "CQ12-Fuel": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Fuel",
+      "state": "@Operational"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Fuel",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-GroceryWater": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@GroceryWater",
+      "state": "@Operational"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@GroceryWater",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-Repair": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Repair",
+      "state": "@Operational"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Repair",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-Clinic": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Clinic",
+      "state": "@Operational"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Clinic",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-Pharmacy": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Pharmacy",
+      "state": "@Operational"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Pharmacy",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-Toilet": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Toilet",
+      "state": "@Operational",
+      "access": "@Public"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Toilet",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-private": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Toilet",
+      "state": "@Operational",
+      "access": "@GuestOnly"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Toilet",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-mixed-clinic": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Fuel",
+      "state": "@Operational"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "v2": {
+      "type": "Facility",
+      "hasPoint": "@p2",
+      "category": "@Clinic",
+      "state": "@Operational"
+    },
+    "p2": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m2": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p2",
+      "distanceMethod": "@Straight",
+      "magnitude": 400,
+      "unit": "m"
+    },
+    "v3": {
+      "type": "Facility",
+      "hasPoint": "@p3",
+      "category": "@Clinic",
+      "state": "@Operational"
+    },
+    "p3": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m3": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p3",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Clinic",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-mixed-toilet": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Toilet",
+      "state": "@Operational",
+      "access": "@GuestOnly"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "v2": {
+      "type": "Facility",
+      "hasPoint": "@p2",
+      "category": "@Toilet",
+      "access": "@Public",
+      "state": "@Planned"
+    },
+    "p2": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m2": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p2",
+      "distanceMethod": "@Straight",
+      "magnitude": 400,
+      "unit": "m"
+    },
+    "v3": {
+      "type": "Facility",
+      "hasPoint": "@p3",
+      "category": "@Toilet",
+      "access": "@Public",
+      "state": "@Operational"
+    },
+    "p3": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m3": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p3",
+      "distanceMethod": "@Straight",
+      "magnitude": 700,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "searchedCategory": "@Toilet",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ12-unspecified": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Facility",
+      "hasPoint": "@p1",
+      "category": "@Fuel",
+      "state": "@Operational"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 200,
+      "unit": "m"
+    },
+    "scope": {
+      "type": "Coverage",
+      "searchExtent": "@D",
+      "coverageNote": "Synthetic enumerated set"
+    }
+  },
+  "CQ10-radius": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Lodging",
+      "hasPoint": "@p1",
+      "hasAmenity": "@t"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 5000,
+      "unit": "m"
+    },
+    "t": {
+      "type": "Facility",
+      "category": "@Toilet",
+      "access": "@GuestOnly"
+    }
+  },
+  "CQ10-outside": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Lodging",
+      "hasPoint": "@p1",
+      "hasAmenity": "@t"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@Straight",
+      "magnitude": 5001,
+      "unit": "m"
+    },
+    "t": {
+      "type": "Facility",
+      "category": "@Toilet",
+      "access": "@GuestOnly"
+    }
+  },
+  "CQ03-metric": {
+    "p": {
+      "type": "Point",
+      "pointRole": "@VisitorAccess",
+      "latitude": "47.91",
+      "longitude": "107.42",
+      "datum": "WGS84",
+      "inside": "@D"
+    },
+    "D": {
+      "type": "Region"
+    },
+    "v1": {
+      "type": "Attraction",
+      "hasPoint": "@p1"
+    },
+    "p1": {
+      "type": "Point",
+      "inside": "@D",
+      "datum": "WGS84"
+    },
+    "m1": {
+      "type": "Distance",
+      "fromPoint": "@p",
+      "toPoint": "@p1",
+      "distanceMethod": "@RoadLength",
+      "magnitude": 200,
+      "unit": "m"
+    }
+  },
+  "CQ15-end": {
+    "lodge": {
+      "type": "Lodging"
+    },
+    "n": {
+      "type": "Notice",
+      "describes": "@lodge",
+      "state": "@Closed",
+      "validDuring": "@i"
+    },
+    "i": {
+      "type": "Interval",
+      "validFrom": "2026-10-17",
+      "validUntil": "2026-12-05"
+    },
+    "e": {
+      "type": "Evidence",
+      "checkedAt": "2026-11-19",
+      "sourceLocator": "Synthetic notice / paragraph 1"
+    },
+    "claim": {
+      "type": "Statement",
+      "subject": "@n",
+      "predicate": "@state",
+      "object": "@Closed",
+      "basis": "@SourceStated",
+      "supportedBy": "@e"
+    }
+  }
+}
