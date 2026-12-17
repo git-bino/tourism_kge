@@ -126,7 +126,7 @@ B. Ganbayar & Data Scientist & Researched the project data, corrected and improv
 S. Bolor-Erdene & Project Manager & Reviewed the research, handled research approvals and clarified open issues. She is the designated sole submitter.\\\bottomrule
 \end{tabularx}
 
-These entries describe the scope of the members' work as reported by B. Ganbayar. Release-wide approval of this edition is pending. AI assistance included implementing the mappings, queries and test fixtures, running technical checks, exporting the graph and drafting this report. The Revision History records the members' work across the five phases.
+These entries describe the scope of the members' work as reported by B. Ganbayar. AI assistance included implementing the mappings, queries and test fixtures, running technical checks, exporting the graph and drafting this report. One earlier joint review is documented in \file{phase5/provenance/review_cases.csv}, RC03. Both authors compared the Turtle Rock map marker with the planned rest point. S. Bolor-Erdene decided to keep CQ01 partial because neither record identifies a visitor entrance.
 
 \subsection{Audit correction F06}
 Eight queries (CQ01--04, CQ10--12 and CQ14) could previously return a gap even after sufficient evidence was supplied. The repaired queries read qualified statements at the cutoff and evaluate role, datum, route continuity, service category, access, site or radius as applicable. Fifty regression tests exercise both qualifying evidence and counterexamples. On the real graph, the same evidence gaps remain visible.
@@ -179,11 +179,11 @@ Purpose and collection & Versioned Phase1 and Phase2 packages contain the questi
 Language & Concept and term IDs, observed spelling, lookup form, candidate Mongolian/English labels, local sense, selection status, source document and locator. See \file{phase5/aligned/lexical_terms.csv} and the Phase3 package.\\
 Knowledge & The model records class and property IRIs, term labels, property direction and shapes. The Concepts, Relations and Rules registers describe meaning, endpoints, exceptions and linked CQs. Scope and example identifiers use the stable project namespace.\\
 Data and provenance & Stable CLM, EVD, DOC and SRC identifiers preserve source attribution. Source and statement mappings record the raw value, typed projection, language, datatype, units, conditions, verification date and locator. Calculated observations identify their inputs.\\
-Final KG & UTF-8 Turtle, media type \file{text/turtle}, release 1.2. The graph is exported from four versioned inputs. Its SHA-256 is in the catalogue and checksum manifest. RDF identifiers remain stable independently of the eventual download URL.\\
-Evaluation and report & The CSV register contains test identifier, inputs, expected and observed outputs, result and limitations. Query outputs also state travel day and evidence cutoff. The English PDF and editable LaTeX source share release 1.2.\\\bottomrule
+Final KG & UTF-8 Turtle, media type \file{text/turtle}, release 1.2. The graph is exported from four versioned inputs. Its SHA-256 is in the catalogue and checksum manifest. RDF identifiers remain stable independently of the download URL.\\
+Evaluation and report & The CSV register contains test identifier, inputs, expected and observed outputs, result and limitations. Query outputs also state travel day and evidence cutoff. The English PDF and editable LaTeX source share report version 1.2.1.\\\bottomrule
 \end{tabularx}
 
-\textbf{Distribution.} The project repository is \url{https://github.com/git-bino/tourism_kge}. It was accessible without signing in on 16 December 2026. The distribution prepared for this repository includes the report, final graph, versioned phase outputs, source registers, metadata, code and test results. Third-party resources retain their individual attribution and terms. Where copying a full source was restricted or access failed, the distribution includes the retained record and source locator.
+\textbf{Distribution.} The project repository is \url{https://github.com/git-bino/tourism_kge}. The public v1.2 snapshot (commit \file{d86d396}) includes the report, final graph, versioned phase outputs, source registers, metadata, code and test results. These files were uploaded on 16 December 2026. This report revision records their verification on 17 December. Third-party resources retain their individual attribution and terms. Where copying a full source was restricted or access failed, the distribution includes the retained record and source locator.
 \basis{\file{phase5/documentation/data_dictionary.md}, \file{phase5/provenance/source_register.csv} and \file{phase5/provenance/documents.csv}.}
 
 \clearpage
@@ -197,10 +197,10 @@ Route and bus service & Obtain operational walking and motor legs, directional b
 Operator and riding site & Identify the advertiser through a source carrying the official business identifier and obtain evidence of the riding site in D. Affects CQ09 and CQ14.\\
 Language and source updates & Complete term-level review and direct comparison against a versioned UKC sense source. Preserve the original cutoff and version new observations separately.\\
 Schedule & Historical reports document phase milestones. A dated baseline schedule was unavailable, so schedule adherence cannot be measured.\\
-Publication and submission & The public repository at \url{https://github.com/git-bino/tourism_kge} was empty when checked on 16 December 2026. Upload the release files and verify that the report, graph and supporting resources can be downloaded without signing in. S. Bolor-Erdene, Project Manager, is the sole designated submitter of the PDF and final KG.\\\bottomrule
+Publication and submission & On 17 December 2026 the v1.2 report, graph and supporting folders were visible on the public \file{main} branch. The local verification passed all 114 checks, and all 15 query outputs matched the four-input baseline. The course submission pairs report v1.2.1 with graph v1.2. S. Bolor-Erdene is the sole designated submitter.\\\bottomrule
 \end{tabularx}
 
-\textbf{Handoff.} The v1.2 graph preserves the v1.1 baseline. A new travel observation should retain its raw source, locator and inspection date, acquire a mapping decision, and pass the checks before the affected questions are rerun. The present evidence supports a bounded Ulaanbaatar--Terelj pilot. Release-wide human sign-off and submission remain pending.
+\textbf{Handoff.} The v1.2 graph preserves the v1.1 baseline. A new travel observation should retain its raw source, locator and inspection date, acquire a mapping decision, and pass the checks before the affected questions are rerun. The present evidence supports a bounded Ulaanbaatar--Terelj pilot. The technical verification is complete. Final approval and course submission are the Project Manager's responsibility.
 \basis{\file{phase5/provenance/02_data_needs.csv}, \file{phase5/registers/Issues.csv} and the versioned phase reports in \file{phases/}.}
 
 \clearpage\appendix

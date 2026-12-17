@@ -1,6 +1,6 @@
 # Tourism Knowledge Graph
 
-**Version 1.2 · 16 December 2026 · Draft for project-manager review**
+**Report 1.2.1 · Graph 1.2 · 17 December 2026**
 
 Project repository: [https://github.com/git-bino/tourism_kge](https://github.com/git-bino/tourism_kge).
 
@@ -8,10 +8,10 @@ The Ulaanbaatar–Gorkhi-Terelj tourism pilot connects bilingual terminology, a 
 
 ## Course submission
 
-1. `Tourism_KGE_Project_Report_v1_2.pdf` is the English report, including all twelve Producer sections, the Revision History, both authors’ contributions, metadata and evaluation.
+1. `Tourism_KGE_Project_Report_v1_2_1.pdf` is the English report, including all twelve Producer sections, the Revision History, both authors’ contributions, metadata and evaluation.
 2. `Tourism_KGE_Final_KG_v1_2.ttl` is the standalone final graph. Load it once as Turtle into an RDF viewer with inference disabled to reproduce the reported direct counts. Its 9,660 triples include 82 qualified statements. It uses the N-Triples subset of Turtle to preserve source literal datatypes. No separate import is required.
 
-S. Bolor-Erdene, Project Manager, is the designated submitter. The two submission files are listed above. The versioned inputs, supporting resources and checks are listed below.
+S. Bolor-Erdene, Project Manager, is the designated submitter. Report 1.2.1 records public availability of the v1.2 release and the repeated technical checks. The previous report remains available as project history. The versioned inputs, supporting resources and checks are listed below.
 
 ## Resources
 

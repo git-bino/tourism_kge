@@ -1,9 +1,9 @@
 {
   "title": "Tourism Knowledge Graph: Ulaanbaatar–Gorkhi-Terelj",
-  "version": "1.2",
-  "release_prepared": "2026-12-16",
-  "status": "Draft for project-manager review",
-  "publisher_status": "Public repository accessible without signing in. It was empty at the 2026-12-16 check.",
+  "version": "1.2.1",
+  "release_prepared": "2026-12-17",
+  "status": "Technical verification complete. The Project Manager is responsible for final approval and course submission.",
+  "publisher_status": "The public v1.2 distribution was verified on 2026-12-17 on main at commit d86d396b51888cf772f9794755a08a74938e1ad6. Report 1.2.1 documents the verification. The graph is version 1.2.",
   "public_repository_url": "https://github.com/git-bino/tourism_kge",
   "contributors": [
     {
@@ -244,22 +244,22 @@
     {
       "id": "P01",
       "title": "English project report",
-      "version": "1.2",
+      "version": "1.2.1",
       "family": "report",
       "format": "application/pdf",
-      "path": "Tourism_KGE_Project_Report_v1_2.pdf",
+      "path": "Tourism_KGE_Project_Report_v1_2_1.pdf",
       "description": "Full Producer project report, §9, evaluation, metadata, revision history and open issues.",
       "origin": "Phase1–5 records and repeatable evaluation of this distribution"
     },
     {
       "id": "P02",
       "title": "Editable report sources",
-      "version": "1.2",
+      "version": "1.2.1",
       "family": "report",
       "format": "directory",
       "path": "report_source/",
       "description": "XeLaTeX main document, section sources and artwork.",
-      "origin": "Project report v1.2"
+      "origin": "Project report v1.2.1"
     },
     {
       "id": "D06",
