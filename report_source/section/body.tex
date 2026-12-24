@@ -24,7 +24,8 @@ The iTelos Producer workflow starts with a question and its acceptance condition
 2. Information & Source, document, claim and evidence registers, access and reuse records, calculations and coverage gaps.\\
 3. Language & Bilingual senses and directed properties, source spellings, filtering decisions and comparisons with external terminology.\\
 4. Knowledge & A question-led ontology, SHACL constraints, stable identifiers, aligned evidence and qualified statements.\\
-5. Data & Entity resolution, explicit field mapping, a standalone RDF graph, 15 executed answers and a validation register.\\\bottomrule
+5. Data & Entity resolution, explicit field mapping, a standalone RDF graph, 15 executed answers and a validation register.\\
+6. Evaluation & Coverage, reference comparison, connectivity and evidence sufficiency for the 15 questions.\\\bottomrule
 \end{tabularx}
 
 \section{Initial Resources}
@@ -133,7 +134,7 @@ Eight queries (CQ01--04, CQ10--12 and CQ14) could previously return a gap even a
 \basis{\file{phase5/code/f06.py}, \file{phase5/checks/fixtures/f06_qualified.ttl}, \file{phase5/results/validation.csv}. The CQ15 notice is DOC-049, lines 49--51.}
 
 \clearpage
-\section{Evaluation}
+\section{Evaluation (Phase 6)}
 \textbf{Knowledge layer.} The final graph declares 48 project classes and 83 project properties, plus 98 concept entries and 174 SHACL node shapes. These counts distinguish model vocabulary from actual travel evidence. For example, the graph declares a Service Delivery class but contains zero explicitly typed instances of it. Appendix~A reports the population of each declared project class.
 
 \textbf{Data layer.} The graph contains 9,660 triples, including schema and provenance. All 82 qualified domain statements carry located evidence. All 97 original claim records have a trace to an evidence record and document, including the six excluded from the live graph. The SHACL validation on the real union conformed. The 114 executable checks passed, including 50 F06 regressions. Tests of synthetic evidence demonstrate query behaviour. The answer counts below measure the retained real-world evidence.
@@ -170,6 +171,8 @@ The query runner evaluates source applicability at the 19 November 2026 cutoff. 
 \basis{\file{phase5/results/cq_matrix.csv} contains the full questions, answer contracts, rules, parameters, results, missing premises and evidence locators.}
 
 \clearpage
+\input{section/phase6}
+\clearpage
 \section{Metadata Definition}
 The distribution includes a machine-readable catalogue in \file{metadata/resource-catalog.json}. Each entry gives a local identifier, title, version, resource family, format, path, description and origin. The catalogue also records contributors, geographic coverage, source cutoff, release date and rights at release level. \file{SHA256SUMS} provides SHA-256 hashes of distributed files. The catalogue is separate from the 9,660-triple graph so its publication status can be updated independently.
 
@@ -180,10 +183,10 @@ Language & Concept and term IDs, observed spelling, lookup form, candidate Mongo
 Knowledge & The model records class and property IRIs, term labels, property direction and shapes. The Concepts, Relations and Rules registers describe meaning, endpoints, exceptions and linked CQs. Scope and example identifiers use the stable project namespace.\\
 Data and provenance & Stable CLM, EVD, DOC and SRC identifiers preserve source attribution. Source and statement mappings record the raw value, typed projection, language, datatype, units, conditions, verification date and locator. Calculated observations identify their inputs.\\
 Final KG & UTF-8 Turtle, media type \file{text/turtle}, release 1.2. The graph is exported from four versioned inputs. Its SHA-256 is in the catalogue and checksum manifest. RDF identifiers remain stable independently of the download URL.\\
-Evaluation and report & The CSV register contains test identifier, inputs, expected and observed outputs, result and limitations. Query outputs also state travel day and evidence cutoff. The English PDF and editable LaTeX source share report version 1.2.1.\\\bottomrule
+Evaluation and report & The CSV register contains test identifier, inputs, expected and observed outputs, result and limitations. Query outputs also state travel day and evidence cutoff. The English PDF and editable LaTeX source share version 1.3. The \file{phase6/} directory contains the evaluation scripts, method and results.\\\bottomrule
 \end{tabularx}
 
-\textbf{Distribution.} The project repository is \url{https://github.com/git-bino/tourism_kge}. The public v1.2 snapshot (commit \file{d86d396}) includes the report, final graph, versioned phase outputs, source registers, metadata, code and test results. These files were uploaded on 16 December 2026. This report revision records their verification on 17 December. Third-party resources retain their individual attribution and terms. Where copying a full source was restricted or access failed, the distribution includes the retained record and source locator.
+\textbf{Distribution.} The project repository is \url{https://github.com/git-bino/tourism_kge}. The public v1.2 snapshot (commit \file{d86d396}) includes the report, final graph, versioned phase outputs, source registers, metadata, code and test results. These files were uploaded on 16 December 2026. Report 1.2.1 documented the 17 December verification. The Phase 6 draft builds on commit \file{7bad30d2}. Third-party resources retain their individual attribution and terms. Where copying a full source was restricted or access failed, the distribution includes the retained record and source locator.
 \basis{\file{phase5/documentation/data_dictionary.md}, \file{phase5/provenance/source_register.csv} and \file{phase5/provenance/documents.csv}.}
 
 \clearpage
@@ -197,7 +200,8 @@ Route and bus service & Obtain operational walking and motor legs, directional b
 Operator and riding site & Identify the advertiser through a source carrying the official business identifier and obtain evidence of the riding site in D. Affects CQ09 and CQ14.\\
 Language and source updates & Complete term-level review and direct comparison against a versioned UKC sense source. Preserve the original cutoff and version new observations separately.\\
 Schedule & Historical reports document phase milestones. A dated baseline schedule was unavailable, so schedule adherence cannot be measured.\\
-Publication and submission & On 17 December 2026 the v1.2 report, graph and supporting folders were visible on the public \file{main} branch. The local verification passed all 114 checks, and all 15 query outputs matched the four-input baseline. The course submission pairs report v1.2.1 with graph v1.2. S. Bolor-Erdene is the sole designated submitter.\\\bottomrule
+Evaluation review & Check the ten reference types and the property decisions in \file{phase6/results/mapping.csv}. Record any revised matches before approval.\\
+Publication and submission & The proposed submission pairs report v1.3 with graph v1.2. S. Bolor-Erdene is the designated submitter. Approval and submission remain unconfirmed.\\\bottomrule
 \end{tabularx}
 
 \textbf{Handoff.} The v1.2 graph preserves the v1.1 baseline. A new travel observation should retain its raw source, locator and inspection date, acquire a mapping decision, and pass the checks before the affected questions are rerun. The present evidence supports a bounded Ulaanbaatar--Terelj pilot. The technical verification is complete. Final approval and course submission are the Project Manager's responsibility.

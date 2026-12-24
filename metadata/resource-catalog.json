@@ -1,9 +1,9 @@
 {
   "title": "Tourism Knowledge Graph: Ulaanbaatar–Gorkhi-Terelj",
-  "version": "1.2.1",
-  "release_prepared": "2026-12-17",
-  "status": "Technical verification complete. The Project Manager is responsible for final approval and course submission.",
-  "publisher_status": "The public v1.2 distribution was verified on 2026-12-17 on main at commit d86d396b51888cf772f9794755a08a74938e1ad6. Report 1.2.1 documents the verification. The graph is version 1.2.",
+  "version": "1.3",
+  "release_prepared": "2026-12-24",
+  "status": "Draft. Independent review of mappings and PM approval pending.",
+  "publisher_status": "Prepared against public commit 7bad30d2085ae373a6b5fb42aa890c0e83a2b8a7. Graph v1.2 unchanged. Publication of this update is unconfirmed.",
   "public_repository_url": "https://github.com/git-bino/tourism_kge",
   "contributors": [
     {
@@ -244,22 +244,22 @@
     {
       "id": "P01",
       "title": "English project report",
-      "version": "1.2.1",
+      "version": "1.3",
       "family": "report",
       "format": "application/pdf",
-      "path": "Tourism_KGE_Project_Report_v1_2_1.pdf",
+      "path": "Tourism_KGE_Project_Report_v1_3.pdf",
       "description": "Full Producer project report, §9, evaluation, metadata, revision history and open issues.",
-      "origin": "Phase1–5 records and repeatable evaluation of this distribution"
+      "origin": "Phase 1–5 records and Phase 6 evaluation"
     },
     {
       "id": "P02",
       "title": "Editable report sources",
-      "version": "1.2.1",
+      "version": "1.3",
       "family": "report",
       "format": "directory",
       "path": "report_source/",
       "description": "XeLaTeX main document, section sources and artwork.",
-      "origin": "Project report v1.2.1"
+      "origin": "Project report v1.3"
     },
     {
       "id": "D06",
@@ -270,6 +270,16 @@
       "path": "phase5/documentation/",
       "description": "Identifier schemes, field meanings, evidence limits, role statements, F06 expectations and handoff.",
       "origin": "Phase5 project documentation"
+    },
+    {
+      "id": "E06",
+      "title": "Phase 6 evaluation",
+      "version": "1.3",
+      "family": "evaluation",
+      "format": "directory",
+      "path": "phase6/",
+      "description": "Reproducible CQ coverage, connectivity and selected reference comparison with judgement records. Mapping review pending.",
+      "origin": "L18 slides 426–448, Phase 4, KG v1.2 and Schema.org 30.1, evaluated 2026-12-24"
     }
   ]
 }

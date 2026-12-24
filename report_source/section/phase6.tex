@@ -1,0 +1,74 @@
+\clearpage
+\subsection{Knowledge layer: coverage of the pilot questions}
+\textbf{What does a complete model guarantee?} The model can express every core requirement selected for the fifteen questions. Four questions have enough evidence for a source answer. CQ01 illustrates the difference. The model can represent a visitor entrance, but the retained map marker does not establish where visitors enter Turtle Rock.
+
+The evaluation follows the iTelos course lecture L18, slides 426--448. It uses the same graph and evidence cutoff as Section~10.1. The 24 December 2026 analysis adds a reference comparison and recalculates connectivity. It adds no tourism observations.
+
+\textbf{Counting rule.} Let $T_E$ and $T_P$ be the sets of declared project types and properties. For each question, the evaluation identifies the core roles needed to state its conditions, including the common evidence fields. It checks the definition, direction and applicable value type of the chosen terms. The unions of these selections across questions are $CQ_E$ and $CQ_P$. Each ID counts once, even if several questions need it.
+\[
+ {\rm CovE}=\frac{|CQ_E\cap T_E|}{|CQ_E|}=\frac{41}{41}=100\%,
+ \qquad {\rm CovP}=\frac{|CQ_P\cap T_P|}{|CQ_P|}=\frac{74}{74}=100\%.
+\]
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+\caprow Requirement & CQ--ID pairs & Distinct IDs & Declared in model\\\midrule
+Entity types & 187 & 41 & 48\\
+Properties & 376 & 74 & 83\\\bottomrule
+\end{tabularx}
+
+\textbf{Worked example.} CQ01 needs a place (C001), a location point (C003) and a point role (C004). R001 links the place to the point. R002 identifies the role. A map marker and a visitor entrance can therefore be distinguished. The visitor role and the WGS84 datum both need supporting evidence before a coordinate can serve as the origin of a distance calculation.
+
+\textbf{Limits of the internal check.} The selection uses the project's own identifiers. The script verifies membership and removes duplicates. The choice of roles is a modelling judgement. These ratios measure coverage of that selection and cannot independently establish that the requirements are exhaustive. Seven declared types and nine properties fall outside this core selection. The complete registers also contain vocabulary values and supporting fields.
+
+\basis{L18, slides 433--434. See \file{phase5/registers/CQCoverage.csv}, \file{phase6/evaluate.py} and the generated \file{coverage_C.csv} and \file{coverage_R.csv}. The external comparison on the next page changes the denominator.}
+
+\clearpage
+\subsection{Knowledge layer: comparison with Schema.org}
+\textbf{Reference and scope.} Phase 2 recorded Schema.org 30.1 as SRC-011 and inspected its JSON-LD vocabulary. Phase 6 used the \href{https://schema.org/version/30.1/schemaorg-current-https.ttl}{versioned RDF Turtle release} to compare ten types selected for places, transport, visits, lodging, food and fuel in CQ01--12. This is a purposive sample. It excludes other topics such as legal identity and provenance.
+
+For a reference set $RO$, the intersection counts terms that have a direct functional match in the pilot. A type must represent the same role in one class. A property must preserve meaning and direction with at least one compatible domain and range combination. Partial matches receive no credit. These are application-level judgements, without any assertion of formal OWL equivalence.
+\[
+ {\rm CovE}_{RO}=\frac{|RO_E\cap T_E|}{|RO_E|}=\frac{5}{10}=50\%,
+ \qquad {\rm CovP}_{RO}=\frac{|RO_P\cap T_P|}{|RO_P|}=\frac{3}{59}\approx5.08\%.
+\]
+\begingroup\small
+\begin{tabularx}{\linewidth}{@{}LLLr@{}}\toprule
+\caprow Direct type & Project class & Partial type & Related IDs\\\midrule
+Place & C001 Place & BusStop & C009\\
+TouristAttraction & C002 Attraction & BusTrip & C010, C012\\
+GeoCoordinates & C003 Point & GasStation & C020, R039\\
+TouristTrip & C008 Itinerary & LodgingBusiness & C021\\
+Restaurant & C034 Restaurant & FoodEstablishment & C022\\\bottomrule
+\end{tabularx}\par\endgroup
+An itinerary captures the planned visits in a TouristTrip. A bus service and a departure require separate records to approximate a BusTrip. The model also distinguishes a physical accommodation facility from the business operating it.
+
+\textbf{Property selection.} The ten types occur directly in \file{domainIncludes} for 66 distinct RDF properties. Inherited-only properties are outside the set. Removing the seven with \file{supersededBy} leaves 59. Of these, 3 match directly, 11 partially and 45 have no direct match. The three matches are \file{geo} (R001, coordinate branch), \file{latitude} (R003) and \file{longitude} (R004), using numeric coordinates. The Boolean \file{publicAccess} requires a conversion from R040 access policy. The graph has no specific \file{checkinTime} property.
+
+\textbf{Interpretation.} The low property overlap reflects a broader reference vocabulary and different modelling choices. The result applies only to this selection. It measures neither factual accuracy nor historical reuse. The seven UKC sense examples in Section~7 play no part in this calculation. The AI-assisted matching decisions await independent review.
+
+\basis{L18, slides 435--436. DOC-020, 034, 035 and 048. \href{https://schema.org/docs/releases.html}{Schema.org 30.1, 16 September 2026}. See \file{phase6/results/mapping.csv} for source URIs, exclusions, project IDs and reasons.}
+
+\clearpage
+\subsection{Data layer: connectivity and change}
+The calculation compares the Phase 4 aligned statements with the final graph using a common property inventory. It reads R044--R046 from evidence-linked C025 statements, removes duplicate subject--predicate--object combinations and omits empty, unknown and inapplicable values. This isolates 82 domain statements from the 9,660 RDF triples that also describe the schema and provenance.
+
+\textbf{Unit of analysis.} Each subject is assigned its most specific declared type, with ID order breaking ties. For each of 27 eligible subject types $X$, let $L_X$ count outgoing object links and $V_X$ count literal values. $OP_X$ and $DP_X$ count applicable object and data properties, including inherited definitions and excluding the legacy R017. A zero denominator excludes that term from the relevant sum.
+\[
+ EC(G)=\sum_{X:OP_X>0}\frac{L_X}{OP_X},\qquad
+ PC(G)=\sum_{X:DP_X>0}\frac{V_X}{DP_X}.
+\]
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}\toprule
+\caprow Measure & Phase 4 & Final KG & Change\\\midrule
+Qualified statements & 58 & 82 & +24\\
+Object links & 24 & 44 & +20\\
+Literal values & 34 & 38 & +4\\
+Entity connectivity & 5.232 & 12.636 & +7.404\\
+Property connectivity & 12.500 & 14.833 & +2.333\\\bottomrule
+\end{tabularx}
+
+\textbf{Worked example.} Accommodation facilities (C021) have four outgoing links across six applicable object properties. Three use R038 and one uses R001. Two literal observations use R061 across three eligible data properties. Thus $EC(C021)=4/6$ and $PC(C021)=2/3$. Repeated use of a property counts, so ratios can exceed one. These sums are not percentages. The calculation uses the verbal definition on L18 slide 441 to resolve the inconsistent DP and PC notation on slide 443.
+
+Of the 44 final links, 23 point to controlled values such as categories or states. The changes describe two snapshots. They cannot isolate the effect of each incoming dataset. Full-precision differences are rounded to three decimal places.
+
+\textbf{Question outcomes.} Dividing each outcome count by 15 gives 26.7\% source answers, 53.3\% partial, 13.3\% gaps and 6.7\% unresolved identity. All 114 tests passed, including 50 F06 cases. A test can pass when a query correctly withholds a result. All 15 answers also matched after export. Neither check supplies missing travel evidence.
+
+\basis{L18, slides 438--448. See \file{phase6/results/} for both matrices, edge lists, property signatures and per-type ratios. Section~10.1 gives each query outcome.}

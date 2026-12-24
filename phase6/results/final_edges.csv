@@ -1,0 +1,83 @@
+﻿X,subject,property,object,Y,statements
+C016,https://example.org/tourism-kge/pilot/E-038,R027,<https://example.org/tourism-kge/upstream/S1-1Offer>,C014,https://example.org/tourism-kge/pilot/S-CLM-085-01
+C022,https://example.org/tourism-kge/pilot/E-045,R059,"""Anar Restaurant""@en",D,https://example.org/tourism-kge/pilot/S-CLM-045-01
+C024,https://example.org/tourism-kge/pilot/E-101,R050,<https://example.org/tourism-kge/upstream/LodgeClosureInterval>,C030,https://example.org/tourism-kge/pilot/S-CLM-069-02
+C024,https://example.org/tourism-kge/pilot/E-101,R053,<https://example.org/tourism-kge/upstream/Lodge>,C021,https://example.org/tourism-kge/pilot/S-CLM-069-01
+C024,https://example.org/tourism-kge/pilot/E-101,R064,<https://example.org/tourism-kge/value/C068>,C092,https://example.org/tourism-kge/pilot/S-CLM-069-03
+C016,https://example.org/tourism-kge/pilot/E-102,R027,<https://example.org/tourism-kge/upstream/LodgeActivityOffer>,C013,https://example.org/tourism-kge/pilot/S-CLM-071-01
+C020,https://example.org/tourism-kge/pilot/E-103,R039,<https://example.org/tourism-kge/value/C063>,C028,https://example.org/tourism-kge/pilot/S-CLM-089-03
+C020,https://example.org/tourism-kge/pilot/E-103,R040,<https://example.org/tourism-kge/value/C055>,C032,https://example.org/tourism-kge/pilot/S-CLM-089-02
+C018,https://example.org/tourism-kge/upstream/AmicusEntity,R083,<https://example.org/tourism-kge/upstream/RegistryTourism>,C040,https://example.org/tourism-kge/upstream/CLM-061
+C002,https://example.org/tourism-kge/upstream/AryabalGalleryPlace,R059,"""Арьяабалын бясалгал, бүтээлийн хийд""@mn",D,https://example.org/tourism-kge/upstream/CLM-004-R059
+C027,https://example.org/tourism-kge/upstream/CALC-001,R009,<https://example.org/tourism-kge/value/C046>,C038,https://example.org/tourism-kge/upstream/CLM-050-R009
+C027,https://example.org/tourism-kge/upstream/CALC-001,R010,"""3130""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-050-R010
+C027,https://example.org/tourism-kge/upstream/CALC-001,R011,"""m""^^<http://www.w3.org/2001/XMLSchema#string>",D,https://example.org/tourism-kge/upstream/CLM-050-R011
+C027,https://example.org/tourism-kge/upstream/CALC-002,R009,<https://example.org/tourism-kge/value/C046>,C038,https://example.org/tourism-kge/upstream/CLM-051-R009
+C027,https://example.org/tourism-kge/upstream/CALC-002,R010,"""6720""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-051-R010
+C027,https://example.org/tourism-kge/upstream/CALC-002,R011,"""m""^^<http://www.w3.org/2001/XMLSchema#string>",D,https://example.org/tourism-kge/upstream/CLM-051-R011
+C027,https://example.org/tourism-kge/upstream/CALC-003,R009,<https://example.org/tourism-kge/value/C046>,C038,https://example.org/tourism-kge/upstream/CLM-052-R009
+C027,https://example.org/tourism-kge/upstream/CALC-003,R010,"""9850""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-052-R010
+C027,https://example.org/tourism-kge/upstream/CALC-003,R011,"""m""^^<http://www.w3.org/2001/XMLSchema#string>",D,https://example.org/tourism-kge/upstream/CLM-052-R011
+C013,https://example.org/tourism-kge/upstream/CityToHotelTransfer,R013,<https://example.org/tourism-kge/upstream/UlaanbaatarCity>,C001,https://example.org/tourism-kge/upstream/CLM-081-R013
+C013,https://example.org/tourism-kge/upstream/CityToHotelTransfer,R014,<https://example.org/tourism-kge/upstream/TereljHotel>,C021,https://example.org/tourism-kge/upstream/CLM-081-R014
+C013,https://example.org/tourism-kge/upstream/CityToHotelTransfer,R028,<https://example.org/tourism-kge/value/C052>,C028,https://example.org/tourism-kge/pilot/S-CLM-081-02
+C020,https://example.org/tourism-kge/upstream/DeluxeGerToilet,R040,<https://example.org/tourism-kge/value/C055>,C032,https://example.org/tourism-kge/upstream/CLM-078
+C003,https://example.org/tourism-kge/upstream/GEO-001,R002,<https://example.org/tourism-kge/value/C041>,C004,https://example.org/tourism-kge/upstream/CLM-016
+C003,https://example.org/tourism-kge/upstream/GEO-001,R003,"""47.907533""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-016-R003
+C003,https://example.org/tourism-kge/upstream/GEO-001,R004,"""107.422879""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-016-R004
+C003,https://example.org/tourism-kge/upstream/GEO-005,R002,<https://example.org/tourism-kge/value/C045>,C004,https://example.org/tourism-kge/upstream/CLM-094
+C003,https://example.org/tourism-kge/upstream/GEO-005,R003,"""47.9082083333""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-094-R003
+C003,https://example.org/tourism-kge/upstream/GEO-005,R004,"""107.4233638889""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-094-R004
+C022,https://example.org/tourism-kge/upstream/GerLoungeListing,R059,"""Ger Lounge""@en",D,https://example.org/tourism-kge/upstream/CLM-080-R059
+C022,https://example.org/tourism-kge/upstream/HeritageRestaurantListing,R059,"""Heritage Restaurant""@en",D,https://example.org/tourism-kge/upstream/CLM-079-R059
+C021,https://example.org/tourism-kge/upstream/Lodge,R038,<https://example.org/tourism-kge/upstream/DeluxeGerToilet>,C020,https://example.org/tourism-kge/pilot/S-CLM-078-01
+C013,https://example.org/tourism-kge/upstream/LodgeActivityOffer,R041,<https://example.org/tourism-kge/value/C081>,C023,https://example.org/tourism-kge/upstream/CLM-071
+C013,https://example.org/tourism-kge/upstream/LodgeActivityOffer,R041,<https://example.org/tourism-kge/value/C082>,C023,https://example.org/tourism-kge/upstream/CLM-072
+C013,https://example.org/tourism-kge/upstream/LodgeActivityOffer,R041,<https://example.org/tourism-kge/value/C083>,C023,https://example.org/tourism-kge/upstream/CLM-073
+C013,https://example.org/tourism-kge/upstream/LodgeActivityOffer,R041,<https://example.org/tourism-kge/value/C084>,C023,https://example.org/tourism-kge/upstream/CLM-074
+C013,https://example.org/tourism-kge/upstream/LodgeActivityOffer,R041,<https://example.org/tourism-kge/value/C085>,C023,https://example.org/tourism-kge/upstream/CLM-075
+C013,https://example.org/tourism-kge/upstream/LodgeActivityOffer,R041,<https://example.org/tourism-kge/value/C086>,C023,https://example.org/tourism-kge/upstream/CLM-076
+C013,https://example.org/tourism-kge/upstream/LodgeActivityOffer,R041,<https://example.org/tourism-kge/value/C087>,C023,https://example.org/tourism-kge/upstream/CLM-077
+C013,https://example.org/tourism-kge/upstream/LodgeActivityOffer,R067,<https://example.org/tourism-kge/value/C066>,C096,https://example.org/tourism-kge/pilot/S-CLM-071-02
+C030,https://example.org/tourism-kge/upstream/LodgeClosureInterval,R051,"""2026-10-17""^^<http://www.w3.org/2001/XMLSchema#date>",D,https://example.org/tourism-kge/upstream/CLM-069
+C030,https://example.org/tourism-kge/upstream/LodgeClosureInterval,R052,"""2027-04-20""^^<http://www.w3.org/2001/XMLSchema#date>",D,https://example.org/tourism-kge/upstream/CLM-070
+C014,https://example.org/tourism-kge/upstream/MongolTour40,R030,<https://example.org/tourism-kge/upstream/AryabalItineraryStop>,C002,https://example.org/tourism-kge/upstream/CLM-033-R030
+C014,https://example.org/tourism-kge/upstream/MongolTour40,R030,<https://example.org/tourism-kge/upstream/TurtleRock>,C002,https://example.org/tourism-kge/upstream/CLM-032-R030
+C020,https://example.org/tourism-kge/upstream/PlannedToilet,R064,<https://example.org/tourism-kge/value/C064>,C092,https://example.org/tourism-kge/upstream/CLM-093
+C003,https://example.org/tourism-kge/upstream/Point-CLM-017,R003,"""47.935531""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-017-R003
+C003,https://example.org/tourism-kge/upstream/Point-CLM-017,R004,"""107.427437""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-017-R004
+C003,https://example.org/tourism-kge/upstream/Point-CLM-043,R003,"""47.848117""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-043-R003
+C003,https://example.org/tourism-kge/upstream/Point-CLM-043,R004,"""107.406446""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-043-R004
+C003,https://example.org/tourism-kge/upstream/Point-CLM-087,R003,"""47.8740472222""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-087-R003
+C003,https://example.org/tourism-kge/upstream/Point-CLM-087,R004,"""107.4309833333""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-087-R004
+C003,https://example.org/tourism-kge/upstream/Point-CLM-095,R003,"""47.9354527778""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-095-R003
+C003,https://example.org/tourism-kge/upstream/Point-CLM-095,R004,"""107.4273305556""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-095-R004
+C021,https://example.org/tourism-kge/upstream/RedRockLodging,R061,"""whole year""^^<http://www.w3.org/2001/XMLSchema#string>",D,https://example.org/tourism-kge/upstream/CLM-041-R061
+C018,https://example.org/tourism-kge/upstream/Registered2782111,R037,"""2782111""^^<http://www.w3.org/2001/XMLSchema#string>",D,https://example.org/tourism-kge/pilot/S-CLM-063-01
+C018,https://example.org/tourism-kge/upstream/Registered2782111,R059,"""Өндөр-Улаан трэвел""@mn",D,https://example.org/tourism-kge/upstream/CLM-064
+C018,https://example.org/tourism-kge/upstream/Registered2782111,R083,<https://example.org/tourism-kge/pilot/E-105>,C040,https://example.org/tourism-kge/pilot/S-CLM-066-01
+C018,https://example.org/tourism-kge/upstream/Registered2782111,R083,<https://example.org/tourism-kge/upstream/RegistryTourism>,C040,https://example.org/tourism-kge/pilot/S-CLM-067-01
+C019,https://example.org/tourism-kge/upstream/Registry2782111,R036,<https://example.org/tourism-kge/upstream/Registered2782111>,C018,https://example.org/tourism-kge/pilot/S-CLM-064-01
+C019,https://example.org/tourism-kge/upstream/Registry2782111,R037,"""2782111""^^<http://www.w3.org/2001/XMLSchema#string>",D,https://example.org/tourism-kge/pilot/S-CLM-064-02
+C019,https://example.org/tourism-kge/upstream/RegistryAmicus,R036,<https://example.org/tourism-kge/upstream/AmicusEntity>,C018,https://example.org/tourism-kge/pilot/S-CLM-059-01
+C019,https://example.org/tourism-kge/upstream/RegistryAmicus,R037,"""5532159""",D,https://example.org/tourism-kge/upstream/CLM-059
+C013,https://example.org/tourism-kge/upstream/RidingOffer,R040,<https://example.org/tourism-kge/value/C057>,C032,https://example.org/tourism-kge/upstream/CLM-091
+C014,https://example.org/tourism-kge/upstream/S1-1Offer,R013,<https://example.org/tourism-kge/upstream/UlaanbaatarCity>,C001,https://example.org/tourism-kge/pilot/S-CLM-085-02
+C014,https://example.org/tourism-kge/upstream/S1-1Offer,R014,<https://example.org/tourism-kge/upstream/UlaanbaatarCity>,C001,https://example.org/tourism-kge/pilot/S-CLM-085-03
+C014,https://example.org/tourism-kge/upstream/S1-1Offer,R030,<https://example.org/tourism-kge/upstream/AryabalItineraryStop>,C002,https://example.org/tourism-kge/upstream/CLM-024-R030
+C014,https://example.org/tourism-kge/upstream/S1-1Offer,R030,<https://example.org/tourism-kge/upstream/StatueComplexStop>,C002,https://example.org/tourism-kge/upstream/CLM-086-R030
+C014,https://example.org/tourism-kge/upstream/S1-1Offer,R030,<https://example.org/tourism-kge/upstream/TurtleRock>,C002,https://example.org/tourism-kge/upstream/CLM-023-R030
+C014,https://example.org/tourism-kge/upstream/S1-1Offer,R031,"""en""^^<http://www.w3.org/2001/XMLSchema#language>",D,https://example.org/tourism-kge/upstream/CLM-026-R031
+C014,https://example.org/tourism-kge/upstream/S1-1Offer,R032,"""1""^^<http://www.w3.org/2001/XMLSchema#decimal>",D,https://example.org/tourism-kge/upstream/CLM-085-R032
+C014,https://example.org/tourism-kge/upstream/S1-1Offer,R061,"""1 January - 31 December""^^<http://www.w3.org/2001/XMLSchema#string>",D,https://example.org/tourism-kge/upstream/CLM-025-R061
+C016,https://example.org/tourism-kge/upstream/TICAdvertiser,R027,<https://example.org/tourism-kge/upstream/TICProduct>,C014,https://example.org/tourism-kge/upstream/CLM-083
+C016,https://example.org/tourism-kge/upstream/TICAdvertiser,R029,[contact withheld],D,https://example.org/tourism-kge/upstream/CLM-084
+C021,https://example.org/tourism-kge/upstream/TereljHillsLodging,R001,<https://example.org/tourism-kge/upstream/Point-CLM-087>,C003,https://example.org/tourism-kge/pilot/S-CLM-087-01
+C021,https://example.org/tourism-kge/upstream/TereljHillsLodging,R038,<https://example.org/tourism-kge/pilot/E-103>,C020,https://example.org/tourism-kge/pilot/S-CLM-089-01
+C021,https://example.org/tourism-kge/upstream/TereljHillsLodging,R038,<https://example.org/tourism-kge/pilot/E-104>,C022,https://example.org/tourism-kge/pilot/S-CLM-088-01
+C021,https://example.org/tourism-kge/upstream/TereljHillsLodging,R061,"""Жилийн дөрвөн улиралд""^^<http://www.w3.org/2001/XMLSchema#string>",D,https://example.org/tourism-kge/upstream/CLM-090-R061
+C016,https://example.org/tourism-kge/upstream/TransferAdvertiser,R027,<https://example.org/tourism-kge/upstream/CityToHotelTransfer>,C013,https://example.org/tourism-kge/pilot/S-CLM-081-01
+C016,https://example.org/tourism-kge/upstream/TransferAdvertiser,R029,[contact withheld],D,https://example.org/tourism-kge/upstream/CLM-082-R029
+C002,https://example.org/tourism-kge/upstream/TurtleRock,R059,"""Melkhi Khad""@en",D,https://example.org/tourism-kge/upstream/CLM-022-R059
+C002,https://example.org/tourism-kge/upstream/TurtleRock,R059,"""Turtle Rock""@en",D,https://example.org/tourism-kge/pilot/S-CLM-022-01
+C002,https://example.org/tourism-kge/upstream/TurtleRock,R059,"""Мэлхий хад""@mn",D,https://example.org/tourism-kge/upstream/CLM-003-R059

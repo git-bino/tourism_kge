@@ -1,0 +1,77 @@
+﻿kind,term,status,project_id,project_signature,reason_mn,source,selected_domain,range
+Type,Place,Match,C001,Place ,Газарзүйн нэртэй газрыг физик байршлаар нь төлөөлнө.,https://schema.org/Place,,
+Type,TouristAttraction,Match,C002,Attraction ,Жуулчны сонирхон үзэх газар гэсэн үүрэг ижил.,https://schema.org/TouristAttraction,,
+Type,GeoCoordinates,Match,C003,Point ,Байршлын солбицлыг нэг объектод хадгална. Цэгийн үүргийг төсөл нэмж бүртгэдэг.,https://schema.org/GeoCoordinates,,
+Type,BusStop,Partial,C009,Stop ,Ерөнхий тээврийн буудал. Автобусны тусгай ангийг дангаараа ялгахгүй.,https://schema.org/BusStop,,
+Type,BusTrip,Partial,C010 C012,BusService  | Departure ,"Үйлчилгээ, хөдлөлтийг тусад нь загварчилсан. Нэг тодорхой рейсийн анги дутуу.",https://schema.org/BusTrip,,
+Type,TouristTrip,Match,C008,Itinerary ,Үзмэрүүдээр зочлох төлөвлөсөн дарааллыг төлөөлнө. Аяллын зар C014-өөс ялгасан.,https://schema.org/TouristTrip,,
+Type,LodgingBusiness,Partial,C021,Lodging ,Байрлах байгууламж ба байрлуулдаг бизнесийн үүрэг ялгаатай.,https://schema.org/LodgingBusiness,,
+Type,FoodEstablishment,Partial,C022,FoodVenue ,Хоолны газар нь физик цэг. Бизнесийн этгээдийг дангаараа төлөөлөхгүй.,https://schema.org/FoodEstablishment,,
+Type,Restaurant,Match,C034,Restaurant ,Газар дээр нь хоолоор үйлчлэх ресторан.,https://schema.org/Restaurant,,
+Type,GasStation,Partial,C020 R039,Facility  | category Facility → Category,Ерөнхий байгууламжийг ангиллаар ялгадаг. Тусгай анги байхгүй.,https://schema.org/GasStation,,
+Property,acceptsReservations,No direct match,,,"acceptsReservations утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/acceptsReservations,FoodEstablishment,Boolean Text URL
+Property,additionalProperty,No direct match,,,"additionalProperty утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/additionalProperty,Place,PropertyValue
+Property,address,No direct match,,,"address утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/address,GeoCoordinates Place,PostalAddress Text
+Property,addressCountry,No direct match,,,"addressCountry утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/addressCountry,GeoCoordinates,Country Text
+Property,aggregateRating,No direct match,,,"aggregateRating утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/aggregateRating,Place,AggregateRating
+Property,amenityFeature,Partial,R038,hasAmenity Facility → Facility,Байгууламж руу заана. LocationFeatureSpecification утгын төрөл дүйхгүй.,https://schema.org/amenityFeature,LodgingBusiness Place,LocationFeatureSpecification
+Property,arrivalBusStop,Partial,R024,alightsAt BusService → Stop,Буух буудал нь үйлчилгээтэй холбогдоно. Тодорхой BusTrip-ийн эцсийн буудал гэж батлахгүй.,https://schema.org/arrivalBusStop,BusTrip,BusStation BusStop
+Property,audience,No direct match,,,"audience утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/audience,LodgingBusiness,Audience
+Property,availableLanguage,Partial,R031,guideLanguage Product → language,"Хөтөчтэй аяллын хэл. Байр, үзмэрийн үйлчилгээний хэлтэй эзэн нь зөрнө.",https://schema.org/availableLanguage,LodgingBusiness TouristAttraction,Language Text
+Property,branchCode,No direct match,,,"branchCode утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/branchCode,Place,Text
+Property,busName,No direct match,,,"busName утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/busName,BusTrip,Text
+Property,busNumber,Partial,R037,identifier LegalEntity|RegistryRecord|BusService|Offer|Stop → string,Ерөнхий таних дугаар автобусны дугаар болохыг заахгүй.,https://schema.org/busNumber,BusTrip,Text
+Property,checkinTime,No direct match,,,"checkinTime утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/checkinTime,LodgingBusiness,DateTime Time
+Property,checkoutTime,No direct match,,,"checkoutTime утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/checkoutTime,LodgingBusiness,DateTime Time
+Property,containedIn,Excluded,,,supersededBy → containedInPlace,https://schema.org/containedIn,Place,Place
+Property,containedInPlace,Partial,R006,inside Point → Region,Point → Region. Place → Place чиглэлийн тусгай шинж алга.,https://schema.org/containedInPlace,Place,Place
+Property,containsPlace,No direct match,,,"containsPlace утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/containsPlace,Place,Place
+Property,departureBusStop,Partial,R023,boardsAt BusService|Departure → Stop,Суух цэг нь заавал тухайн рейсийн эхлэх буудал байх албагүй.,https://schema.org/departureBusStop,BusTrip,BusStation BusStop
+Property,elevation,No direct match,,,"elevation утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/elevation,GeoCoordinates,Number Text
+Property,event,No direct match,,,"event утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/event,Place,Event
+Property,events,Excluded,,,supersededBy → event,https://schema.org/events,Place,Event
+Property,faxNumber,No direct match,,,"faxNumber утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/faxNumber,Place,Text
+Property,geo,Match,R001,hasPoint Place → Point,Place → GeoCoordinates салбар нь Place → Point-той таарна. GeoShape салбарыг шаардаагүй.,https://schema.org/geo,Place,GeoCoordinates GeoShape
+Property,geoContains,No direct match,,,"geoContains утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoContains,Place,GeospatialGeometry Place
+Property,geoCoveredBy,No direct match,,,"geoCoveredBy утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoCoveredBy,Place,GeospatialGeometry Place
+Property,geoCovers,No direct match,,,"geoCovers утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoCovers,Place,GeospatialGeometry Place
+Property,geoCrosses,No direct match,,,"geoCrosses утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoCrosses,Place,GeospatialGeometry Place
+Property,geoDisjoint,No direct match,,,"geoDisjoint утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoDisjoint,Place,GeospatialGeometry Place
+Property,geoEquals,No direct match,,,"geoEquals утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoEquals,Place,GeospatialGeometry Place
+Property,geoIntersects,No direct match,,,"geoIntersects утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoIntersects,Place,GeospatialGeometry Place
+Property,geoOverlaps,No direct match,,,"geoOverlaps утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoOverlaps,Place,GeospatialGeometry Place
+Property,geoTouches,No direct match,,,"geoTouches утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/geoTouches,Place,GeospatialGeometry Place
+Property,geoWithin,Partial,R006,inside Point → Region,Цэг бүсэд байх нь ерөнхий геометрийн харьцааны хязгаарлагдмал тохиолдол.,https://schema.org/geoWithin,Place,GeospatialGeometry Place
+Property,globalLocationNumber,No direct match,,,"globalLocationNumber утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/globalLocationNumber,Place,Text
+Property,hasCertification,No direct match,,,"hasCertification утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/hasCertification,Place,Certification
+Property,hasDriveThroughService,No direct match,,,"hasDriveThroughService утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/hasDriveThroughService,Place,Boolean
+Property,hasGS1DigitalLink,No direct match,,,"hasGS1DigitalLink утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/hasGS1DigitalLink,Place,URL
+Property,hasMap,No direct match,,,"hasMap утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/hasMap,Place,Map URL
+Property,hasMenu,No direct match,,,"hasMenu утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/hasMenu,FoodEstablishment,Menu Text URL
+Property,isAccessibleForFree,No direct match,,,"isAccessibleForFree утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/isAccessibleForFree,Place,Boolean
+Property,isicV4,No direct match,,,"isicV4 утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/isicV4,Place,Text
+Property,keywords,No direct match,,,"keywords утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/keywords,Place,DefinedTerm Text URL
+Property,latitude,Match,R003,latitude Point → decimal,GeoCoordinates → Number салбар. Point → decimal нь өргөргийн тоон утгыг хадгална.,https://schema.org/latitude,GeoCoordinates Place,Number Text
+Property,logo,No direct match,,,"logo утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/logo,Place,ImageObject URL
+Property,longitude,Match,R004,longitude Point → decimal,GeoCoordinates → Number салбар. Point → decimal нь уртрагийн тоон утгыг хадгална.,https://schema.org/longitude,GeoCoordinates Place,Number Text
+Property,map,Excluded,,,supersededBy → hasMap,https://schema.org/map,Place,URL
+Property,maps,Excluded,,,supersededBy → hasMap,https://schema.org/maps,Place,URL
+Property,maximumAttendeeCapacity,No direct match,,,"maximumAttendeeCapacity утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/maximumAttendeeCapacity,Place,Integer
+Property,menu,Excluded,,,supersededBy → hasMenu,https://schema.org/menu,FoodEstablishment,Menu Text URL
+Property,numberOfRooms,No direct match,,,"numberOfRooms утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/numberOfRooms,LodgingBusiness,Number QuantitativeValue
+Property,openingHoursSpecification,Partial,R061,seasonText Offer|Facility|Notice → string,Улирлын чөлөөт текст долоо хоногийн хуваарийг бүтэцтэй хадгалахгүй.,https://schema.org/openingHoursSpecification,Place,OpeningHoursSpecification
+Property,petsAllowed,No direct match,,,"petsAllowed утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/petsAllowed,LodgingBusiness,Boolean Text
+Property,photo,No direct match,,,"photo утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/photo,Place,ImageObject Photograph
+Property,photos,Excluded,,,supersededBy → photo,https://schema.org/photos,Place,ImageObject Photograph
+Property,postalCode,No direct match,,,"postalCode утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/postalCode,GeoCoordinates,Text
+Property,publicAccess,Partial,R040,access Facility|Offer|Place → AccessPolicy,Нэвтрэх нөхцөлийн ангиллыг Boolean утга руу хөрвүүлэх дүрэм хэрэгтэй.,https://schema.org/publicAccess,Place,Boolean
+Property,review,No direct match,,,"review утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/review,Place,Review
+Property,reviews,Excluded,,,supersededBy → review,https://schema.org/reviews,Place,Review
+Property,servesCuisine,No direct match,,,"servesCuisine утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/servesCuisine,FoodEstablishment,Text
+Property,slogan,No direct match,,,"slogan утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/slogan,Place,Text
+Property,smokingAllowed,No direct match,,,"smokingAllowed утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/smokingAllowed,Place,Boolean
+Property,specialOpeningHoursSpecification,Partial,R050 R064,validDuring Notice|Statement|BusService|Offer → Interval | operatingState Facility|Segment|BusService|Notice → OperatingState,Төлөв болон хугацаа тусдаа. Нэг OpeningHoursSpecification руу чиглэхгүй.,https://schema.org/specialOpeningHoursSpecification,Place,OpeningHoursSpecification
+Property,starRating,No direct match,,,"starRating утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/starRating,FoodEstablishment LodgingBusiness,Rating
+Property,telephone,Partial,R029,contact Advertiser|Offer|Facility|Platform → string,Холбоо барих бичвэр утас мөн эсэхийг тусгайлан заахгүй.,https://schema.org/telephone,Place,Text
+Property,tourBookingPage,No direct match,,,"tourBookingPage утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/tourBookingPage,Place,URL
+Property,touristType,No direct match,,,"touristType утга, чиглэлийг илэрхийлэх тусгай шинж төслийн 83 шинж дотор олдоогүй.",https://schema.org/touristType,TouristAttraction TouristTrip,Audience Text
